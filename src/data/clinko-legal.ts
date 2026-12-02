@@ -26,7 +26,7 @@ export const CONTACT_EMAIL = 'clinko.support@gmail.com';
 
 export const PRIVACY_POLICY: LegalDocument = {
   title: 'Privacy Policy',
-  lastUpdated: '25 November 2026',
+  lastUpdated: '2 December 2026',
   intro: [
     `Clinko ("the App") is operated by ${OPERATOR_NAME} ("we", "us", "our"), based in India. Clinko is a rewards app where you play games, complete daily activities, and collect virtual Coins and Diamonds. Coins and Diamonds are not real money; they may be redeemed as a reward through vouchers, where available.`,
     'This Privacy Policy explains what personal data we collect, why we collect it, how we use and protect it, and the rights you have over it — including your rights under India’s Digital Personal Data Protection Act, 2023 (the "DPDP Act").',
@@ -40,9 +40,10 @@ export const PRIVACY_POLICY: LegalDocument = {
         'Profile information you provide. Your display name, username, country/nationality, any profile photo (avatar) you choose to upload, and the phone number, gender, and date of birth you choose to add.',
         'Redemption information. If you redeem your balance for a voucher, we collect the details needed to deliver that voucher. We collect these only to fulfil your redemption.',
         'Wallet and gameplay data. Your Coin and Diamond balances, every reward you earn, every transaction in your wallet, your game sessions and results, daily/hourly bonus claims, streaks, referral activity, and redemption requests and their status.',
-        'Device and technical data. A random device identifier created on your device when you install the App (this is not a hardware serial number, advertising ID, or phone number), your device model name, operating system platform, IP address, sign-in timestamps, and a coarse, country-level location derived from your IP address (via a third-party IP-lookup service — see Section 5). We do not collect precise GPS location.',
+        'Device and technical data. A random device identifier created on your device when you install the App (this is not a hardware serial number or phone number), your device model name, operating system platform, IP address, sign-in timestamps, and a coarse, country-level location derived from your IP address (via a third-party IP-lookup service — see Section 5). We do not collect precise GPS location.',
         'Device security signals. To protect the rewards system against fraud, the App checks whether your device is rooted or jailbroken, whether developer mode or a debugger is active, whether a VPN or proxy is active (Android only), and whether the App is running on an emulator. These results are sent to our servers with each check.',
         'In-app notifications. Notifications we generate for you inside the App (for example, a new-device sign-in alert).',
+        'Advertising data (collected by our advertising partners). The App shows ads. To do this, the advertising SDKs in the App (see Sections 5 and 6) collect your device’s advertising ID, device information (such as model, operating system, language, and screen size), your IP address and an approximate location derived from it, and how you interact with ads (for example, which ads were shown, watched to the end, or tapped). When you finish watching a rewarded ad, the ad network confirms this to our servers so we can credit your reward.',
         'Stored only on your device (not sent to us): your biometric-unlock preference and the locally generated device identifier are kept in your device’s local storage.',
       ],
     },
@@ -51,7 +52,7 @@ export const PRIVACY_POLICY: LegalDocument = {
       paragraphs: [
         'We do not collect your contacts, SMS messages, call logs, or precise location (GPS).',
         'We do not read your photo gallery — if you choose an avatar, only the single image you pick is uploaded.',
-        'The App currently contains no third-party advertising or analytics SDKs. If we introduce advertising in the future, we will update this Policy first and the in-app disclosures will change accordingly.',
+        'Our advertising partners do not receive your name, email address, phone number, contacts, SMS, or precise (GPS) location from us.',
       ],
     },
     {
@@ -61,6 +62,7 @@ export const PRIVACY_POLICY: LegalDocument = {
         'To process redemptions: verify your request, apply security checks, and deliver the voucher you selected.',
         'To keep the platform fair and secure: detect and prevent fraud, multi-account abuse, automated play, and tampered devices; maintain audit logs of account activity (including device identifier and IP address); and protect other users and ourselves.',
         'To run social features: display your name, avatar, and score on leaderboards, and operate the referral program.',
+        'To show ads and give ad rewards: display banner, native, interstitial, and rewarded ads, and credit Coins or Diamonds when you watch a rewarded ad to the end (verified on our servers).',
         'To communicate with you: in-app notifications such as security alerts, and responses to your support requests.',
         'To comply with law: including record-keeping requirements, and lawful requests from authorities.',
       ],
@@ -77,18 +79,28 @@ export const PRIVACY_POLICY: LegalDocument = {
       paragraphs: [
         'We do not sell your personal data. We share data only with:',
         'Service providers (data processors): Supabase, which hosts our database, authentication, file storage, and server functions. Google, which provides the sign-in service. A third-party IP-lookup service, which we send your IP address to at login/device registration in order to derive a coarse, country-level location used solely for fraud detection (for example, flagging an account that appears active from two distant countries within an implausibly short time). These providers process data on our behalf under their own security and privacy commitments.',
+        'Advertising partners: Unity LevelPlay (ironSource), our ad mediation platform, and the ad networks it works with — currently Unity Ads and InMobi (more may be added). They receive the advertising data described in Section 1 directly from their SDKs in the App and use it to choose, show, and measure ads and to prevent ad fraud, under their own privacy policies: Unity (https://unity.com/legal/privacy-policy) and InMobi (https://www.inmobi.com/privacy-policy).',
         'Redemption processing: when we fulfil a voucher redemption, the details needed to deliver it are shared with the voucher provider.',
         'Legal requirements: we may disclose data where required by law, court order, or a competent government authority, or where necessary to investigate fraud or protect our legal rights.',
       ],
     },
     {
-      heading: '6. Where Your Data Is Stored',
+      heading: '6. Advertising',
+      paragraphs: [
+        'Clinko is free to use and is supported by ads. Some ads are optional rewarded ads: you choose to watch them to earn Coins or Diamonds.',
+        'Ads may be personalised, which means our advertising partners may use your advertising ID and ad interactions to show ads that are more relevant to you.',
+        'You can control this at any time on your Android device under Settings → Google → Ads (or Settings → Privacy → Ads): you can reset your advertising ID, or delete it to opt out of personalised ads. You will still see ads, but they will be less relevant.',
+        'Clinko and its ads are intended only for users aged 18 and over (see Section 12). We do not knowingly show ads to children.',
+      ],
+    },
+    {
+      heading: '7. Where Your Data Is Stored',
       paragraphs: [
         'Our backend is hosted on Supabase infrastructure located in Singapore (AWS Asia-Pacific region). This means your personal data is stored and processed outside India. We take this into account in how we protect your data, and such transfer is carried out in accordance with the DPDP Act.',
       ],
     },
     {
-      heading: '7. How We Protect Your Data',
+      heading: '8. How We Protect Your Data',
       paragraphs: [
         'All communication between the App and our servers is encrypted in transit (TLS), and the App additionally uses certificate pinning to protect against interception.',
         'All balance changes and rewards are decided and recorded on our servers, never by the app on your device. Database access is restricted so that each account can only read its own data.',
@@ -97,34 +109,34 @@ export const PRIVACY_POLICY: LegalDocument = {
       ],
     },
     {
-      heading: '8. How Long We Keep Data',
+      heading: '9. How Long We Keep Data',
       paragraphs: [
         'We keep your personal data for as long as your account exists.',
         'After account deletion, we delete your personal data, except records we are required or permitted to retain — such as redemption records and fraud/audit logs — which we keep for as long as needed for legal compliance, security, and fraud prevention, and then delete. We also keep a keyed hash of your email address, along with any account restrictions and the one-time rewards already claimed, so that restrictions cannot be bypassed and one-time rewards cannot be claimed again by creating a new account with the same email.',
       ],
     },
     {
-      heading: '9. Your Rights (DPDP Act 2023)',
+      heading: '10. Your Rights (DPDP Act 2023)',
       paragraphs: [
-        'You have the right to: access a summary of the personal data we hold about you; correct inaccurate or incomplete data; erase your personal data (subject to the retention exceptions in Section 8); withdraw your consent at any time (which may mean you can no longer use the App); have your grievances addressed; and nominate another person to exercise your rights if you are unable to.',
+        'You have the right to: access a summary of the personal data we hold about you; correct inaccurate or incomplete data; erase your personal data (subject to the retention exceptions in Section 9); withdraw your consent at any time (which may mean you can no longer use the App); have your grievances addressed; and nominate another person to exercise your rights if you are unable to.',
         `To exercise any of these rights, email us at ${CONTACT_EMAIL}. We will respond as required by law. You also have the right to complain to the Data Protection Board of India if you are not satisfied with our response.`,
       ],
     },
     {
-      heading: '10. Account Deletion',
+      heading: '11. Account Deletion',
       paragraphs: [
         `You can delete your account and associated data at any time at https://akgroupz.in/products/clinko/account-deletion by confirming a code sent to the email address linked to your account. You can also email ${CONTACT_EMAIL} from that address, with the subject "Delete my account".`,
-        'Deletion on the web page takes effect immediately; requests by email are completed within 30 days of verification. If a redemption has been approved or is being processed, you can delete your account once it is complete. Deletion is permanent: your remaining Coin/Diamond balances are forfeited and cannot be restored, and any unprocessed redemption requests are cancelled. Records described in Section 8 may be retained as permitted by law.',
+        'Deletion on the web page takes effect immediately; requests by email are completed within 30 days of verification. If a redemption has been approved or is being processed, you can delete your account once it is complete. Deletion is permanent: your remaining Coin/Diamond balances are forfeited and cannot be restored, and any unprocessed redemption requests are cancelled. Records described in Section 9 may be retained as permitted by law.',
       ],
     },
     {
-      heading: '11. Children',
+      heading: '12. Children',
       paragraphs: [
         'Clinko is intended only for users who are 18 years of age or older. We do not knowingly collect personal data from anyone under 18. If we learn that an account belongs to a person under 18, we will terminate the account and delete its data.',
       ],
     },
     {
-      heading: '12. Grievance Officer',
+      heading: '13. Grievance Officer',
       paragraphs: [
         'In accordance with the Information Technology Act, 2000 and the IT Rules, 2021, and the DPDP Act, 2023, our grievance contact is:',
         `Grievance Officer, ${OPERATOR_NAME}\nEmail: ${CONTACT_EMAIL}\nNoida, Uttar Pradesh, India`,
@@ -132,13 +144,13 @@ export const PRIVACY_POLICY: LegalDocument = {
       ],
     },
     {
-      heading: '13. Changes to This Policy',
+      heading: '14. Changes to This Policy',
       paragraphs: [
         'We may update this Policy from time to time. If we make material changes, we will notify you in the App before the changes take effect. The "Last updated" date at the top shows the current version. Continued use of the App after changes take effect means you accept the updated Policy.',
       ],
     },
     {
-      heading: '14. Contact Us',
+      heading: '15. Contact Us',
       paragraphs: [
         `For any questions about this Policy or your data, contact us at ${CONTACT_EMAIL}.`,
       ],
