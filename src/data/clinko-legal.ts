@@ -26,7 +26,7 @@ export const CONTACT_EMAIL = 'clinko.support@gmail.com';
 
 export const PRIVACY_POLICY: LegalDocument = {
   title: 'Privacy Policy',
-  lastUpdated: '2 December 2026',
+  lastUpdated: '16 December 2026',
   intro: [
     `Clinko ("the App") is operated by ${OPERATOR_NAME} ("we", "us", "our"), based in India. Clinko is a rewards app where you play games, complete daily activities, and collect virtual Coins and Diamonds. Coins and Diamonds are not real money; they may be redeemed as a reward through vouchers, where available.`,
     'This Privacy Policy explains what personal data we collect, why we collect it, how we use and protect it, and the rights you have over it — including your rights under India’s Digital Personal Data Protection Act, 2023 (the "DPDP Act").',
@@ -79,7 +79,7 @@ export const PRIVACY_POLICY: LegalDocument = {
       paragraphs: [
         'We do not sell your personal data. We share data only with:',
         'Service providers (data processors): Supabase, which hosts our database, authentication, file storage, and server functions. Google, which provides the sign-in service. A third-party IP-lookup service, which we send your IP address to at login/device registration in order to derive a coarse, country-level location used solely for fraud detection (for example, flagging an account that appears active from two distant countries within an implausibly short time). These providers process data on our behalf under their own security and privacy commitments.',
-        'Advertising partners: Unity LevelPlay (ironSource), our ad mediation platform, and the ad networks it works with — currently Unity Ads and InMobi (more may be added). They receive the advertising data described in Section 1 directly from their SDKs in the App and use it to choose, show, and measure ads and to prevent ad fraud, under their own privacy policies: Unity (https://unity.com/legal/privacy-policy) and InMobi (https://www.inmobi.com/privacy-policy).',
+        'Advertising partners: Unity LevelPlay (ironSource), our ad mediation platform, and the ad networks it works with — currently Unity Ads, InMobi, Meta Audience Network, and Liftoff (more may be added). They receive the advertising data described in Section 1 directly from their SDKs in the App and use it to choose, show, and measure ads and to prevent ad fraud, under their own privacy policies: Unity (https://unity.com/legal/privacy-policy), InMobi (https://www.inmobi.com/privacy-policy), Meta (https://www.facebook.com/privacy/policy/), and Liftoff (https://liftoff.ai/privacy-policy/).',
         'Redemption processing: when we fulfil a voucher redemption, the details needed to deliver it are shared with the voucher provider.',
         'Legal requirements: we may disclose data where required by law, court order, or a competent government authority, or where necessary to investigate fraud or protect our legal rights.',
       ],
