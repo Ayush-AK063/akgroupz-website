@@ -23,6 +23,8 @@ export const metadata: Metadata = {
     template: `%s · ${site.name}`,
   },
   description: site.description,
+  // Site ownership checks (Cuelinks affiliate network, 2026-12-19).
+  verification: { other: { "cuelinks-verification": "VERIFY-CL-JL31VFHH" } },
   openGraph: {
     title: site.name,
     description: site.description,
