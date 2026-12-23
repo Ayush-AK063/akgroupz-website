@@ -1,4 +1,6 @@
 # app-ads.txt for Clinko (com.clinko.app)
+# google admob
+google.com, pub-3555876884938074, DIRECT, f08c47fec0942fa0
 # unity
 appnexus.com, 6849, RESELLER
 appnexus.com, 11826, RESELLER, f5ab79cb980f11d1
