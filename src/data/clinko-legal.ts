@@ -26,9 +26,9 @@ export const CONTACT_EMAIL = 'clinko.support@gmail.com';
 
 export const PRIVACY_POLICY: LegalDocument = {
   title: 'Privacy Policy',
-  lastUpdated: '16 December 2026',
+  lastUpdated: '25 December 2026',
   intro: [
-    `Clinko ("the App") is operated by ${OPERATOR_NAME} ("we", "us", "our"), based in India. Clinko is a rewards app where you play games, complete daily activities, and collect virtual Coins and Diamonds. Coins and Diamonds are not real money; they may be redeemed as a reward (such as a voucher, mobile recharge, UPI or bank transfer), where available.`,
+    `Clinko ("the App") is operated by ${OPERATOR_NAME} ("we", "us", "our"), based in India. Clinko is a rewards app where you play games, complete daily activities, and collect virtual Coins and Diamonds. Coins and Diamonds are not real money; they may be redeemed as a reward (such as a voucher, mobile recharge, UPI, bank transfer or PayPal), where available.`,
     'This Privacy Policy explains what personal data we collect, why we collect it, how we use and protect it, and the rights you have over it — including your rights under India’s Digital Personal Data Protection Act, 2023 (the "DPDP Act").',
     'By signing in and using Clinko, you consent to the collection and use of your information as described in this Policy. If you do not agree, please do not use the App.',
   ],
@@ -38,11 +38,11 @@ export const PRIVACY_POLICY: LegalDocument = {
       paragraphs: [
         'Account information (from Google Sign-In). When you sign in with Google, we receive your name, email address, and Google profile photo. We do not receive your Google password.',
         'Profile information you provide. Your display name, username, country/nationality, any profile photo (avatar) you choose to upload, and the phone number, gender, and date of birth you choose to add.',
-        'Redemption information. When you redeem, we ask for the details needed to deliver that reward: an email address (vouchers), a mobile number (recharge), a UPI ID, or a bank account number, IFSC and account holder name. We ask for them each time, use them only for that request, and do not save them to your account. Once the request is paid or rejected, they are removed or masked in our records.',
+        'Redemption information. When you redeem, we ask for the details needed to deliver that reward: an email address (vouchers), a mobile number (recharge), a UPI ID, a bank account number, IFSC and account holder name, or a PayPal email address. We ask for them each time, use them only for that request, and do not save them to your account. Once the request is paid or rejected, they are removed or masked in our records.',
         'Wallet and gameplay data. Your Coin and Diamond balances, every reward you earn, every transaction in your wallet, your game sessions and results, daily/hourly bonus claims, streaks, referral activity, and redemption requests and their status.',
-        'Device and technical data. A random device identifier created on your device when you install the App (this is not a hardware serial number or phone number), your device model name, operating system platform, IP address, sign-in timestamps, and a coarse, country-level location derived from your IP address (via a third-party IP-lookup service — see Section 5). We do not collect precise GPS location.',
+        'Device and technical data. A random device identifier created on your device when you install the App (this is not a hardware serial number or phone number), your device model name, operating system platform, IP address, sign-in timestamps, a coarse, country-level location derived from your IP address (see Section 5), and the country of your SIM card (only the country, not your phone number). We do not collect precise GPS location.',
         'Device security signals. To protect the rewards system against fraud, the App checks whether your device is rooted or jailbroken, whether developer mode or a debugger is active, whether a VPN or proxy is active (Android only), and whether the App is running on an emulator. These results are sent to our servers with each check.',
-        'In-app notifications. Notifications we generate for you inside the App (for example, a new-device sign-in alert).',
+        'Notifications. Notifications we generate for you inside the App (for example, a new-device sign-in alert) and, if you allow push notifications, a push token that lets us send them to your device.',
         'Advertising data (collected by our advertising partners). The App shows ads. To do this, the advertising SDKs in the App (see Sections 5 and 6) collect your device’s advertising ID, device information (such as model, operating system, language, and screen size), your IP address and an approximate location derived from it, and how you interact with ads (for example, which ads were shown, watched to the end, or tapped). When you finish watching a rewarded ad, the ad network confirms this to our servers so we can credit your reward.',
         'Stored only on your device (not sent to us): your biometric-unlock preference and the locally generated device identifier are kept in your device’s local storage.',
       ],
@@ -59,11 +59,12 @@ export const PRIVACY_POLICY: LegalDocument = {
       heading: '3. How We Use Your Information',
       paragraphs: [
         'To operate the App: create and maintain your account and wallet, credit rewards you earn, run the games, and track streaks and bonuses.',
+        'To decide which rewards, currency and payout methods apply in your country.',
         'To process redemptions: verify your request, apply security checks, and deliver the reward you selected.',
         'To keep the platform fair and secure: detect and prevent fraud, multi-account abuse, automated play, and tampered devices; maintain audit logs of account activity (including device identifier and IP address); and protect other users and ourselves.',
         'To run social features: display your name, avatar, and score on leaderboards, and operate the referral program.',
         'To show ads and give ad rewards: display banner, native, interstitial, and rewarded ads, and credit Coins or Diamonds when you watch a rewarded ad to the end (verified on our servers).',
-        'To communicate with you: in-app notifications such as security alerts, and responses to your support requests.',
+        'To communicate with you: in-app and push notifications such as security alerts, reminders and offers, and responses to your support requests. You can switch push notifications off in the App or in your device settings.',
         'To comply with law: including record-keeping requirements, and lawful requests from authorities.',
       ],
     },
@@ -78,9 +79,10 @@ export const PRIVACY_POLICY: LegalDocument = {
       heading: '5. Who We Share Data With',
       paragraphs: [
         'We do not sell your personal data. We share data only with:',
-        'Service providers (data processors): Supabase, which hosts our database, authentication, file storage, and server functions. Google, which provides the sign-in service. A third-party IP-lookup service, which we send your IP address to at login/device registration in order to derive a coarse, country-level location used solely for fraud detection (for example, flagging an account that appears active from two distant countries within an implausibly short time). These providers process data on our behalf under their own security and privacy commitments.',
-        'Advertising partners: Unity LevelPlay (ironSource), our ad mediation platform, and the ad networks it works with — currently Unity Ads, InMobi, Meta Audience Network, and Liftoff (more may be added). They receive the advertising data described in Section 1 directly from their SDKs in the App and use it to choose, show, and measure ads and to prevent ad fraud, under their own privacy policies: Unity (https://unity.com/legal/privacy-policy), InMobi (https://www.inmobi.com/privacy-policy), Meta (https://www.facebook.com/privacy/policy/), and Liftoff (https://liftoff.ai/privacy-policy/).',
-        'Redemption processing: when we fulfil a redemption, the details needed to deliver it are shared with the voucher, recharge or payment provider used for it.',
+        'Service providers (data processors): Supabase, which hosts our database, authentication, file storage, and server functions. Google, which provides the sign-in service. A third-party IP-lookup service, which we may send your IP address to at login/device registration in order to derive a coarse, country-level location. We use this country to detect fraud (for example, flagging an account that appears active from two distant countries within an implausibly short time) and to decide which rewards, currency and payout methods apply to you. Expo and Google Firebase, which deliver push notifications to your device. These providers process data on our behalf under their own security and privacy commitments.',
+        'Advertising partners: Unity LevelPlay (ironSource), our ad mediation platform, and the ad networks it works with — currently Unity Ads, InMobi, Meta Audience Network, Liftoff, and Google AdMob (more may be added). They receive the advertising data described in Section 1 directly from their SDKs in the App and use it to choose, show, and measure ads and to prevent ad fraud, under their own privacy policies: Unity (https://unity.com/legal/privacy-policy), InMobi (https://www.inmobi.com/privacy-policy), Meta (https://www.facebook.com/privacy/policy/), Liftoff (https://liftoff.ai/privacy-policy/), and Google (https://policies.google.com/privacy).',
+        'Survey and offer partners: if you choose to open a survey or offer page, our partner for that page (such as CPX Research, TheoremReach, Torox or PubScale) receives a random account ID so that we can credit your reward. We do not send them your name, email address or phone number. Anything you enter on their page is collected by them under their own privacy policy.',
+        'Redemption processing: when we fulfil a redemption, the details needed to deliver it are shared with the voucher, recharge or payment provider (such as PayPal) used for it.',
         'Legal requirements: we may disclose data where required by law, court order, or a competent government authority, or where necessary to investigate fraud or protect our legal rights.',
       ],
     },
@@ -160,7 +162,7 @@ export const PRIVACY_POLICY: LegalDocument = {
 
 export const TERMS_OF_SERVICE: LegalDocument = {
   title: 'Terms of Service',
-  lastUpdated: '16 December 2026',
+  lastUpdated: '25 December 2026',
   intro: [
     `These Terms of Service ("Terms") are an agreement between you and ${OPERATOR_NAME} ("we", "us", "our"), the operator of the Clinko mobile application ("the App").`,
     'By creating an account or using the App, you accept these Terms and our Privacy Policy. If you do not agree, do not use the App.',
@@ -169,7 +171,7 @@ export const TERMS_OF_SERVICE: LegalDocument = {
     {
       heading: '1. Eligibility',
       paragraphs: [
-        'You must be at least 18 years old, a resident of India, and legally capable of entering into a contract to use the App.',
+        'You must be at least 18 years old, a resident of a country where Clinko is offered, and legally capable of entering into a contract to use the App.',
         'You may hold only one account. Creating or operating multiple accounts — for yourself or on behalf of others — is prohibited and is grounds for termination and forfeiture of balances on all involved accounts.',
       ],
     },
@@ -191,7 +193,8 @@ export const TERMS_OF_SERVICE: LegalDocument = {
       heading: '4. Coins & Diamonds (Virtual Items)',
       paragraphs: [
         'Coins and Diamonds are virtual items. They are not real money, currency, or a deposit, have no monetary value, and remain our property. They cannot be bought, sold, transferred, exchanged outside the App, or inherited.',
-        'Coins and Diamonds may be redeemed only as a reward through the options shown in the App (such as vouchers, mobile recharge, UPI or bank transfer), where available. The options offered, the Coins or Diamonds required, and every reward amount and rule in the App may be changed, suspended, or discontinued by us at any time.',
+        'Coins and Diamonds may be redeemed only as a reward through the options shown in the App (such as vouchers, mobile recharge, UPI, bank transfer or PayPal), where available. The options offered, the Coins or Diamonds required, and every reward amount and rule in the App may be changed, suspended, or discontinued by us at any time.',
+        'The value of Coins, the currency and the payout methods depend on your country. We decide your country from your IP address and SIM card when you first sign in, and it stays the same afterwards. If it is wrong, contact us and we will check it.',
         'Coins and Diamonds may also be used within the App (for example, to enter certain games). These uses may change over time.',
         'Reward amounts, milestones, or prizes shown anywhere in the App are current values only and do not constitute a promise of future rewards.',
       ],
@@ -210,7 +213,7 @@ export const TERMS_OF_SERVICE: LegalDocument = {
       paragraphs: [
         'The following are strictly prohibited: operating more than one account; using bots, scripts, automation, or modified/tampered versions of the App; playing on emulators or rooted/jailbroken devices; exploiting bugs instead of reporting them; abusing the referral program (including self-referrals and fake accounts); misrepresenting your identity or device; and any attempt to manipulate rewards, games, or redemptions.',
         'If we determine, in our reasonable judgment, that you have violated this section: we may forfeit part or all of your Coin and Diamond balances (including pending redemptions), suspend or permanently ban your account and associated devices, and reverse rewards obtained through the violation. We may also report unlawful activity to authorities.',
-        'We use automated security systems — including device integrity checks, device registration, and fraud-signal monitoring — to detect violations. We may block access from devices that fail security checks.',
+        'We use automated security systems — including device integrity checks, device registration, and fraud-signal monitoring — to detect violations. We may block access from devices that fail security checks. The App does not work while a VPN is on or on a rooted device.',
       ],
     },
     {
