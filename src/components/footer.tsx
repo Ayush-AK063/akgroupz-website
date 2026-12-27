@@ -45,6 +45,7 @@ export function Footer() {
             <FooterLink href="/#demos">Live demos</FooterLink>
             <FooterLink href="/#approach">How we work</FooterLink>
             <FooterLink href="/#contact">Start a project</FooterLink>
+            <FooterLink href="/privacy">Website privacy</FooterLink>
           </FooterCol>
           <FooterCol title="Contact">
             <a href={`mailto:${site.email}`} className="w-fit py-1.5 text-sm text-muted transition-colors hover:text-fg">

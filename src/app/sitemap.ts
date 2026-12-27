@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     page("/"),
     page("/about"),
+    page("/privacy"),
     { ...page("/products/clinko"), ...inAll(CLINKO_VERSIONS) },
     ...CLINKO_PAGES.map((p) => page(`/products/clinko/${p.slug}`, p.updated)),
     ...FOREIGN.map((l) => ({ ...page(clinkoPath(l), CLINKO_TEXTS[l].updated), ...inAll(CLINKO_VERSIONS) })),

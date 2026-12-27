@@ -16,7 +16,7 @@ const links = [
 ];
 
 /** Pages that can be black or white; they carry the class "themed" (see globals.css): home, legal pages and everything made with components/article.tsx. */
-const canSwitch = (path: string) => path === "/" || langOf(path) !== "en" || /^\/(about|guides)(\/|$)|\/(privacy-policy|terms-and-conditions|games|how-it-works|is-clinko-real|how-to-play)$|^\/products\/arrow-puzzle\/levels/.test(path);
+const canSwitch = (path: string) => path === "/" || langOf(path) !== "en" || /^\/(about|guides|privacy)(\/|$)|\/(privacy-policy|terms-and-conditions|games|how-it-works|is-clinko-real|how-to-play)$|^\/products\/arrow-puzzle\/levels/.test(path);
 
 export function Nav() {
   const themed = canSwitch(usePathname());
