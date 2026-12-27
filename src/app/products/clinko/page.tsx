@@ -162,7 +162,7 @@ export default function ClinkoPage() {
 
           <Reveal className="mt-16 sm:mt-20">
             <div className="relative flex flex-col items-center gap-8 overflow-hidden rounded-[32px] border border-white/10 bg-[radial-gradient(120%_100%_at_50%_0%,#4c1d95_0%,#1a0b30_55%,#0c0616_100%)] px-6 py-10 text-center sm:p-16">
-              <Image src="/clinko/clinko_mark.png" alt="" width={1000} height={612} className="w-48 animate-float [mask-image:linear-gradient(to_bottom,#000_85%,transparent)] sm:w-72" />
+              <Image src="/clinko/clinko_mark.png" alt="" width={1000} height={612} sizes="(min-width: 640px) 288px, 192px" className="w-48 animate-float [mask-image:linear-gradient(to_bottom,#000_85%,transparent)] sm:w-72" />
               <h2 className="max-w-2xl text-[2rem] font-semibold leading-tight tracking-tight sm:text-5xl">
                 Ready to play and win with <span className="font-serif font-normal italic text-amber-300">Clinko?</span>
               </h2>

@@ -134,6 +134,7 @@ function DesktopHero({ storeUrl }: { storeUrl?: string }) {
               width={1000}
               height={612}
               priority
+              sizes="(min-width: 768px) min(58vw, 760px), min(82vw, 420px)"
               className="w-full drop-shadow-[0_40px_60px_rgba(88,28,135,0.7)] [mask-image:linear-gradient(to_bottom,#000_88%,transparent)]"
             />
           </div>
@@ -157,7 +158,7 @@ function DesktopHero({ storeUrl }: { storeUrl?: string }) {
           className="pointer-events-auto absolute right-[6%] top-[20%] w-20 cursor-none sm:right-[17%] sm:top-[60%] sm:w-36"
           style={{ transformPerspective: 600 }}
         >
-          <Image src="/clinko/coin_icon.png" alt="" width={200} height={200} className="w-full animate-float drop-shadow-[0_20px_30px_rgba(251,191,36,0.35)]" />
+          <Image src="/clinko/coin_icon.png" alt="" width={200} height={200} sizes="(min-width: 768px) 144px, 96px" className="w-full animate-float drop-shadow-[0_20px_30px_rgba(251,191,36,0.35)]" />
         </motion.button>
         <motion.button
           type="button"
@@ -173,7 +174,7 @@ function DesktopHero({ storeUrl }: { storeUrl?: string }) {
           transition={{ delay: 1.05, type: "spring", stiffness: 160, damping: 12 }}
           className="pointer-events-auto absolute left-[5%] top-[62%] w-16 cursor-none sm:left-[19%] sm:top-[26%] sm:w-28"
         >
-          <Image src="/clinko/diamond_icon.png" alt="" width={200} height={200} className="w-full animate-float drop-shadow-[0_20px_30px_rgba(168,85,247,0.5)]" style={{ animationDelay: "1.5s" }} />
+          <Image src="/clinko/diamond_icon.png" alt="" width={200} height={200} sizes="(min-width: 768px) 144px, 96px" className="w-full animate-float drop-shadow-[0_20px_30px_rgba(168,85,247,0.5)]" style={{ animationDelay: "1.5s" }} />
         </motion.button>
       </motion.div>
 
@@ -268,6 +269,8 @@ function DesktopHero({ storeUrl }: { storeUrl?: string }) {
 /**
  * Phone-first hero: wordmark, logo and the poke-able coin + diamond stacked in
  * one column, with the pitch and both CTAs always in thumb reach.
+ * Wordmark, logo and pitch come in with CSS (hero-rise, hero-pop): started from
+ * script they stayed invisible for seconds on a slow phone.
  */
 function MobileHero({ storeUrl }: { storeUrl?: string }) {
   const ref = useRef<HTMLElement>(null);
@@ -347,24 +350,20 @@ function MobileHero({ storeUrl }: { storeUrl?: string }) {
       <div className="relative flex min-h-[300px] flex-1 items-center justify-center">
         <motion.div style={{ y: wordY }} className="pointer-events-none absolute inset-x-0 top-[2%] flex justify-center">
           {"CLINKO".split("").map((ch, i) => (
-            <motion.span
+            <span
               key={i}
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, delay: 0.05 * i, ease }}
-              className="text-[24vw] font-black leading-[0.85] tracking-[-0.06em] text-[#3a1f6e]"
+              style={{ animationDelay: `${0.04 * i}s` }}
+              className="animate-[hero-rise_0.9s_cubic-bezier(0.22,1,0.36,1)_backwards] text-[24vw] font-black leading-[0.85] tracking-[-0.06em] text-[#3a1f6e]"
             >
               {ch}
-            </motion.span>
+            </span>
           ))}
         </motion.div>
 
         <motion.div style={{ y: logoY, scale: logoScale }} className="relative w-[82vw] max-w-[420px]">
           <motion.div
-            initial={{ opacity: 0, scale: 0.6, rotate: -18, y: 50 }}
-            animate={{ opacity: 1, scale: 1, rotate: -6, y: 0 }}
-            transition={{ duration: 1.3, delay: 0.25, ease }}
-            style={{ rotateX: rotX, rotateY: rotY, transformPerspective: 800 }}
+            style={{ rotateX: rotX, rotateY: rotY, rotate: -6, transformPerspective: 800 }}
+            className="animate-[hero-pop_1.1s_cubic-bezier(0.22,1,0.36,1)_backwards]"
           >
             <div className="animate-float" style={{ animationDuration: "6s" }}>
               <Image
@@ -373,6 +372,7 @@ function MobileHero({ storeUrl }: { storeUrl?: string }) {
                 width={1000}
                 height={612}
                 priority
+                sizes="(min-width: 768px) min(58vw, 760px), min(82vw, 420px)"
                 className="w-full drop-shadow-[0_30px_40px_rgba(88,28,135,0.7)] [mask-image:linear-gradient(to_bottom,#000_88%,transparent)]"
               />
             </div>
@@ -393,7 +393,7 @@ function MobileHero({ storeUrl }: { storeUrl?: string }) {
           style={{ transformPerspective: 600 }}
           className="absolute bottom-[4%] right-0 w-[19vw] max-w-24"
         >
-          <Image src="/clinko/coin_icon.png" alt="" width={200} height={200} className="w-full animate-float drop-shadow-[0_16px_24px_rgba(251,191,36,0.35)]" />
+          <Image src="/clinko/coin_icon.png" alt="" width={200} height={200} sizes="(min-width: 768px) 144px, 96px" className="w-full animate-float drop-shadow-[0_16px_24px_rgba(251,191,36,0.35)]" />
           <span className="absolute -left-3 -top-2 rounded-full bg-amber-400 px-1.5 py-0.5 text-[10px] font-black text-[#2a1150]">+25</span>
         </motion.button>
         <motion.button
@@ -409,17 +409,12 @@ function MobileHero({ storeUrl }: { storeUrl?: string }) {
           transition={{ delay: 1.05, type: "spring", stiffness: 160, damping: 12 }}
           className="absolute left-0 top-[34%] w-[15vw] max-w-20"
         >
-          <Image src="/clinko/diamond_icon.png" alt="" width={200} height={200} className="w-full animate-float drop-shadow-[0_16px_24px_rgba(168,85,247,0.5)]" style={{ animationDelay: "1.5s" }} />
+          <Image src="/clinko/diamond_icon.png" alt="" width={200} height={200} sizes="(min-width: 768px) 144px, 96px" className="w-full animate-float drop-shadow-[0_16px_24px_rgba(168,85,247,0.5)]" style={{ animationDelay: "1.5s" }} />
         </motion.button>
       </div>
 
       {/* pitch + CTAs */}
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.8, duration: 0.9, ease }}
-        className="relative text-center"
-      >
+      <div className="relative animate-[hero-rise_0.8s_cubic-bezier(0.22,1,0.36,1)_backwards] text-center">
         <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-white/45">By AKgroupz · Android</p>
         <h1 className="mt-3 text-[2.6rem] font-semibold leading-[0.95] tracking-[-0.04em] text-white">
           Play. Win. <span className="font-serif font-normal italic text-amber-300">Repeat.</span>
@@ -445,7 +440,7 @@ function MobileHero({ storeUrl }: { storeUrl?: string }) {
             Play a demo <ArrowDown className="size-4" />
           </a>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

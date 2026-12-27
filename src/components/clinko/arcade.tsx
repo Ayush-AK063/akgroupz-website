@@ -431,7 +431,7 @@ function ScratchGame({ onWin }: { onWin: (w: Win) => void }) {
   return (
     <div className="mx-auto flex max-w-xl flex-col items-center gap-6">
       <div className="relative w-full overflow-hidden rounded-3xl shadow-[0_30px_80px_-20px_rgba(168,85,247,0.6)]">
-        <Image src="/clinko/scratch_board.png" alt="" width={1388} height={883} className="w-full" />
+        <Image src="/clinko/scratch_board.png" alt="" width={1388} height={883} sizes="(min-width: 640px) 576px, 92vw" className="w-full" />
         <div className="absolute left-[30.3%] top-[21.5%] grid h-[16.8%] w-[40.3%] place-items-center">
           <span className="text-[clamp(1.1rem,4.5vw,2rem)] font-black tracking-tight text-amber-300">+{reward} 💎</span>
         </div>

@@ -91,6 +91,7 @@ function StepCard({ step, i, progress }: { step: Step; i: number; progress: Moti
             alt=""
             width={180}
             height={180}
+            sizes="(min-width: 640px) 128px, 80px"
             className="w-full animate-float drop-shadow-[0_20px_30px_rgba(0,0,0,0.5)] transition-transform duration-500 group-hover:-rotate-6 group-hover:scale-110"
             style={{ animationDelay: `${i * 0.8}s` }}
           />

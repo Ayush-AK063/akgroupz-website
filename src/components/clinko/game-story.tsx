@@ -196,11 +196,11 @@ function StoryPanel({ panel, index, t }: { panel: Panel; index: number; t: Motio
             style={{ y: artY, rotate: artRotate }}
             className="absolute right-[2%] top-[18%] z-20 w-[30%] max-w-[190px] sm:right-[8%] lg:right-[4%]"
           >
-            <Image src={panel.art} alt="" width={260} height={260} className="w-full drop-shadow-[0_30px_40px_rgba(0,0,0,0.5)]" />
+            <Image src={panel.art} alt="" width={260} height={260} sizes="(min-width: 640px) 190px, 30vw" className="w-full drop-shadow-[0_30px_40px_rgba(0,0,0,0.5)]" />
           </motion.div>
           {!panel.noCoins && (
             <motion.div style={{ y: textY }} className="absolute bottom-[14%] left-[4%] z-20 w-[16%] max-w-[90px] animate-float sm:left-[10%]">
-              <Image src={index % 2 ? "/clinko/diamond_icon.png" : "/clinko/coin_icon.png"} alt="" width={120} height={120} className="w-full" />
+              <Image src={index % 2 ? "/clinko/diamond_icon.png" : "/clinko/coin_icon.png"} alt="" width={120} height={120} sizes="90px" className="w-full" />
             </motion.div>
           )}
         </div>

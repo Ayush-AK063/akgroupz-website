@@ -254,3 +254,11 @@ html[data-theme="light"]:has(.themed) {
     transform: translateY(180%);
   }
 }
+
+/* First view of the Clinko page on phones: readable from the first frame, then it settles. */
+@keyframes hero-rise {
+  from { opacity: 0.3; transform: translateY(24px); }
+}
+@keyframes hero-pop {
+  from { opacity: 0.3; transform: scale(0.75) rotate(-14deg); }
+}
