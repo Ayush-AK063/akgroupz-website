@@ -175,5 +175,6 @@ export const CLINKO_FAQ: Faq[] = [
   { q: "Is Clinko real or fake?", a: "It is a real app on Google Play with a company behind it. [Here is how to check that yourself](/products/clinko/is-clinko-real)." },
   { q: "Which games does Clinko have?", a: "Nine: Spin & Win, Scratch Cards, Daily Quiz, Clinko Got Latent, Tic Tac Toe, Balloon Pop, Dice Roll, Flip the Coin and Future Games. [The rules of all games](/products/clinko/games)." },
   { q: "How do I redeem my coins?", a: "Open the Rewards tab. It shows what is available in your country and how many coins it takes. Rewards open country by country, India first. [How Clinko works, step by step](/products/clinko/how-it-works)." },
+  { q: "Is Clinko the same as Cliniko?", a: "No. Clinko by AKgroupz is a rewards app with games for Android. Cliniko is software for clinics from another company. The two have nothing to do with each other." },
   { q: "Who can use Clinko?", a: "People aged 18 and over, with an Android phone, in the countries where the app is offered." },
 ];

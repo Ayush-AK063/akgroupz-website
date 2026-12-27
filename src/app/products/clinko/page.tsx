@@ -20,7 +20,7 @@ import { clinkoApp, JsonLd, pageMeta, playUrl, questions, trail } from "@/lib/se
 const clinko = { ...products.find((p) => p.slug === "clinko")!, storeUrl: playUrl("clinko-page") };
 
 export const metadata = pageMeta({
-  title: "Clinko: Free Rewards App. Play Games, Earn Coins, Redeem",
+  title: "Clinko App by AKgroupz: Free Rewards App for Android",
   description: "Clinko by AKgroupz is a free rewards app for Android. Spin, scratch, play the daily quiz and more, collect coins and redeem them for rewards in the app. 18+.",
   path: "/products/clinko",
   image: "clinko",
