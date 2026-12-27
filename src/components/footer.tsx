@@ -7,12 +7,6 @@ import { products } from "@/data/products";
 import { Container } from "./container";
 import { LogoFull } from "./logo";
 
-const socials = [
-  { label: "LinkedIn", href: site.socials.linkedin },
-  { label: "Instagram", href: site.socials.instagram },
-  { label: "X / Twitter", href: site.socials.x },
-].filter((s) => s.href !== "#"); // shown as soon as there is a real address in data/site.ts
-
 export function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-line bg-ink pt-14 text-fg">
@@ -51,10 +45,10 @@ export function Footer() {
             <a href={`mailto:${site.email}`} className="w-fit py-1.5 text-sm text-muted transition-colors hover:text-fg">
               {site.email}
             </a>
-            {socials.map((s) => (
-              <FooterLink key={s.label} href={s.href}>
+            {site.socials.map((s) => (
+              <a key={s.label} href={s.href} target="_blank" rel="me noreferrer" className="w-fit py-1.5 text-sm text-muted transition-colors hover:text-fg">
                 {s.label}
-              </FooterLink>
+              </a>
             ))}
           </FooterCol>
         </div>

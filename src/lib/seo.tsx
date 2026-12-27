@@ -48,7 +48,6 @@ export function JsonLd({ data }: { data: object | object[] }) {
 }
 
 const ORG = { "@id": `${site.url}/#company` };
-const social = Object.values(site.socials).filter((s) => s !== "#");
 
 export const company = {
   "@type": "Organization",
@@ -64,7 +63,7 @@ export const company = {
   areaServed: "Worldwide",
   contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: site.email, availableLanguage: ["en", "hi"] },
   knowsAbout: ["Mobile app development", "Website development", "Mobile games", "Rewards apps"],
-  ...(social.length && { sameAs: social }),
+  sameAs: site.socials.map((s) => s.href),
 };
 
 export const website = { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, alternateName: site.alsoCalled, publisher: ORG, inLanguage: [...LANGS] };
