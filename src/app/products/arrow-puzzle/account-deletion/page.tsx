@@ -34,7 +34,7 @@ export default function AccountDeletionPage() {
           </ol>
           <p className="mt-8 leading-relaxed text-white/70">
             No longer have the app? Write to{" "}
-            <a href="mailto:info@akgroupz.in?subject=Delete%20my%20Arrow%20Puzzle%20account" className="text-white underline underline-offset-4">info@akgroupz.in</a>{" "}
+            <a href="mailto:clinko.support@gmail.com?subject=Delete%20my%20Arrow%20Puzzle%20account" className="text-white underline underline-offset-4">clinko.support@gmail.com</a>{" "}
             from the email address of the Google account you play with, and we delete it for you.
           </p>
           <div className="mt-8 space-y-3 border-t border-white/10 pt-8 text-sm leading-relaxed text-white/60">

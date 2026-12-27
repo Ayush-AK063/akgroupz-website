@@ -27,13 +27,14 @@ export const ARROW_PRIVACY: LegalDocument = {
     {
       "heading": "Who else sees it",
       "paragraphs": [
-        "Google handles the sign-in, and Supabase stores our accounts and the progress for us. We do not sell your data. What the companies behind the ads receive stands in the next part."
+        "Google handles the sign-in, and Supabase stores our accounts and the progress for us. Small updates of the app come from Expo: when the app looks for one, Expo receives your IP address, the version of the app and a random number that stands for this installation. We do not sell your data. What the companies behind the ads receive stands in the next part."
       ]
     },
     {
       "heading": "Ads",
       "paragraphs": [
         "The game shows ads. Unity LevelPlay finds them for us: it asks several ad networks at once, Unity Ads, Google AdMob, Meta Audience Network, InMobi and Liftoff, and shows the best offer. To choose, show and count ads and to stop fraud, these companies receive from your phone its advertising ID, its IP address (which also tells roughly where you are), what kind of phone it is, and which ads you saw or tapped. We do not give them your name, your email address or your progress.",
+        "In some countries, such as those of the European Union, the United Kingdom and Switzerland, we ask you before the first ad how your data may be used. You can change your answer at any time under Settings, Ad choices.",
         "You can delete the advertising ID or switch off personal ads in the settings of your phone. How these companies handle data: unity.com/legal/privacy-policy, policies.google.com/privacy, facebook.com/privacy/policy, inmobi.com/privacy-policy and liftoff.ai/privacy-policy."
       ]
     },
@@ -46,7 +47,7 @@ export const ARROW_PRIVACY: LegalDocument = {
     {
       "heading": "How long we keep it",
       "paragraphs": [
-        "We keep your account and your progress until you delete them. You can do that yourself: open your profile, then Settings, then Delete your account. Everything we keep about you is then removed from our server and from that phone at once. You can also write to info@akgroupz.in from the same email address."
+        "We keep your account and your progress until you delete them. You can do that yourself: open your profile, then Settings, then Delete your account. Everything we keep about you is then removed from our server and from that phone at once. You can also write to clinko.support@gmail.com from the same email address."
       ]
     },
     {
@@ -58,7 +59,7 @@ export const ARROW_PRIVACY: LegalDocument = {
     {
       "heading": "Changes and contact",
       "paragraphs": [
-        "When this policy changes, the date at the top changes too. Questions and complaints: info@akgroupz.in"
+        "When this policy changes, the date at the top changes too. Questions and complaints: clinko.support@gmail.com"
       ]
     }
   ]
@@ -120,7 +121,7 @@ export const ARROW_TERMS: LegalDocument = {
     {
       "heading": "Law and contact",
       "paragraphs": [
-        "These terms follow the laws of India. Questions and complaints: info@akgroupz.in"
+        "These terms follow the laws of India. Questions and complaints: clinko.support@gmail.com"
       ]
     }
   ]
