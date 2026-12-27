@@ -3,7 +3,7 @@ import type { LegalDocument } from "./clinko-legal";
 
 export const ARROW_PRIVACY: LegalDocument = {
   "title": "Privacy Policy",
-  "lastUpdated": "26 December 2026",
+  "lastUpdated": "27 December 2026",
   "intro": [],
   "sections": [
     {
@@ -27,7 +27,14 @@ export const ARROW_PRIVACY: LegalDocument = {
     {
       "heading": "Who else sees it",
       "paragraphs": [
-        "Google handles the sign-in, and Supabase stores our accounts and the progress for us. We do not sell your data and we do not show ads in this game."
+        "Google handles the sign-in, and Supabase stores our accounts and the progress for us. We do not sell your data. What the companies behind the ads receive stands in the next part."
+      ]
+    },
+    {
+      "heading": "Ads",
+      "paragraphs": [
+        "The game shows ads. Unity LevelPlay finds them for us: it asks several ad networks at once, Unity Ads, Google AdMob, Meta Audience Network, InMobi and Liftoff, and shows the best offer. To choose, show and count ads and to stop fraud, these companies receive from your phone its advertising ID, its IP address (which also tells roughly where you are), what kind of phone it is, and which ads you saw or tapped. We do not give them your name, your email address or your progress.",
+        "You can delete the advertising ID or switch off personal ads in the settings of your phone. How these companies handle data: unity.com/legal/privacy-policy, policies.google.com/privacy, facebook.com/privacy/policy, inmobi.com/privacy-policy and liftoff.ai/privacy-policy."
       ]
     },
     {
@@ -59,7 +66,7 @@ export const ARROW_PRIVACY: LegalDocument = {
 
 export const ARROW_TERMS: LegalDocument = {
   "title": "Terms & Conditions",
-  "lastUpdated": "26 December 2026",
+  "lastUpdated": "27 December 2026",
   "intro": [],
   "sections": [
     {
@@ -78,6 +85,12 @@ export const ARROW_TERMS: LegalDocument = {
       "heading": "Playing",
       "paragraphs": [
         "You may play the game for your own enjoyment. Do not copy it, take it apart, use bots or changed versions of the app, or disturb it for others. We can close an account that does."
+      ]
+    },
+    {
+      "heading": "Ads in the game",
+      "paragraphs": [
+        "Each time you clear a level, it counts after you have watched an ad to the end. If you close the ad early, or no ad is available, it does not count yet and you can try again. Before a hint an ad may be shown too, and the pages around the game, such as your profile, the shop and the settings, show ads."
       ]
     },
     {
