@@ -1,19 +1,17 @@
-import type { Metadata } from "next";
-import { products } from "@/data/products";
 import { Stage } from "@/components/arrow/stage";
 import { Hero, HeroName } from "@/components/arrow/hero";
 import { Lands, Rule, Wall } from "@/components/arrow/story";
 import { Play } from "@/components/arrow/play";
 import { Shop } from "@/components/arrow/shop";
 import { End, Facts } from "@/components/arrow/end";
+import { arrowApp, JsonLd, pageMeta, trail } from "@/lib/seo";
 
-const arrow = products.find((p) => p.slug === "arrow-puzzle")!;
-
-export const metadata: Metadata = {
-  title: `${arrow.name} — ${arrow.tagline}`,
-  description: arrow.summary,
-  openGraph: { title: arrow.name, description: arrow.tagline, images: ["/arrow-puzzle/icon.webp"] },
-};
+export const metadata = pageMeta({
+  title: "Arrow Puzzle by AKgroupz: 100 Tap-Away Arrow Levels",
+  description: "Arrow Puzzle is a free logic game for Android with 100 picture boards in ten lands. Tap the arrows away in the right order, in 2D or 3D. Try real levels here.",
+  path: "/products/arrow-puzzle",
+  image: "arrow-puzzle",
+});
 
 /*
  * One 3D scene stands behind the whole page (components/arrow/world), and every <Stop> below is a stop of the arrow's flight, in this order.
@@ -22,6 +20,7 @@ export const metadata: Metadata = {
 export default function ArrowPuzzlePage() {
   return (
     <div className="arrow-page">
+      <JsonLd data={[arrowApp, trail([["Arrow Puzzle", "/products/arrow-puzzle"]])]} />
       <div data-arrow className="relative isolate bg-[#040a20] text-white">
         <HeroName />
         <Stage />

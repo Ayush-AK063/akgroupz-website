@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { langOf } from "@/data/guides/types";
 import { site } from "@/data/site";
 import { Logo } from "./logo";
 import { ThemeSwitch } from "./theme-switch";
@@ -14,8 +15,8 @@ const links = [
   { href: "/#approach", label: "How we work" },
 ];
 
-/** Pages that can be black or white; they carry the class "themed" (see globals.css). */
-const canSwitch = (path: string) => path === "/" || /\/(privacy-policy|terms-and-conditions)$/.test(path);
+/** Pages that can be black or white; they carry the class "themed" (see globals.css): home, legal pages and everything made with components/article.tsx. */
+const canSwitch = (path: string) => path === "/" || langOf(path) !== "en" || /^\/(about|guides)(\/|$)|\/(privacy-policy|terms-and-conditions|games|how-it-works|is-clinko-real|how-to-play)$|^\/products\/arrow-puzzle\/levels/.test(path);
 
 export function Nav() {
   const themed = canSwitch(usePathname());

@@ -53,7 +53,7 @@ const panels: Panel[] = [
     id: "quiz",
     tag: "Daily Quiz",
     title: ["Know it?", "Win it."],
-    body: "Thousands of fresh questions with an India-first twist. Answer right, stack coins, come back tomorrow for more.",
+    body: "Thousands of fresh general knowledge questions. Answer right, stack coins, come back tomorrow for more.",
     feature: { icon: Sparkles, label: "New questions every day", pill: "5k+" },
     bg: "#0b1642",
     glow: "99 102 241",

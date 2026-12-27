@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { products, type Product } from "@/data/products";
+import { playUrl } from "@/lib/seo";
 import { Container } from "../container";
 import { ProductLoop } from "../product-loop";
 import { Title } from "./kit";
@@ -57,7 +58,7 @@ function Card({ product, tone, soft, picture }: { product: Product; tone: string
             See {product.name} <ArrowRight className="size-4" />
           </Link>
           {product.storeUrl && (
-            <a href={product.storeUrl} target="_blank" rel="noreferrer" className="relative z-10 py-2 text-[0.95rem] font-medium underline decoration-white/35 decoration-2 underline-offset-[6px] transition-colors hover:decoration-white">
+            <a href={playUrl("home")} target="_blank" rel="noreferrer" className="relative z-10 py-2 text-[0.95rem] font-medium underline decoration-white/35 decoration-2 underline-offset-[6px] transition-colors hover:decoration-white">
               Get it on Google Play
             </a>
           )}

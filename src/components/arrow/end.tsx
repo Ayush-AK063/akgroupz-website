@@ -49,7 +49,12 @@ export function Facts() {
             </div>
           ))}
         </dl>
-        <p className="mt-16 flex flex-wrap gap-x-6 gap-y-3 text-sm text-white/60">
+        <p className="mt-14 flex flex-wrap gap-x-7 gap-y-3 font-medium text-white">
+          <Link href="/products/arrow-puzzle/how-to-play" prefetch={false} className="underline decoration-[#ffb327] decoration-2 underline-offset-[6px]">How to play</Link>
+          <Link href="/products/arrow-puzzle/levels" prefetch={false} className="underline decoration-[#ffb327] decoration-2 underline-offset-[6px]">All 100 levels with solutions</Link>
+          <Link href="/guides/how-to-solve-arrow-puzzles" prefetch={false} className="underline decoration-[#ffb327] decoration-2 underline-offset-[6px]">Tips for arrow puzzles</Link>
+        </p>
+        <p className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm text-white/60">
           <Link href="/products/arrow-puzzle/privacy-policy" className="underline underline-offset-4 hover:text-white">Privacy Policy</Link>
           <Link href="/products/arrow-puzzle/terms-and-conditions" className="underline underline-offset-4 hover:text-white">Terms &amp; Conditions</Link>
           <Link href="/products/arrow-puzzle/account-deletion" className="underline underline-offset-4 hover:text-white">Delete your account</Link>

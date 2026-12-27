@@ -48,7 +48,7 @@ export function enquiryText(e: Enquiry, receivedAt: string) {
       `Team:      ${e.brief.team.join(", ")}`,
     );
   }
-  lines.push(``, `MESSAGE`, e.message, ``, `Received ${receivedAt} from ${site.url.replace(/^https?:\/\//, "")}${e.page ?? "/"}`, `Reply to this email to answer ${e.name} directly.`);
+  lines.push(``, `MESSAGE`, e.message, ``, `Received ${receivedAt} from ${site.url.replace(/^https?:\/\/(www\.)?/, "")}${e.page ?? "/"}`, `Reply to this email to answer ${e.name} directly.`);
   return lines.join("\n");
 }
 
@@ -70,7 +70,7 @@ export function enquiryHtml(e: Enquiry, receivedAt: string) {
     </td></tr>`;
 
   const firstName = esc(e.name.split(" ")[0]);
-  const host = site.url.replace(/^https?:\/\//, "");
+  const host = site.url.replace(/^https?:\/\/(www\.)?/, "");
   const replyHref = `mailto:${encodeURIComponent(e.email)}?subject=${encodeURIComponent(`Re: ${enquirySubject(e)}`)}`;
 
   return `<!doctype html>

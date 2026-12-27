@@ -43,7 +43,7 @@ export const products: Product[] = [
     features: [
       { icon: "/clinko/spin_wheel.png", title: "Spin & Win", body: "A classic wheel with server-verified outcomes — every spin is fair and auditable." },
       { icon: "/clinko/scratch_card_icon.png", title: "Scratch Cards", body: "Reveal diamonds anytime. Instant, tactile, and genuinely fun." },
-      { icon: "/clinko/earn_daily_quiz_icon.png", title: "Daily Quiz", body: "Thousands of fresh questions — general knowledge with an India-first twist." },
+      { icon: "/clinko/earn_daily_quiz_icon.png", title: "Daily Quiz", body: "Thousands of fresh general knowledge questions, with new ones every day." },
       { icon: "/clinko/clinko_latent_icon.png", title: "Clinko Got Latent", body: "Our original guessing game. Nail it exactly or come close — both pay." },
       { icon: "/clinko/tic_tac_toe.png", title: "Tic Tac Toe", body: "Beat the board, collect coins. Simple rules, quick wins." },
       { icon: "/clinko/balloon_pop_icon.png", title: "Balloon Pop", body: "Fast reflex rounds built for one-thumb play." },
@@ -53,7 +53,7 @@ export const products: Product[] = [
     ],
     steps: [
       { title: "Play", body: "Pick any of 9 games, daily bonuses or hourly chests." },
-      { title: "Earn", body: "Every round adds coins. Invite friends to multiply them." },
+      { title: "Earn", body: "Win rounds, claim bonuses and invite friends to collect more coins." },
       { title: "Redeem", body: "Turn your coins into exciting rewards — the more you play, the more you unlock." },
     ],
   },

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/data/site";
+import { FOREIGN, listPath } from "@/data/guides";
+import { WORDS } from "@/data/guides/words";
 import { products } from "@/data/products";
 import { Container } from "./container";
 import { LogoFull } from "./logo";
@@ -15,7 +17,7 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-line bg-ink pt-14 text-fg">
       <Container className="relative z-10">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-[2fr_1fr_1fr_1fr] md:gap-12">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-[1.7fr_1fr_1.35fr_1fr_1fr] md:gap-10">
           <div className="col-span-2 max-w-sm md:col-span-1">
             <LogoFull className="-ml-1 h-auto w-44" />
             <p className="mt-5 text-sm leading-relaxed text-muted">{site.description}</p>
@@ -29,7 +31,16 @@ export function Footer() {
                 </FooterLink>
               ))}
           </FooterCol>
+          <FooterCol title="Guides">
+            <FooterLink href="/products/clinko/how-it-works">How Clinko works</FooterLink>
+            <FooterLink href="/guides/play-games-and-earn-rewards">Play and earn games</FooterLink>
+            <FooterLink href="/guides/games-that-give-gift-cards">Games that give gift cards</FooterLink>
+            <FooterLink href="/guides/real-or-fake-earning-app">Legit or fake earning app</FooterLink>
+            <FooterLink href="/products/arrow-puzzle/levels">Arrow Puzzle levels</FooterLink>
+            <FooterLink href="/guides">All guides</FooterLink>
+          </FooterCol>
           <FooterCol title="Company">
+            <FooterLink href="/about">About us</FooterLink>
             <FooterLink href="/#services">Services</FooterLink>
             <FooterLink href="/#demos">Live demos</FooterLink>
             <FooterLink href="/#approach">How we work</FooterLink>
@@ -47,7 +58,11 @@ export function Footer() {
           </FooterCol>
         </div>
 
-        <div className="mt-14 flex flex-col justify-between gap-2 border-t border-line pt-6 pb-[16vw] text-xs text-muted sm:flex-row">
+        <p className="mt-12 flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm text-muted">
+          <span className="text-fg">Guides in</span>
+          {FOREIGN.map((l) => <a key={l} href={listPath(l)} hrefLang={l} lang={l} className="py-1.5 transition-colors hover:text-fg">{WORDS[l].name}</a>)}
+        </p>
+        <div className="mt-6 flex flex-col justify-between gap-2 border-t border-line pt-6 pb-[16vw] text-xs text-muted sm:flex-row">
           <span>© {new Date().getFullYear()} {site.name}. All rights reserved.</span>
           <span>Made with care in {site.location}.</span>
         </div>

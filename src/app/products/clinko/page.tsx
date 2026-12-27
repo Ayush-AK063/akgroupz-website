@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { Metadata } from "next";
 import { Download } from "lucide-react";
 import { products } from "@/data/products";
 import { ButtonLink, Container, Eyebrow } from "@/components/ui";
@@ -13,18 +12,25 @@ import { Arcade } from "@/components/clinko/arcade";
 import { GameStory } from "@/components/clinko/game-story";
 import { HowItWorks } from "@/components/clinko/how-it-works";
 import { MobileCta } from "@/components/clinko/mobile-cta";
+import { ClinkoAnswers } from "@/components/clinko/answers";
+import { CLINKO_VERSIONS } from "@/data/guides";
+import { CLINKO_FAQ } from "@/data/guides/clinko";
+import { clinkoApp, JsonLd, pageMeta, playUrl, questions, trail } from "@/lib/seo";
 
-const clinko = products.find((p) => p.slug === "clinko")!;
+const clinko = { ...products.find((p) => p.slug === "clinko")!, storeUrl: playUrl("clinko-page") };
 
-export const metadata: Metadata = {
-  title: `${clinko.name} — ${clinko.tagline}`,
-  description: clinko.summary,
-};
-
+export const metadata = pageMeta({
+  title: "Clinko: Free Rewards App. Play Games, Earn Coins, Redeem",
+  description: "Clinko by AKgroupz is a free rewards app for Android. Spin, scratch, play the daily quiz and more, collect coins and redeem them for rewards in the app. 18+.",
+  path: "/products/clinko",
+  image: "clinko",
+  languages: CLINKO_VERSIONS,
+});
 
 export default function ClinkoPage() {
   return (
     <div className="bg-[#07040f]">
+      <JsonLd data={[clinkoApp, questions(CLINKO_FAQ), trail([["Clinko", "/products/clinko"]])]} />
       <BurstLayer />
       <ClinkoHero storeUrl={clinko.storeUrl} />
       {clinko.storeUrl && <MobileCta storeUrl={clinko.storeUrl} />}
@@ -152,6 +158,7 @@ export default function ClinkoPage() {
             </Reveal>
           </div>
           <HowItWorks steps={clinko.steps ?? []} />
+          <ClinkoAnswers />
 
           <Reveal className="mt-16 sm:mt-20">
             <div className="relative flex flex-col items-center gap-8 overflow-hidden rounded-[32px] border border-white/10 bg-[radial-gradient(120%_100%_at_50%_0%,#4c1d95_0%,#1a0b30_55%,#0c0616_100%)] px-6 py-10 text-center sm:p-16">
