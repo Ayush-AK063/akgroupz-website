@@ -1,30 +1,29 @@
-export function LogoMark({ className = "size-8" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <defs>
-        <linearGradient id="ak-g" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#c3b4ff" />
-          <stop offset="0.55" stopColor="#8b6cff" />
-          <stop offset="1" stopColor="#ffb547" />
-        </linearGradient>
-      </defs>
-      <rect x="1" y="1" width="38" height="38" rx="11" fill="#0c0c13" stroke="url(#ak-g)" strokeWidth="1.5" />
-      {/* A */}
-      <path d="M9 29 L16 11 L23 29" fill="none" stroke="url(#ak-g)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M12 23 H20" stroke="url(#ak-g)" strokeWidth="2.6" strokeLinecap="round" />
-      {/* K */}
-      <path d="M26 11 V29 M26 21 L32 11 M27.5 19 L32.5 29" fill="none" stroke="url(#ak-g)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
+/* eslint-disable @next/next/no-img-element -- small finished files, nothing to optimise */
+/* The logo of AK Groupz. The pictures in public/logo are cut from the original by website-home-scene/logo. */
+
+/** Only the three people: for small places, where the letters of the whole logo cannot be read. */
+export function LogoMark({ className = "h-7 w-auto" }: { className?: string }) {
+  return <img src="/logo/emblem.webp" width={150} height={89} alt="" className={className} />;
 }
 
+/** The three people and the name beside them, for the menu. */
 export function Logo() {
   return (
     <span className="flex items-center gap-2.5">
       <LogoMark />
-      <span className="text-[17px] font-semibold tracking-tight">
-        AK<span className="text-muted">groupz</span>
+      <span className="font-display text-[1.05rem] leading-none font-bold tracking-[0.01em] whitespace-nowrap">
+        AK GROUP<span className="text-[#ff9d14] light:text-[#e06c00]">Z</span>
       </span>
     </span>
+  );
+}
+
+/** The whole logo; on white pages its letters are dark. */
+export function LogoFull({ className = "" }: { className?: string }) {
+  return (
+    <>
+      <img src="/logo/full-dark.webp" width={460} height={307} alt="AK Groupz" loading="lazy" className={`${className} light:hidden`} />
+      <img src="/logo/full-light.webp" width={460} height={307} alt="AK Groupz" loading="lazy" className={`${className} hidden light:block`} />
+    </>
   );
 }

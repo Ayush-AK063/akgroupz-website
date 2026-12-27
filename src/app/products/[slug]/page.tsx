@@ -10,7 +10,7 @@ import { FeatureGrid } from "@/components/feature-grid";
 type Props = { params: Promise<{ slug: string }> };
 
 // Products with a hand-built page of their own (e.g. /products/clinko) are skipped here.
-const customPages = ["clinko"];
+const customPages = ["clinko", "arrow-puzzle"];
 
 export function generateStaticParams() {
   return liveProducts.filter((p) => !customPages.includes(p.slug)).map((p) => ({ slug: p.slug }));

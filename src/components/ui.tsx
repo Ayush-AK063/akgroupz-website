@@ -3,9 +3,7 @@ import type { ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Magnetic } from "./motion";
 
-export function Container({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <div className={`mx-auto w-full max-w-7xl px-5 sm:px-8 ${className}`}>{children}</div>;
-}
+export { Container } from "./container";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (

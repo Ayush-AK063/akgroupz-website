@@ -81,7 +81,7 @@ export function enquiryHtml(e: Enquiry, receivedAt: string) {
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:20px;overflow:hidden;box-shadow:0 10px 40px rgba(40,20,90,0.08)">
         <tr><td style="background:#0b0a12;background-image:linear-gradient(135deg,#1b1336 0%,#0b0a12 70%);padding:28px 32px">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-            <td style="color:#ffffff;font-size:20px;font-weight:700;letter-spacing:-0.5px">AK<span style="color:#a48bff">groupz</span></td>
+            <td style="color:#ffffff;font-size:20px;font-weight:700;letter-spacing:-0.5px">AK GROUP<span style="color:#ff9d14">Z</span></td>
             <td align="right"><span style="display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(164,139,255,0.18);color:#cbbcff;font-size:12px">${esc(e.topic)}</span></td>
           </tr></table>
           <div style="margin-top:22px;color:#ffffff;font-size:26px;line-height:1.2;font-weight:600;letter-spacing:-0.6px">

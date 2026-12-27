@@ -1,51 +1,22 @@
-import { Hero } from "@/components/sections/hero";
-import { Marquee } from "@/components/sections/marquee";
-import { Studio } from "@/components/sections/studio";
-import { Services } from "@/components/sections/services";
-import { Products } from "@/components/sections/products";
-import { Builder } from "@/components/sections/builder";
-import { Approach } from "@/components/sections/approach";
-import { Contact } from "@/components/sections/contact";
-import { MHero } from "@/components/mobile/hero";
-import { MStudio } from "@/components/mobile/studio";
-import { MServices } from "@/components/mobile/services";
-import { MProducts } from "@/components/mobile/products";
-import { MBuilder } from "@/components/mobile/builder";
-import { MApproach } from "@/components/mobile/approach";
-import { MContact } from "@/components/mobile/contact";
+import { Contact } from "@/components/home/contact";
+import { Demos } from "@/components/home/demos";
+import { displayFont } from "@/components/home/kit";
+import { Process } from "@/components/home/process";
+import { Products } from "@/components/home/products";
+import { Story } from "@/components/home/story";
+import { Reveals } from "@/components/reveals";
 
-// Each section has a desktop layout (md and up) and a phone layout (below md).
-// The anchor id lives on the wrapper so nav links work on both.
+// Every part is there once, for all screen sizes, and comes as plain HTML from the server. What moves is moved by CSS;
+// scripts only say when. The one exception is the film behind the story (home/film), which starts after the text is there.
 export default function Home() {
   return (
-    <>
-      <Hero />
-      <MHero />
-      <Marquee />
-      <div id="studio">
-        <Studio />
-        <MStudio />
-      </div>
-      <div id="services">
-        <Services />
-        <MServices />
-      </div>
-      <div id="products">
-        <Products />
-        <MProducts />
-      </div>
-      <div id="build">
-        <Builder />
-        <MBuilder />
-      </div>
-      <div id="approach">
-        <Approach />
-        <MApproach />
-      </div>
-      <div id="contact">
-        <Contact />
-        <MContact />
-      </div>
-    </>
+    <div className={`home themed bg-ink text-fg ${displayFont}`}>
+      <Story />
+      <Demos />
+      <Products />
+      <Process />
+      <Contact />
+      <Reveals />
+    </div>
   );
 }

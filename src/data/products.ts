@@ -58,6 +58,23 @@ export const products: Product[] = [
     ],
   },
   {
+    slug: "arrow-puzzle",
+    name: "Arrow Puzzle",
+    status: "soon",
+    category: "Mobile game · Puzzle",
+    tagline: "Every arrow has a way out.",
+    summary:
+      "A hundred boards packed with arrows, across ten lands from the sea floor to a golden castle. Tap them away in the right order until nothing is left.",
+    colors: { from: "#0c7dff", to: "#ffb327", glow: "rgba(12,125,255,0.45)" },
+    icon: "/arrow-puzzle/icon.webp",
+    platforms: ["Android"],
+    highlights: [
+      { title: "100", body: "boards, each one a picture" },
+      { title: "10", body: "lands to climb through" },
+      { title: "162", body: "things in the shop" },
+    ],
+  },
+  {
     slug: "lab-web",
     name: "Web platform",
     status: "building",
