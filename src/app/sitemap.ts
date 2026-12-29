@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { BLOG, postPath, POSTS } from "@/data/blog";
 import { DATES, GUIDE_LANDS, landPath, LEVELS_PATH } from "@/data/arrow-guide";
 import { CLINKO_TEXTS, CLINKO_VERSIONS, clinkoPath, FOREIGN, guidePath, GUIDES, LIST_VERSIONS, listPath, type Versions, versionsOf } from "@/data/guides";
 import { CLINKO_PAGES } from "@/data/guides/clinko";
@@ -7,6 +8,8 @@ import { absolute } from "@/lib/seo";
 
 /** Change this day when the home page or a product page gets new content; search engines stop believing dates that move by themselves. */
 const PAGES = "2026-12-27";
+/** The same for the pages that list the guides. */
+const LISTS = "2026-12-29";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const page = (path: string, lastModified = PAGES) => ({ url: absolute(path), lastModified });
@@ -22,7 +25,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/products/arrow-puzzle/how-to-play", DATES.updated),
     page(LEVELS_PATH, DATES.updated),
     ...GUIDE_LANDS.map((l) => ({ ...page(landPath(l), DATES.updated), images: l.levels.map((v) => absolute(`/arrow-puzzle/levels/level-${v.n}.svg`)) })),
-    ...LANGS.map((l) => ({ ...page(listPath(l)), ...inAll(LIST_VERSIONS) })),
+    page(BLOG, POSTS[0].published),
+    ...POSTS.map((p) => page(postPath(p), p.updated)),
+    ...LANGS.map((l) => ({ ...page(listPath(l), LISTS), ...inAll(LIST_VERSIONS) })),
     ...GUIDES.map((g) => ({ ...page(guidePath(g), g.updated), ...inAll(versionsOf(g)) })),
     ...["clinko", "arrow-puzzle"].flatMap((a) => ["privacy-policy", "terms-and-conditions", "account-deletion"].map((p) => page(`/products/${a}/${p}`))),
   ];

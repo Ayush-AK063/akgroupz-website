@@ -1,0 +1,26 @@
+/* Our own 3D pictures for the reading pages: public/pics/<name>.webp with width and height. */
+export const PICS: Record<string, [w: number, h: number]> = {
+  wheel: [476, 458],
+  coin: [480, 472],
+  diamond: [479, 461],
+  scratch: [464, 480],
+  quiz: [361, 355],
+  dice: [480, 430],
+  balloon: [467, 480],
+  tictactoe: [459, 458],
+  chest: [480, 368],
+  future: [460, 471],
+  flip: [480, 450],
+  latent: [480, 464],
+  clinko: [480, 480],
+  arrow: [480, 476],
+  santa: [480, 417],
+  gift: [298, 298],
+  friends: [298, 298],
+  calendar: [440, 440],
+  hourglass: [298, 298],
+  tasks: [380, 380],
+  "land-1": [480, 611],
+  "land-5": [480, 611],
+  "land-10": [480, 611]
+};

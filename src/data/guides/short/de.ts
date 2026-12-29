@@ -1,0 +1,777 @@
+export const SHORT_DE = `
+@ start mit-clinko-anfangen
+T Mit Clinko anfangen: die ersten zehn Minuten
+H Mit Clinko anfangen: deine ersten zehn Minuten
+S Installiere Clinko aus Google Play, melde dich mit Google an und beginne mit dem kostenlosen Rad. Zehn ruhige Minuten reichen, um alles zu verstehen.
+? Was brauchst du zum Anmelden? | *Ein Google-Konto | Eine Telefonnummer | Eine Bankkarte :: Es gibt nur einen Knopf: Continue with Google. Kein neues Passwort. > 1
+? Womit fängst du am besten an? | Tic Tac Toe | *Mit dem Rad | Mit den Würfeln :: Das Rad ist kostenlos und bringt Diamanten, und die öffnen die anderen Spiele. > 2
+? Was kostet eine Runde an Geld? | Einen kleinen Einsatz | *Gar nichts :: In Clinko kann man nichts kaufen, nicht einmal aus Versehen. > 3
+# Installieren und anmelden
++ Öffne Google Play und suche nach "Clinko". Der Hersteller heißt AKgroupz.
++ Tippe auf **Continue with Google** und wähle dein Konto.
++ Hat dir jemand einen Code geschickt? Gib ihn ein, bevor du deine erste Münze abholst. Danach geht es nicht mehr.
+# Was du in den ersten zehn Minuten tun kannst
+X Das Rad einmal drehen und die Diamanten abholen
+X Ein Rubbellos freirubbeln
+X Den Tagesbonus abholen
+X Eine leichte Runde Tic Tac Toe spielen
+X Die Aufgaben öffnen und sehen, was heute dran ist
+X Auf die Bestenliste schauen, wie weit die anderen sind
+# Münzen und Diamanten sind zweierlei
+| | Diamanten | Münzen
+| Woher | Rad, Rubbellose | Spiele, Aufgaben, Boni, Freunde
+| Wofür | Um eine Runde zu starten | Prämien und dein Platz in der Bestenliste
+| Kann man sie kaufen? | Nein | Nein
+Mehr dazu: [so sammelst du Diamanten](@diamonds).
+# Warum vor dem Gewinn ein Video kommt
+Ein Gewinn zählt erst, wenn du ihn abgeholt hast, und davor läuft meistens ein kurzes Video. Dieses Video bezahlt die Gewinne, und deshalb zahlst du nie. Schließt du es mittendrin, kommt nichts dazu.
+! Schalte vorher dein VPN aus. Mit VPN öffnet sich die App nicht. Die [wenigen Regeln](@rules) sind schnell gelesen.
+Q Ist Clinko kostenlos? :: Ja, ganz. Es gibt nichts zu kaufen und kein Abo. Die App lebt von Werbung.
+Q Wie alt muss ich sein? :: 18 Jahre oder älter.
+Q Gibt es Clinko fürs iPhone? :: Nein, im Moment nur für Android.
+
+@ spin-win clinko-gluecksrad
+T Clinko-Glücksrad: wie es funktioniert und was es bringt
+H Das Glücksrad in Clinko: so drehst du, und das bringt es
+S Das Rad ist kostenlos und bringt 1 bis {spinMax} Diamanten. Kleine Gewinne kommen oft, große selten. Mit Diamanten startest du die Spiele um Münzen.
+? Was gewinnst du am Rad? | *Diamanten | Münzen | Gutscheine :: Diamanten sind deine Eintrittskarte für die anderen Spiele. > 1
+? Du tippst etwas fester. Was ändert sich? | Das Rad dreht weiter | *Nichts :: Das Ergebnis wird auf unserem Server gezogen, sobald du tippst. > 2
+? Zehn kleine Gewinne hintereinander. Und Drehung elf? | Jetzt kommt ein großer | *Dieselben Chancen :: Das Rad hat kein Gedächtnis. > 2
+# So drehst du
++ Öffne das Rad auf dem Home- oder Games-Bildschirm.
++ Tippe einmal auf den Knopf und lass es drehen.
++ Schau das kurze Video und hol die Diamanten ab. Erst dann gehören sie dir.
+# Wer entscheidet, wo es stehen bleibt
+Nicht dein Finger und nicht das Rad. Wenn du tippst, zieht unser Server das Ergebnis mit festen Chancen, und das Rad dreht sich zu diesem Feld. So bleibt es fair: Niemand kann das Ergebnis auf dem Handy ändern.
+% wheel | Sieh selbst, wie sich der Zufall verhält
+# Was du mit den Diamanten machst
+Die meisten Spiele kosten {play} Diamanten pro Runde. Ein paar Drehungen bezahlen also eine Runde [Quiz](@quiz) oder [Tic Tac Toe](@tictactoe). Dort hast du das Ergebnis selbst in der Hand, und dort gibt es die Münzen.
+# Mach das, lass das
+g Gute Idee oder nicht? | Gute Idee | Lieber nicht
+y Erst drehen, dann spielen :: Das Rad ist kostenlos und füllt deine Diamanten auf.
+n Das Video schließen, sobald der Gewinn zu sehen ist :: Dann ist der Gewinn nicht abgeholt.
+n Jemanden für einen "Rad-Trick" bezahlen :: Das Ergebnis ist nicht auf dem Handy, also kann es dort auch nichts ändern.
+y Eine Pause machen, wenn kein Video lädt :: Manchmal gibt es gerade keins. Versuch es etwas später.
+Q Kann ich am Rad Münzen gewinnen? :: Nein, das Rad bringt Diamanten. Münzen kommen aus Spielen, Aufgaben und Boni.
+Q Gibt es bessere Zeiten zum Drehen? :: Nein. Die Chancen sind den ganzen Tag gleich.
+Q Warum ist mein Gewinn nicht angekommen? :: Meistens wurde das Video zu früh geschlossen oder das Internet war kurz weg. Passiert es öfter, schreib uns im Support-Chat.
+
+@ scratch clinko-rubbellos
+T Clinko-Rubbellose: kostenlose Diamanten und so geht's
+H Rubbellose in Clinko: rubbeln, schauen, abholen
+S Ein Los kostet nichts und verbirgt 1 bis {scratchMax} Diamanten. Rubble, bis es sich von selbst öffnet, schau das kurze Video, und sie gehören dir.
+? Musst du alles freirubbeln? | Ja, bis in die Ecke | *Nein, es öffnet sich selbst :: Wenn genug frei ist, geht das Los von allein auf. > 1
+? Ist es wichtig, wo du anfängst? | *Nein | Ja, in der Mitte :: Was darunter liegt, steht schon fest. > 2
+? Was kostet ein Los? | *Nichts | {play} Diamanten :: Rad und Rubbellos sind die beiden kostenlosen Spiele. > 3
+# So rubbelst du
++ Öffne das Los und reib mit dem Finger über die silberne Schicht.
++ Wenn nur noch wenig übrig ist, öffnet es sich von selbst.
++ Hol die Diamanten nach dem kurzen Video ab.
+# Was darunter liegt, steht schon fest
+Der Gewinn wird auf unserem Server gezogen, bevor du ihn siehst. Schnell, langsam, links oder rechts: Das macht keinen Unterschied. Hab Spaß am Rubbeln und such keinen Trick darin.
+# Rad oder Rubbellos?
+| | Rad | Rubbellos
+| Preis | Kostenlos | Kostenlos
+| Gewinn | 1 bis {spinMax} Diamanten | 1 bis {scratchMax} Diamanten
+| Gefühl | Mal wenig, mal viel | Klein, aber stetig
+Nimm beides. Zusammen füllen sie deine Diamanten am schnellsten.
+# Was viele glauben
+= Die Lose links sind besser. :: Kein Los weiß, wo es liegt. Jedes wird für sich gezogen.
+= Nach vielen kleinen kommt ein großes. :: Jedes Los fängt bei null an. Es kennt das letzte nicht.
+= Langsam rubbeln hilft. :: Der Gewinn steht fest, bevor du das Los berührst.
+= Zum Rubbeln brauche ich Diamanten. :: Nein. Es ist umgekehrt: Rubbeln bringt welche.
+Q Wie viele Diamanten sind auf einem Los? :: Im Moment 1 bis {scratchMax}. Wir können die Zahlen ändern; es gilt, was die App zeigt.
+Q Das Los geht nicht auf. Was nun? :: Rubble einen größeren Teil frei. Bleibt es zu, schließ das Spiel und öffne es neu.
+Q Wofür sind die Diamanten gut? :: Sie starten Runden, zum Beispiel Quiz oder Tic Tac Toe. Alles dazu: [Diamanten](@diamonds).
+
+@ quiz clinko-quiz
+T Clinko-Quiz: Regeln, Zeit und Tipps für mehr Richtige
+H Das Quiz in Clinko: fünf Fragen, je zwanzig Sekunden
+S Eine Runde hat fünf Fragen mit je 20 Sekunden. Für jede richtige Antwort gibt es Münzen, und die Fragen sind jedes Mal neu.
+? Wie viel Zeit hast du pro Frage? | 10 Sekunden | *20 Sekunden | Eine Minute :: Genug, um in Ruhe zu lesen, zu wenig, um nachzuschlagen. > 1
+? Was passiert nach einer falschen Antwort? | Die Runde ist vorbei | *Die nächste Frage kommt :: Die Münzen für die richtigen behältst du. > 1
+? Welches Spiel belohnt, was du weißt? | Das Rad | Die Würfel | *Das Quiz :: Hier wird nichts gezogen. Nur deine Antwort zählt. > 2
+# So läuft eine Runde
++ Starte die Runde. Sie kostet {play} Diamanten.
++ Lies die Frage und wähle eine Antwort, bevor die Zeit um ist.
++ Am Ende siehst du, wie viele richtig waren, und holst alle Münzen auf einmal ab.
+# Probier die zwanzig Sekunden hier aus
+% round | Fünf kleine Fragen gegen die Uhr
+# Fünf Gewohnheiten, die helfen
+- **Lies die ganze Frage.** Ein kleines "not" dreht alles um.
+- **Streich zuerst das Unmögliche.** Zwischen zwei wählt es sich leichter als zwischen vier.
+- **Bleib bei der ersten Idee,** wenn du unsicher bist. Eine leere Antwort ist nie richtig.
+- **Spiel, wenn du wach bist,** nicht kurz vor dem Einschlafen.
+- **Merk dir, was du nicht wusstest.** Die Frage kommt nicht wieder, das Thema schon.
+# Was nicht hilft
+!! Die Antwort zu suchen dauert länger, als du Zeit hast. Und mehrere Konten, Skripte oder eine veränderte App führen zur Sperre, nicht zu mehr Münzen.
+Q Wiederholen sich die Fragen? :: Nein, jede Runde bringt neue.
+Q Was ist, wenn mitten in der Runde das Internet ausfällt? :: Eine Frage ohne Antwort zählt als leer. Spiel dort, wo die Verbindung stabil ist.
+Q In welcher Sprache sind die Fragen? :: Auf Englisch. Einfaches Schulenglisch reicht.
+
+@ tictactoe clinko-tic-tac-toe
+T Tic Tac Toe in Clinko: so gewinnst du auf jeder Stufe
+H Tic Tac Toe in Clinko: so gewinnst du, und so verlierst du nie
+S Drei in einer Reihe bringen Münzen: bis zu {hard} auf Schwer. Sogar ein Unentschieden wird belohnt. Mit zwei Gewohnheiten verlierst du kaum noch.
+? Welches Feld ist am Anfang am besten? | *Die Mitte oder eine Ecke | Ein Randfeld :: Von dort sind die meisten Reihen offen. > 2
+? Was bringt ein Unentschieden? | Nichts | *Ein paar Münzen :: Weniger als ein Sieg, aber mehr als nichts. > 1
+? Die andere Seite hat zwei in einer Reihe. Und nun? | Meine Reihe weiterbauen | *Blockieren :: Kannst du nicht sofort gewinnen, geht Blockieren vor. > 3
+# Was eine Runde bringt
+| Stufe | Sieg | Unentschieden
+| Leicht | {easy} Münzen | {drawEasy} Münzen
+| Mittel | {medium} Münzen | {drawMedium} Münzen
+| Schwer | {hard} Münzen | {drawHard} Münzen
+Eine Runde kostet {play} Diamanten. Die Münzen gehören dir, sobald du sie abgeholt hast.
+# Der erste Zug
+Nimm eine Ecke oder die Mitte. Die Mitte liegt in vier Reihen, eine Ecke in drei, ein Randfeld nur in zwei. Hat die andere Seite schon die Mitte, nimm eine Ecke und bleib ruhig.
+# Drei Fragen vor jedem Zug
++ Kann ich jetzt gewinnen? Dann tu es.
++ Kann die andere Seite im nächsten Zug gewinnen? Dann blockiere.
++ Gibt es ein Feld, das zwei Reihen auf einmal öffnet? Das heißt Gabel und lässt sich nicht aufhalten.
+# Hier üben
+% tictactoe | Ein Feld ohne Münzen und ohne Uhr
+Q Welche Stufe soll ich wählen? :: Fang mit Leicht an. Verlierst du dort nicht mehr, geh höher. Schwer bringt am meisten, und ein Unentschieden dort mehr als ein Sieg auf Leicht.
+Q Kann man auf Schwer gewinnen? :: Gegen jemanden, der keine Fehler macht, endet es unentschieden. Deshalb ist ein Unentschieden auf Schwer etwas wert.
+Q Spiele ich gegen Menschen? :: Nein, gegen die App.
+
+@ latent clinko-got-latent-geheime-zahl
+T Clinko Got Latent: so geht das Spiel mit der geheimen Zahl
+H Clinko Got Latent: finde die geheime Zahl
+S Die App denkt sich eine Zahl von 0 bis 10, und du rätst. Genau getroffen bringt die meisten Münzen, aber auch knapp daneben wird belohnt.
+? Zwischen welchen Zahlen liegt die geheime? | 1 und 100 | *0 und 10 :: Elf mögliche Zahlen, alle mit derselben Chance. > 1
+? Du sagst 6, es war 7. Was bekommst du? | Nichts | *Münzen für knapp daneben :: Um eins daneben ist das zweitbeste Ergebnis. > 2
+? Welcher Tipp liegt nie weit weg? | 0 | *5 | 10 :: Von der 5 sind es höchstens fünf Schritte, in beide Richtungen. > 3
+# So spielst du
++ Starte eine Runde für {play} Diamanten.
++ Wähle eine Zahl von 0 bis 10.
++ Die geheime Zahl erscheint. Warst du nah genug dran, hol deine Münzen ab.
+# Auch knapp daneben zählt
+| Dein Tipp | Münzen im Moment
+| Genau richtig | {exact}
+| Um 1 daneben | {near}
+| Um 2 bis 5 daneben | {close}
+| Weiter weg | Keine
+# Gibt es eine kluge Zahl?
+Genau zu treffen ist reines Glück: Jede Zahl hat dieselbe Chance. Aber nah dran zu sein ist eine Frage des Platzes. Vom Rand aus ist die Hälfte der Zahlen weit weg. Von der Mitte aus keine. Probier es und achte auf die farbigen Felder.
+% latent | Wähle eine Zahl und sieh, was sie abdeckt
+# Was du nicht glauben solltest
+= Eine Zahl, die zweimal kam, kommt nicht mehr. :: Jede Runde wird neu gezogen. Die letzte ist vergessen.
+= Es gibt Listen mit den nächsten Zahlen. :: Die Zahl wird auf unserem Server gezogen, wenn die Runde beginnt. Niemand kann sie vorher kennen.
+= Mehr Diamanten erhöhen die Chance. :: Jede Runde kostet gleich viel und hat dieselben Chancen.
+Q Was heißt hier "Latent"? :: Etwas Verborgenes. Die Zahl ist da, du siehst sie nur noch nicht.
+Q Ist es ein Wissensspiel? :: Nein, ein Glücksspiel ohne Geld, mit etwas Überlegung, wohin man tippt. Willst du mit Wissen gewinnen, spiel [Quiz](@quiz).
+Q Warum habe ich weniger Münzen bekommen als ein Freund? :: Er lag wohl näher dran. Je näher, desto mehr.
+
+@ luck clinko-wuerfel-muenze-ballons
+T Würfel, Münzwurf und Ballons in Clinko: alle Regeln
+H Würfel, Münze und Ballons: drei schnelle Glücksspiele ohne Einsatz
+S Gerade oder ungerade, Münze oder Diamant, welcher Ballon? Drei Spiele von je zehn Sekunden: die Regeln, die Gewinne und welches zu dir passt.
+? Welche Wette beim Würfeln trifft öfter? | Eine genaue Zahl | *Gerade oder ungerade :: Drei von sechs Seiten gegen eine von sechs. > 1
+? Die Münze fiel viermal auf dieselbe Seite. Und jetzt? | Die andere ist dran | *Immer noch halb und halb :: Eine Münze merkt sich nichts. > 2
+? Wie viele Ballons darfst du pro Runde platzen lassen? | *Einen | Alle :: Ein Tipp, ein Ballon, ein Ergebnis. > 3
+# Würfel: sicher oder mutig
+Setz auf gerade oder ungerade, und du liegst bei der Hälfte aller Würfe richtig: 1 bis {oddMax} Münzen. Setz auf eine genaue Zahl, und du triffst einmal in sechs Würfen, bekommst dann aber 5 bis {dieMax} Münzen.
+# Flip the Coin: eine von zwei Seiten
+Wähle die Münzseite oder die Diamantseite und wirf. Halb und halb, jedes Mal. Richtig geraten bringt 1 bis {coinMax} Münzen.
+# Balloon Pop: such dir einen aus
+Mehrere Ballons schweben vor dir, und in manchen stecken Münzen, 1 bis {balloonMax}. Lass einen platzen und sieh nach. Farbe und Platz verraten nichts über den Inhalt.
+# Welches passt zu dir?
+| Wenn du magst ... | Spiel
+| Schnell und einfach | Flip the Coin
+| Dein Risiko selbst wählen | Würfel
+| Eine kleine Überraschung | Balloon Pop
+| Selbst entscheiden | [Quiz](@quiz) oder [Tic Tac Toe](@tictactoe)
+Jede Runde kostet {play} Diamanten. Das Ergebnis wird auf unserem Server gezogen, auf dem Handy hilft also kein Trick.
+# Klug spielen
+g Richtig oder falsch? | Richtig | Falsch
+n Nach fünf Nieten ist ein Gewinn fällig :: Jede Runde ist neu. Niemand schuldet dir etwas.
+y Eine genaue Zahl kommt seltener, bringt aber mehr :: Eine Seite von sechs statt drei.
+y Du kannst jederzeit aufhören :: Übrige Diamanten bleiben für morgen auf deinem Konto.
+Q Welches Spiel bringt die meisten Münzen? :: Eine Runde Tic Tac Toe auf Schwer oder ein gutes Quiz. Die Glücksspiele sind für zwischendurch.
+Q Sind die Ergebnisse fair? :: Sie werden auf unserem Server zufällig gezogen, für alle auf dieselbe Weise.
+Q Kann ich Münzen verlieren? :: Nein. Eine Runde kostet Diamanten, niemals Münzen.
+
+@ future clinko-future-games
+T Future Games in Clinko: Geschichten, in denen du wählst
+H Future Games: kurze Geschichten, und du entscheidest, wie es weitergeht
+S Future Games sind Geschichten zum Antippen. Du liest, du entscheidest, es geht weiter. Münzen gibt es nicht, nur eine gute Pause für {story} Diamanten.
+? Was sammelst du in Future Games? | Münzen | Diamanten | *Nichts, es ist eine Geschichte :: Das ist die eine Ecke von Clinko, die nur zum Spaß da ist. > 1
+? Was kostet eine Geschichte? | *{story} Diamanten | {play} Diamanten :: Weniger als die anderen Spiele. > 1
+? Kannst du falsch wählen? | Ja | *Nein, jeder Weg geht weiter :: Jede Entscheidung führt einfach woandershin. > 2
+# Was das ist
+Überall sonst in Clinko ist eine Runde nach Sekunden vorbei. Hier lässt du dir Zeit: eine kleine Szene, eine Frage und zwei oder mehr Wege. Eine Geschichte kostet {story} Diamanten und bringt keine Münzen. Das sagen wir offen, damit niemand darauf wartet.
+# So spielst du
++ Wähle Future Games auf dem Games-Bildschirm.
++ Lies die Szene und tippe auf deine Entscheidung.
++ Sieh, was daraus wird, und entscheide wieder.
+Willst du wissen, was sonst passiert wäre? Spiel noch einmal und nimm den anderen Weg.
+# Wann es das richtige Spiel ist
+- Du hast zwei Minuten und keine Lust auf Wettbewerb.
+- Ein paar Diamanten sind übrig und alle Aufgaben erledigt.
+- Du magst das "Was wäre, wenn" lieber als das "Wie viele".
+! Sammelst du für die Bestenliste? Dann spiel zuerst [Tic Tac Toe](@tictactoe) oder [Quiz](@quiz) und komm danach her.
+# Schon gewusst?
+= Warum Geschichten in einer Prämien-App? :: Weil nicht jede Pause Punkte braucht. Manche öffnen Clinko nur dafür.
+= Ist es ein Glücksspiel? :: Nein. Hier wird nichts gezogen. Die Geschichte folgt deinen Entscheidungen.
+Q Bekomme ich am Ende Münzen? :: Nein. Future Games ist das einzige Spiel ohne Gewinn.
+Q Kann ich eine Geschichte noch einmal lesen? :: Ja, so oft du willst.
+Q Sind die Geschichten für alle geeignet? :: Clinko ist für Menschen ab 18, die Geschichten also auch.
+
+@ leaderboard clinko-bestenliste-top-3
+T Clinko-Bestenliste: so kommst du in die Top 3, die Preise
+H So kommst du an die Spitze der Clinko-Bestenliste
+S Sammle von Montag bis Sonntag die meisten Münzen. Weltweit gibt es für Platz eins {first} Münzen, für zwei {second}, für drei {third} und {thirdGems} Diamanten.
+? Was entscheidet über deinen Platz? | Diamanten | *Münzen aus dieser Woche | Tage in der App :: Alle Münzen der Woche zählen, von Montag an. > 2
+? In welcher Liste gibt es Preise? | *Global | In der deines Landes :: Die Länderliste ist zum Vergleichen da. Preise und Krone gehören den Top 3 der Welt. > 1
+? Was passiert jeden Montag? | Nichts | *Alle fangen bei null an :: So hat jede Woche jeder eine neue Chance. > 3
+# Die Preise für Platz eins, zwei und drei
+| Platz weltweit | Preis
+| 1. | {first} Münzen und die Krone
+| 2. | {second} Münzen
+| 3. | {third} Münzen und {thirdGems} Diamanten
+Wenn die Woche vorbei ist, öffne **Claim Rewards**, schau ein Video und hol deinen Preis ab. Er kommt nicht von allein.
+# Was zählt und was nicht
+| Zählt | Zählt nicht
+| Münzen aus Spielen | Der Willkommensbonus
+| Tages- und Stundenbonus | Geschenke aus Aktionen
+| Aufgaben, Umfragen, Angebote | Korrekturen durch unser Team
+| Münzen für geworbene Freunde | Diamanten
+# Wann die Woche beginnt und endet
+Die Woche beginnt am Montag um 00:00 Uhr UTC, das ist in Deutschland 1 Uhr nachts im Winter und 2 Uhr im Sommer. Die Liste wird etwa jede halbe Stunde erneuert, neue Münzen sind also etwas später zu sehen.
+% clock week | Bis zum nächsten Start
+# Ein Plan für die Woche
++ **Montag:** Leg gleich los. Ein früher Vorsprung lässt die anderen arbeiten.
++ **Jeden Tag:** Tagesbonus, Tagesaufgaben und die Stundentruhe, wenn du vorbeikommst.
++ **Mit den Diamanten:** erst Rad und Rubbellos, dann gib sie für [Quiz](@quiz) und [Tic Tac Toe](@tictactoe) aus, wo du selbst entscheidest.
++ **Wenn du Zeit hast:** Eine Umfrage oder ein Angebot bringt oft mehr als eine Stunde Spielen.
++ **Sonntag:** Hol alles ab, was noch wartet. Was du nicht abholst, zählt nicht.
+# Was dich von der Liste wirft
+!! Mehrere Konten, Skripte, eine veränderte App oder ein VPN. Gesperrte Konten verschwinden aus der Liste, und der Nächste rückt auf.
+Q Warum ist mein Punktestand anders als meine Münzen? :: Die Liste zählt, was du diese Woche gesammelt hast. Im Guthaben stecken auch ältere Münzen, und eingelöste fehlen dort schon.
+Q Ich bin Erster in meinem Land. Bekomme ich etwas? :: Keinen Preis, nur das gute Gefühl. Preise und Krone gehen an die Top 3 der Welt.
+Q Zwei haben gleich viele Punkte. Wer steht vorn? :: Verlass dich besser nicht darauf: Eine Runde mehr bringt dich klar nach vorn.
+
+@ bonus clinko-tagesbonus-und-serie
+T Clinko-Tagesbonus, Stundentruhe und Serie erklärt
+H Tagesbonus, Stundentruhe und Serie: Münzen fürs Wiederkommen
+S Hol einmal am Tag den Bonus und öffne jede Stunde eine kleine Truhe. Kommst du ohne Lücke, warten größere an Tag 7, 20, 50 und 100.
+? Wie oft geht die kleine Truhe auf? | Einmal am Tag | *Jede Stunde :: Sie ist klein, aber es summiert sich. > 2
+? Du lässt einen Tag aus. Was wird aus deiner Serie? | Sie macht Pause | *Sie beginnt wieder bei Tag 1 :: Nur Tage hintereinander zählen. > 3
+? An welchem Tag wartet die erste Truhe der Serie? | Tag 3 | *Tag 7 | Tag 30 :: Danach an Tag 20, 50 und 100. > 3
+# Der Tagesbonus
+App öffnen, auf den Tagesbonus tippen, fertig. Im Moment sind es {daily} Münzen. Danach steht dort "come back tomorrow", und am nächsten Tag geht es wieder.
+# Die Stundentruhe
+Eine zweite kleine Truhe füllt sich jede Stunde neu. {hourly} Münzen sind nicht viel. Aber fünfmal an einem normalen Tag sind so viel wie der Tagesbonus, und jedes Mal dauert ein paar Sekunden.
+# Die Serie: 7, 20, 50, 100
+Jeder Tag, an dem du den Tagesbonus abholst, verlängert deine Serie um eins. An Tag 7, 20, 50 und 100 öffnet sich nach einem Video eine Truhe. Ein verpasster Tag wirft dich auf Tag 1 zurück.
+= Tag 7 :: Die erste Truhe. Eine Woche ohne Lücke, und die meisten hören schon vorher auf.
+= Tag 20 :: Jetzt ist es Gewohnheit. Das geht, während der Kaffee durchläuft.
+= Tag 50 :: Die dritte Truhe. So weit kommen wenige.
+= Tag 100 :: Die letzte. Danach beginnt der Weg von vorn.
+# So vergisst du es nicht
+X Mit etwas verbinden, das du sowieso tust, wie dem ersten Kaffee
+X Benachrichtigungen für Clinko auf dem Handy erlauben
+X Morgens abholen, nicht am Ende des Tages
+X Auf Reisen: abholen, bevor der Flugmodus angeht
+Q Zählen die Boni für die Bestenliste? :: Ja. Tagesbonus, Stundentruhe und die Truhen der Serie zählen alle für die Woche.
+Q Kann ich einen verpassten Tag nachholen? :: Nein. Die Serie beginnt neu, und die Truhen sind wieder erreichbar.
+Q Wann beginnt ein neuer Tag? :: Um Mitternacht in Indien. In Deutschland ist es dann 19:30 Uhr im Winter und 20:30 Uhr im Sommer.
+
+@ tasks clinko-aufgaben
+T Clinko-Aufgaben: täglich, wöchentlich und Hot erklärt
+H Aufgaben in Clinko: Münzen für das, was du sowieso tust
+S Es gibt Tages-, Wochen- und Hot-Aufgaben. Viele erledigen sich beim Spielen. Erst lesen, dann spielen, und eine Runde zählt doppelt.
+? Wann schaust du am besten in die Aufgaben? | *Vor dem Spielen | Nach dem Spielen :: Dann zählen dieselben Runden auch für eine Aufgabe. > 1
+? Wie oft kannst du eine Hot-Aufgabe machen? | Jeden Tag | Jede Woche | *Einmal :: Hot-Aufgaben gibt es nur einmal. > 2
+? Die Aufgabe ist fertig. Sind die Münzen da? | Ja, von selbst | *Erst nach dem Abholen :: Tippe darauf, bevor der Tag oder die Woche vorbei ist. > 3
+# Erst lesen, dann spielen
+"Spiele drei Runden Quiz" ist keine Extraarbeit, wenn du sowieso Quiz spielen wolltest. Öffne also zuerst die Aufgaben und such dir die passenden Spiele aus. Das ist der ganze Trick.
+# Drei Arten
+| | Neu | Was es ist
+| Täglich | Jede Nacht um 12 in Indien | Kleine Dinge für einen Tag
+| Wöchentlich | Montag, 12 Uhr nachts in Indien | Mehr Runden, mehr Münzen
+| Hot | Jede nur einmal | Zum Beispiel einem Kanal folgen oder Neues ausprobieren
+% clock day | Neue Tagesaufgaben in
+# So holst du sie ab
++ Öffne die Aufgabe. Der Knopf **? Rules** erklärt genau, was zählt.
++ Erledige sie. Der Balken zeigt, wie weit du bist.
++ Hol die Münzen ab. Manche Aufgaben verlangen vorher ein oder mehrere Videos, und die Zahl steht vorher da.
+# Drei Fehler
+= Morgen abholen :: Eine Tagesaufgabe verschwindet mit dem Tag, ihre Münzen auch. Hol sie am selben Tag ab.
+= Die Regeln nicht lesen :: "Gewinne drei Runden" ist etwas anderes als "spiele drei Runden".
+= Wochenaufgaben bis Sonntag liegen lassen :: Dann ist es ein Berg. Jeden Tag ein bisschen ist gar nichts.
+Q Meine Aufgabe bewegt sich nicht. Warum? :: Es zählt nur, was du nach ihrem Beginn tust. Öffne die Liste nach einer Runde noch einmal, es dauert einen Moment.
+Q Zählen Aufgaben für die Bestenliste? :: Ja, ihre Münzen zählen voll.
+Q Gibt es Aufgaben, die etwas kosten? :: Nein. Nichts in Clinko verlangt eine Zahlung.
+
+@ diamonds clinko-diamanten
+T Clinko-Diamanten: mehr bekommen und gut ausgeben
+H Diamanten in Clinko: woher sie kommen und wofür sie gut sind
+S Diamanten sind deine Eintrittskarten für die Spiele. Du bekommst sie kostenlos vom Rad und von Rubbellosen, und die meisten Runden kosten {play}.
+? Wie bekommst du Diamanten? | Kaufen | *Mit Rad und Rubbellos :: Kaufen kann man sie nicht, nicht einmal mit Münzen. > 1
+? Du hast noch {play} Diamanten. Was bringt am meisten? | Noch ein Glücksspiel | *Ein Spiel, in dem du entscheidest :: Bei Quiz und Tic Tac Toe hast du das Ergebnis selbst in der Hand. > 3
+? Verschwinden übrige Diamanten über Nacht? | Ja | *Nein :: Sie bleiben auf deinem Konto. > 2
+# Woher Diamanten kommen
+| Von | Wie viele
+| Rad | 1 bis {spinMax}, kostenlos
+| Rubbellos | 1 bis {scratchMax}, kostenlos
+| Platz drei der Bestenliste | {thirdGems}, zusammen mit Münzen
+# Was eine Runde kostet
+| Spiel | Diamanten
+| Quiz, Tic Tac Toe, Latent | {play}
+| Würfel, Flip the Coin, Balloon Pop | {play}
+| Future Games | {story}
+| Rad, Rubbellos | Kostenlos
+Die Zahlen können sich ändern. Es gilt, was in der App auf dem Knopf steht. Übrige Diamanten gehen nicht verloren.
+# Gib sie dort aus, wo du entscheidest
+Im Glücksspiel entscheidet der Zufall. Bei [Quiz](@quiz) und [Tic Tac Toe](@tictactoe) entscheidest du. Willst du Münzen, bring deine Diamanten zuerst dorthin und heb dir eine Glücksrunde als Nachtisch auf.
+# Keine Diamanten mehr?
++ Dreh das Rad, dann rubble ein Los.
++ Mach inzwischen, was keine braucht: [Tagesbonus und Stundentruhe](@bonus), [Aufgaben](@tasks), eine Umfrage.
++ Komm später wieder. Niemand muss durchspielen.
+!! Seiten mit "unbegrenzten Clinko-Diamanten" sind immer falsch. Diamanten liegen auf unserem Server, nicht auf dem Handy, also kann kein Generator welche dazutun. Sie wollen nur dein Konto.
+Q Kann ich Diamanten in Prämien tauschen? :: Nein. Prämien wählt man mit Münzen. Diamanten starten nur Runden.
+Q Kann ich einem Freund Diamanten schicken? :: Nein, jeder sammelt seine eigenen.
+Q Warum gibt es keinen Knopf zum Kaufen? :: Mit Absicht. Niemand sollte für ein Spiel zahlen, das eine Prämie verspricht.
+
+@ invite clinko-freunde-einladen
+T Freunde zu Clinko einladen: so bringt dein Code {friend} Münzen
+H Freunde zu Clinko einladen: wie der Code wirklich funktioniert
+S Für jeden Freund, der mit deinem Code kommt, spielt und die erste Münze holt, bekommst du {friend} Münzen. Truhen gibt es bei 5, 10, 15, 25 und 50 Freunden.
+? Wann kommen deine {friend} Münzen an? | Wenn der Freund installiert | *Wenn der Freund die erste Münze hat :: Die App zu installieren reicht nicht. > 1
+? Bis wann kann ein Freund den Code eingeben? | Jederzeit | *Vor der ersten Münze :: Schick den Code also zusammen mit dem Link. > 2
+? Kannst du dich mit einem zweiten Konto selbst einladen? | Ja | *Nein, beide können gesperrt werden :: Eine Person, ein Konto. > 4
+# So funktioniert es
++ Öffne **Refer & Earn** und teile deinen Code.
++ Dein Freund installiert Clinko und gibt den Code ein.
++ Dein Freund spielt ein Spiel und holt die erste Münze ab.
++ Du bekommst {friend} Münzen.
+# Warum so viele Codes nichts bringen
+Der Code lässt sich nur **vor der ersten Münze** eingeben. Die meisten spielen sofort los und suchen den Code später, und dann ist es zu spät. Schreib ihn also in dieselbe Nachricht wie den Link, mit dem Satz: "Gib zuerst den Code ein."
+# Die Truhen für mehr Freunde
+| Freunde | Zusätzliche Münzen im Moment
+| 5 | 50
+| 10 | 100
+| 15 | 150
+| 25 | 250
+| 50 | 500
+Für die Truhen zählen nur Freunde, die wirklich spielen.
+# Wen einladen, und wie
+g Würdest du das tun? | Ja | Lieber nicht
+y Freunden schicken, die kleine Spiele mögen :: Sie werden wirklich spielen, und nur das zählt.
+n Den Code unter Videos von Fremden schreiben :: Das ist Spam. Es nervt und bringt fast nie jemanden.
+n Selbst weitere Konten anlegen :: Wir merken das, und alle können gesperrt werden.
+y Ehrlich sagen, dass es ein kleines Extra ist :: Niemand ist später enttäuscht, und dein Freund bleibt.
+Q Bekommt mein Freund für den Code etwas extra? :: Im Moment nicht. Die {friend} Münzen gehen an den, der einlädt.
+Q Der Freund ist dabei, aber ich sehe keine Münzen. :: Wahrscheinlich fehlt noch seine erste Münze, oder der Code kam zu spät. Frag nach, wie weit er ist.
+Q Zählen diese Münzen für die Bestenliste? :: Ja, in der Woche, in der sie ankommen.
+
+@ redeem clinko-muenzen-einloesen
+T Münzen in Clinko einlösen: Schritte, Dauer und Tipps
+H Von Münzen zur Prämie: so löst du in Clinko ein
+S Öffne den Tab Rewards, wähle eine Karte und gib deine Daten ein. Meist dauert es {daysFrom} bis {daysTo} Werktage. Welche Prämien es gibt, hängt vom Land ab.
+? Wo siehst du, was für dich offen ist? | Auf dieser Website | *Im Tab Rewards in der App :: Dort steht, was es in deinem Land gibt, und sonst nichts. > 1
+? Wie lange dauert ein Antrag meistens? | Eine Minute | *{daysFrom} bis {daysTo} Werktage :: Menschen sehen sich jeden Antrag an. In manchen Fällen dauert es bis zu {daysMax}. > 3
+? Wer darf dich nach einem Passwort oder Code fragen? | Unser Support | *Niemand :: Wir tun das nie. Wer fragt, gehört nicht zu uns. > 4
+# Was in deinem Land offen ist
+Wir öffnen die Prämien Land für Land, Indien war das erste. Der Tab Rewards zeigt immer den aktuellen Stand. Ist er bei dir noch leer, kannst du trotzdem schon spielen und sammeln: Deine Münzen bleiben.
+# So löst du ein
++ Öffne den Tab **Rewards**. Die kleinste Karte hat im Moment {card} Münzen.
++ Wähle eine Karte und den Weg, der dir passt.
++ Gib deine Daten sorgfältig ein. Wir fragen jedes Mal danach und behalten sie nicht in deinem Konto.
++ Schau alles noch einmal an und schick den Antrag ab. In diesem Moment gehen die Münzen vom Guthaben ab.
+# Wie lange es dauert
+Jeder Antrag steht mit seinem Stand unter **History**. Meist dauert es {daysFrom} bis {daysTo} Werktage, manchmal bis zu {daysMax}, weil wir prüfen, ob alles fair war. Kann ein Antrag nicht erfüllt werden, liest du dort den Grund.
+# Bevor du abschickst
+X Name und Daten sind genau so geschrieben, wie sie sein müssen
+X Kein VPN ist an
+X Ich benutze nur ein Konto
+X Niemand hat mich nach einem Passwort oder Code gefragt
+Q Warum wird mein Antrag noch geprüft? :: In den ersten zwei Wochen ist das normal. Danach schreib uns im Support-Chat und nenn den Tag des Antrags.
+Q Ich habe mich vertippt. Was nun? :: Schreib sofort dem Support. Solange geprüft wird, können wir oft noch helfen.
+Q Wann ist mein Land dran? :: Wir nennen ein Land erst, wenn es offen ist. Schau ab und zu in den Tab Rewards.
+
+@ rules clinko-regeln
+T Clinko-Regeln: was erlaubt ist und was zur Sperre führt
+H Was du in Clinko darfst, und was ein Konto sperrt
+S Eine Person, ein Konto, kein VPN, keine Tricks. Wer normal spielt, merkt von diesen Regeln nichts. Hier sind sie alle, in zwei Minuten.
+? Wie viele Konten darf eine Person haben? | *Eins | Zwei | So viele sie will :: Eine Person, ein Konto. > 1
+? Die App geht nicht auf. Was prüfst du zuerst? | Den Akku | *Ob ein VPN an ist :: Mit VPN bleibt Clinko zu. > 2
+? Jemand bietet einen "Clinko Mod" mit Gratismünzen an. Was ist das? | Ein Schnäppchen | *Eine Falle :: Die Münzen liegen auf unserem Server. Eine veränderte App kann nur dein Konto stehlen. > 3
+# Erlaubt oder nicht?
+g Entscheide selbst | Erlaubt | Nicht erlaubt
+y So lange spielen, wie du willst :: Von uns aus gibt es keine Grenze. Pausen sind trotzdem eine gute Idee.
+n Ein zweites Konto für mehr Boni anlegen :: Eine Person, ein Konto. Sonst können alle gesperrt werden.
+y Bruder und Schwester, jeder mit eigenem Handy und Konto :: Zwei Personen, zwei Konten. Alles gut.
+n Mit einem VPN spielen :: Die App öffnet sich damit nicht.
+n Ein Programm für dich tippen lassen :: Unser Server erkennt solche Muster.
+y Den Support fragen, wenn etwas unklar ist :: Immer. Dafür ist der Chat da.
+# Warum kein VPN und kein Emulator
+Werbekunden zahlen für echte Menschen in einem echten Land. Mit VPN, gerootetem Handy oder Emulator am Computer kann das niemand wissen, und dann zahlt niemand. Deshalb bleibt die App in diesen Fällen zu. VPN aus, Clinko neu öffnen, fertig.
+# Was zur Sperre führt
+- Mehrere Konten einer Person
+- Veränderte Versionen der App, "Mods", Programme, die von selbst tippen
+- Erfundene Antworten in Umfragen
+- Sich selbst mit dem eigenen Code einladen
+!! Ein gesperrtes Konto kann weder spielen noch einlösen und fällt aus der Bestenliste. Das ist es nicht wert.
+# Gehen ist auch einfach
+Du kannst dein Konto selbst in der App löschen. Wir schicken dir einen Code per E-Mail, damit es niemand anders für dich tut. Wird gerade ein Antrag auf eine Prämie geprüft, warte erst ab, bis er fertig ist.
+Q Ich wurde gesperrt und habe nichts getan. Was nun? :: Schreib dem Support und erzähl, was passiert ist. Ein Mensch sieht es sich an.
+Q Darf ich Clinko unter 18 benutzen? :: Nein, Clinko ist für Menschen ab 18.
+Q Darf ich auf zwei Handys spielen? :: Mit demselben Konto ja. Auf einem neuen Handy musst du vielleicht bestätigen, dass du es bist.
+
+@ a-start arrow-puzzle-erste-schritte
+T Arrow Puzzle für Einsteiger: Regeln und erste Level
+H Arrow Puzzle für Einsteiger: die Regeln in zwei Minuten
+S Tippe auf einen Pfeil, und er fliegt vom Feld, wenn vor seiner Spitze nichts im Weg ist. Sind alle weg, ist das Level geschafft. Ohne Uhr, ohne Sackgasse.
+? Wann kann ein Pfeil gehen? | Immer | *Wenn der Weg vor der Spitze frei ist :: Es zählt nur, was davor liegt, nicht dahinter. > 1
+? Wie viel Zeit hast du? | Eine Minute | *So viel du willst :: In Arrow Puzzle gibt es keine Uhr. > 3
+? Kannst du ein Feld verderben? | *Nein | Ja, mit falscher Reihenfolge :: Ein Pfeil, der geht, macht nur Platz. > 3
+# Die eine Regel
+Jeder Pfeil schaut in eine Richtung. Folge ihr mit den Augen von der Spitze bis zum Rand. Nichts im Weg? Tippen. Ein anderer Pfeil? Dann muss der zuerst weg.
+# Probier es aus
+% board 1,2 | Zwei echte Felder aus dem Spiel
+# Was schiefgehen kann
+Ein falscher Tipp kostet eins deiner drei Herzen, und der Pfeil kommt zurück. Das ist alles. Es gibt keine Uhr und keine Sackgasse: Jeder Pfeil, der geht, macht nur mehr Platz. Ein Feld ist also immer lösbar, egal was du vorher getippt hast.
+# Drei Tipps für den ersten Abend
++ Schau zuerst auf die Ränder. Pfeile, die dort nach außen zeigen, sind fast immer frei.
++ Schau nach jedem Pfeil auf die Lücke, die er lässt. Sein Nachbar ist jetzt oft frei.
++ Du steckst fest? Nimm einen Hinweis. Du hast drei pro Level, und sie sind zum Benutzen da.
+! Das Spiel wird gerade getestet und ist im Store noch nicht für alle offen. [Über das Spiel](/products/arrow-puzzle) (auf Englisch)
+Q Kostet Arrow Puzzle etwas? :: Nein, es ist kostenlos.
+Q Kann ich ohne Internet spielen? :: Ja. Die Level gehen offline. Nur der Shop braucht eine Verbindung.
+Q Was kommt nach den ersten Leveln? :: Größere Felder: von 7 Pfeilen bis 79. Dann helfen die [Tipps für schwere Level](@a-hard).
+
+@ a-stars arrow-puzzle-sterne-und-raenge
+T Arrow Puzzle: 3 Sterne, XP und der höchste Rang
+H Herzen, Sterne und Ränge in Arrow Puzzle
+S Sterne sind die Herzen, die dir bleiben: ohne Fehler drei. Jedes neue Level bringt XP, und XP bringen dich von Rookie bis Mythic.
+? Ein falscher Tipp. Wie viele Sterne? | Drei | *Zwei | Einer :: Drei Herzen minus eins. > 1
+? Was bringt ein Level beim zweiten Mal? | Nichts | *Wieder goldene Pfeile :: Einen pro Stern, jedes Mal. XP gibt es nur einmal. > 2
+? Welcher Rang ist der höchste? | Hero | Champion | *Mythic :: Er beginnt bei 12.200 XP. > 3
+# So bekommst du drei Sterne
+Jedes Level beginnt mit drei Herzen. Jeder falsche Tipp kostet eins, und was übrig bleibt, sind deine Sterne. Drei Sterne heißen also nicht schnell, sondern sorgfältig. Zweimal schauen, einmal tippen. Ein Hinweis kostet kein Herz.
+# Was ein Level bringt
+| Für | XP
+| Das geschaffte Level | {xpLevel}
+| Jeden Pfeil auf dem Feld | {xpArrow}
+| Jeden Stern | {xpStar}
+Ein Feld mit 40 Pfeilen und drei Sternen bringt 130 XP und 3 goldene Pfeile. XP gibt es einmal pro Level, goldene Pfeile jedes Mal.
+# Die zehn Ränge
+| Rang | Ab XP
+| Rookie, Scout, Ranger | 0, 220, 700
+| Ace, Master, Hero | 1.500, 2.600, 3.900
+| Legend, Champion | 5.200, 7.400
+| Titan, Mythic | 9.800, 12.200
+# Schneller aufsteigen
+= Weitergehen :: XP kommen aus neuen Leveln, und spätere Felder haben mehr Pfeile. Jedes neue Level ist also mehr wert als das letzte.
+= Fehlende Sterne nachholen :: Jeder Stern, den du noch nicht hattest, bringt {xpStar} XP, auch in alten Leveln.
+= Keine Eile :: Es gibt keine Uhr. Ein verlorenes Herz kostet einen Stern, langsames Schauen kostet nichts.
+Q Verliere ich Sterne, wenn ich beim zweiten Mal schlechter spiele? :: Nein, dein bestes Ergebnis bleibt.
+Q Was passiert ohne Herzen? :: Das Level ist verloren, und du spielst es noch einmal. Sonst wird dir nichts genommen.
+Q Kann jeder Mythic werden? :: Ja. Drei Sterne in allen 100 Leveln bringen 14.072 XP, mehr als nötig.
+Q Kosten Hinweise einen Stern? :: Nein. Nur falsche Tipps.
+
+@ a-shop arrow-puzzle-goldene-pfeile
+T Goldene Pfeile in Arrow Puzzle: bekommen und ausgeben
+H Goldene Pfeile: wie du sie sammelst und was du damit machst
+S Jeder Stern eines geschafften Levels ist ein goldener Pfeil, jedes Mal. Im Shop werden daraus Farben, Spuren, Effekte und das 3D-Feld.
+? Wie viele goldene Pfeile bringt ein Level mit drei Sternen? | Einen | *Drei | Zehn :: Einen für jeden Stern. > 1
+? Kann man goldene Pfeile kaufen? | Ja | *Nein, nur sammeln :: Es gibt sie nur fürs Spielen. > 1
+? Wo legst du an, was du im Shop geholt hast? | *Unter Customize | Das geht von selbst :: Der Shop verkauft, Customize legt es an. > 2
+# Woher sie kommen
+| Für | Goldene Pfeile
+| Jeden Stern eines geschafften Levels | 1
+| Das letzte Level einer Welt, einmal | {landGift} extra
+Du kannst jedes Level wiederholen, und es zählt jedes Mal. Kaufen kann man sie nicht, und außerhalb des Spiels sind sie nichts wert. Sie sind da, damit dein Spiel nach dir aussieht.
+# Was es im Shop gibt
+162 Dinge in 24 Arten: Farben und Formen für die Pfeile, Spuren, Töne, Hintergründe und mehr. Hol etwas im Shop und öffne dann **Customize**, um es anzulegen. Wechseln kannst du, so oft du willst.
+# Das 3D-Feld
+Für {board3d} goldene Pfeile, einmalig, gibt es das Feld in 3D. Die Pfeile liegen dann vor dir wie auf einem Tisch. Das Rätsel bleibt gleich, und du kannst jederzeit zurück zu 2D.
+# Was zuerst?
+- **Das 3D-Feld,** wenn du die größte Veränderung auf einmal sehen willst.
+- **Eine Spur,** weil du sie bei jedem Pfeil siehst.
+- **Farben,** wenn du die Pfeile schlecht auseinanderhalten kannst.
+! Nichts im Shop macht ein Level leichter. Es geht nur um Aussehen und Klang, und das ist Absicht.
+Q Brauche ich für den Shop Internet? :: Ja, zum Holen. Was du schon hast, geht auch offline.
+Q Wie sammle ich schnell? :: Wiederhole Level, die du ohne Nachdenken mit drei Sternen schaffst.
+Q Sind meine Sachen weg, wenn ich das Handy wechsle? :: Nein, wenn du angemeldet bist. Sie gehören zu deinem Konto.
+
+@ a-lands arrow-puzzle-zehn-welten
+T Die 10 Welten von Arrow Puzzle: 100 Level bis zum Schloss
+H Zehn Welten, hundert Level: die Reise durch Arrow Puzzle
+S Von der Tiefsee bis zum goldenen Schloss: Jede Welt hat zehn Level, eigene Bilder und am Ende ein Abzeichen. Die Felder wachsen von 7 auf 79 Pfeile.
+? Wie viele Level hat jede Welt? | Fünf | *Zehn | Zwanzig :: Zehn Welten mit zehn Leveln sind hundert. > 1
+? Wie öffnet sich das nächste Level? | Mit goldenen Pfeilen | *Wenn das vorige geschafft ist :: Eins nach dem anderen. Vorkaufen geht nicht. > 2
+? Was wartet am Ende einer Welt? | *Ein Abzeichen und goldene Pfeile | Nichts :: Und der Weg in die nächste Welt. > 2
+# Die zehn Welten
+| Level | Welt
+| 1 bis 10 | Tiefsee
+| 11 bis 20 | Sonneninsel
+| 21 bis 30 | Hohe Hügel
+| 31 bis 40 | Weiter Himmel
+| 41 bis 50 | Weltraum
+| 51 bis 60 | Land der Süßigkeiten
+| 61 bis 70 | Eisland
+| 71 bis 80 | Tal der Dinosaurier
+| 81 bis 90 | Zauberwald
+| 91 bis 100 | Goldenes Schloss
+# So kommst du voran
+Schaff ein Level, und das nächste öffnet sich. Nach dem zehnten Level einer Welt bekommst du ihr Abzeichen und einmalig {landGift} goldene Pfeile. Dann beginnt die nächste Welt mit neuen Bildern: Jedes Feld ist eine Zeichnung aus Pfeilen, vom Tropfen bis zum Drachen.
+# Wo es schwer wird
+= Level 1 bis 10 :: 7 bis 23 Pfeile. Zum Lernen gemacht.
+= Level 32, der Drachen am Himmel :: Hier sind am Anfang zum ersten Mal nur zwei Pfeile frei.
+= Level 49, die Galaxie :: Von 41 Pfeilen kann nur einer zuerst gehen.
+= Ab Level 71 :: 59 Pfeile und mehr. Jetzt hilft Ordnung mehr als Tempo.
+# Wenn ein Level nicht klappt
++ Nimm einen Hinweis. Er zeigt einen Pfeil, der frei ist.
++ Leg das Handy eine Weile weg. Klingt albern und hilft.
++ Schau dir die Lösung an: Der [Level-Ratgeber](/products/arrow-puzzle/levels) (auf Englisch) zeigt für alle 100 Felder die Reihenfolge als Zeichnung.
+Q Kann ich ein Level überspringen? :: Nein, aber jedes ist lösbar, und die Lösungen stehen auf unserer Website.
+Q Kann ich in eine frühere Welt zurück? :: Ja, jederzeit, und jedes geschaffte Level bringt wieder goldene Pfeile.
+Q Kommen noch mehr Welten? :: Wir beginnen mit 100 Leveln. Mehr gibt es, wenn viele das Schloss erreicht haben.
+
+@ a-hard arrow-puzzle-schwere-level
+T Schwere Level in Arrow Puzzle: ein volles Feld lösen
+H Schwere Level in Arrow Puzzle: so findest du in ein volles Feld
+S Auf einem schweren Feld sind am Anfang nur ein oder zwei Pfeile frei. Such sie am Rand und folge dann der Lücke, die jeder Pfeil hinterlässt.
+? Fünfzig Pfeile, einer ist frei. Wo schaust du? | In der Mitte | *Am Rand :: Dort ist der Weg nach draußen am kürzesten. > 1
+? Ein Pfeil ist blockiert. Wem folgst du? | Seinem Ende | *Dem Pfeil, der ihn blockiert :: Der muss zuerst weg. Stell dort dieselbe Frage. > 2
+? Was ist auf einem großen Feld mehr wert? | Tempo | *Eine feste Reihenfolge :: Es gibt keine Uhr, aber nur drei Herzen. > 3
+# Erst der Rand, dann das Innere
+Geh mit den Augen einmal um das Feld. Ein Pfeil am Rand, der nach außen zeigt, hat den kürzesten Weg und ist meistens frei. Auf den vollsten Feldern ist am Anfang genau einer frei, also lass dir für den ersten Blick Zeit.
+# Vom blockierten Pfeil rückwärts
++ Such dir einen Pfeil aus, den du loswerden willst.
++ Schau, was vor seiner Spitze liegt. Dieser Pfeil muss zuerst weg.
++ Schau, was vor diesem liegt, und so weiter.
++ Der letzte in der Kette ist frei. Tippe darauf, und die Kette löst sich von hinten auf.
+# Probier es mit Level 49
+Von 41 Pfeilen kann am Anfang nur einer gehen. Danach öffnet sich das Feld Stück für Stück, wie ein Knoten, der sich lockert.
+% board 49 | Die Galaxie, eines der vollsten Felder
+# Fünf Fehler, die Herzen kosten
+= Tippen, weil er "frei aussieht" :: Folge der Linie bis ganz zum Rand. Lange Pfeile kreuzen sie oft weit weg.
+= Auf dem Feld hin und her springen :: Bleib dort, wo du gerade einen entfernt hast. Da wird etwas Neues frei.
+= Bei langen Pfeilen nur die Spitze ansehen :: Ihr Körper geht um Ecken und blockiert mehrere andere.
+= Hinweise sparen :: Du hast drei pro Level, und am Ende sind sie weg. Benutze sie.
+= Verärgert weiterspielen :: Drei Herzen sind in zehn Sekunden weg. Das Feld wartet auf dich.
+Q Gibt es ein Level ohne Lösung? :: Nein. Jedes Feld ist geprüft, und ein Pfeil, der geht, macht es nur leichter.
+Q Helfen die Tipps auch in anderen Pfeilspielen? :: Ja, in allen mit derselben Regel. Mehr in [sieben Tipps für Pfeil-Puzzles](@arrows).
+Q Welches Level ist das schwerste? :: Das größte hat 79 Pfeile. Viele finden die mit einem einzigen freien Pfeil schwerer, etwa 49 oder 68.
+`;
+
+export const GENERAL_DE = `
+@ play mit-spielen-geld-verdienen
+T Mit Spielen Geld verdienen: So funktionieren die Apps (2027)
+H Mit Spielen Geld verdienen: was wirklich dahintersteckt
+S Kostenlose Prämienspiele zeigen Werbung und geben einen Teil davon als Münzen oder Punkte an die Spieler weiter. Ein kleines Extra, kein Gehalt.
+D Geld verdienen mit Spielen, ohne Einzahlung: wie kostenlose Spiele-Apps Prämien geben können, was realistisch ist und woran du eine seriöse App erkennst.
+? Wer bezahlt die Gewinne eines kostenlosen Spiels? | Die anderen Spieler | *Die Werbekunden :: Sie zahlen jedes Mal einen kleinen Betrag, wenn jemand eine Werbung sieht. > 1
+? Ein Spiel will eine Einzahlung, bevor du gewinnen kannst. Was tust du? | Wenig einzahlen | *Schließen :: Das ist keine Prämien-App mehr, sondern Spielen mit eigenem Geld. > 2
+? Kann dir jemand sagen, wie viel du am Tag bekommst? | Ja | *Nein :: Das hängt vom Land, von der Werbung und von der Zeit ab. > 4
+# Wie ein kostenloses Spiel Gewinne geben kann
+Ein Werbekunde zahlt der App jedes Mal einen kleinen Betrag, wenn jemand eine Werbung sieht. Die App behält einen Teil und macht aus einem anderen Münzen für dich. Deshalb sind die Gewinne klein, und deshalb läuft davor fast immer ein Video.
+# Kostenlos spielen oder um Geld spielen
+| | Kostenlose Prämien-App | Spiel um echtes Geld
+| Was es kostet | Nichts | Eintritt, Einzahlung oder Einsatz
+| Was du verlieren kannst | Zeit | Dein Geld
+| Wer die Gewinne bezahlt | Die Werbekunden | Die anderen Spieler
+Will ein Spiel Geld, bevor du gewinnen kannst, schließ es.
+# Welche Arten von Spielen es gibt
+- **Glück:** Räder, Rubbellose, Würfel. Runden von wenigen Sekunden. [So sieht es innen aus](@spin).
+- **Können:** Fragen, Tic Tac Toe, Rätsel. Hier zählt, was du weißt.
+- **Bestenlisten ohne Eintritt:** Die Fleißigsten der Woche bekommen etwas extra.
+[Clinko](@clinko) ist unsere App, lies es also mit diesem Wissen: Sie ist kostenlos, hat neun schnelle Spiele und jede Woche eine Bestenliste. Prämien öffnen Land für Land, Indien zuerst.
+# Wahr oder falsch?
+g Entscheide, bevor du die Antwort liest | Wahr | Falsch
+y Die Prämien hängen von deinem Land ab :: Werbekunden zahlen überall anders, und nicht jede Karte gibt es überall.
+n Mit genug Zeit ersetzt es einen Job :: Nein. Es ist ein Extra für zwischendurch. Wer mehr verspricht, will etwas von dir.
+n Eine seriöse App braucht die PIN deiner Karte :: Nie. Um dir etwas zu geben, braucht niemand eine PIN.
+y Mit VPN öffnen sich viele dieser Apps nicht :: Werbekunden zahlen für echte Menschen in einem echten Land.
+# So nutzt du deine Zeit besser
++ Komm jeden Tag: Serien und Tagesbonus machen die wenigste Mühe.
++ Schau zuerst in die Aufgaben, denn Spielen zählt oft auch dafür.
++ Spiel dort, wo du entscheidest und nicht das Glück: Fragen, Tic Tac Toe.
++ Lös früh etwas Kleines ein. Dann weißt du, ob die App Wort hält.
+# Bevor du installierst
+X Ich kenne das Minimum zum Einlösen
+X Ich weiß, wie lange es dauert und was es in meinem Land gibt
+X Ich habe die neuesten Bewertungen gelesen, nicht die besten
+X Ich weiß, wer hinter der App steht
+Die ganze Liste steht hier: [seriös oder Betrug?](@legit)
+Q Kann man mit Spielen wirklich Geld verdienen? :: Ja, aber im Kleinen. Kostenlose Spiele geben einen Teil ihrer Werbeeinnahmen weiter, als Münzen oder Punkte. Wer ein Gehalt verspricht, sagt nicht die Wahrheit.
+Q Mit welchen Spielen kann ich etwas verdienen? :: Mit Glücksrädern, Rubbellosen, Quizspielen, kurzen Rätseln und Spielen mit Aufgaben. Wichtiger als die Art ist die App: kostenlos, aus einem offiziellen Store und mit klaren Regeln.
+Q Gibt es Spiele zum Geldverdienen ohne Einzahlung? :: Ja, kostenlose Prämien-Apps wollen keine Einzahlung. Manche tauschen Punkte ab einem Minimum gegen Gutscheine oder andere Prämien. Schau vorher nach, gegen welche. Verlangt ein Spiel vor der Auszahlung eine Einzahlung, lass es.
+Q Welches Spiel gibt Prämien ohne Einsatz? :: Jede seriöse Prämien-App: Sie sind kostenlos und leben von Werbung. Will eine eine Einzahlung, gehört sie nicht dazu.
+Q Wie viel kann man mit Spielen verdienen? :: Wenig, und es hängt von Land, Werbung und Zeit ab. Misstraue jedem, der einen Betrag pro Tag nennt.
+Q Gibt es Spiele, die sofort auszahlen? :: Münzen kommen sofort. Das Einlösen dauert fast überall länger, weil vorher geprüft wird, ob alles fair war.
+
+@ no-investment apps-geld-verdienen-ohne-einsatz
+T Apps zum Geldverdienen ohne Einsatz: was 2027 klappt
+H Apps zum Geldverdienen ohne Einsatz: was wirklich funktioniert
+S Ohne Einsatz heißt: Du gibst Zeit, niemals Geld. Umfragen, App-Tests und Spiele mit Werbung machen das möglich, jedes mit eigenen Grenzen.
+? Was steckst du in eine App ohne Einsatz? | *Zeit | Eine kleine Einzahlung | Deine Kartendaten :: Will sie Geld, ist es nicht mehr ohne Einsatz. > 1
+? Was bringt pro Minute oft am meisten? | Das Rad | *Eine Umfrage oder ein Angebot :: Es verlangt auch mehr: Aufmerksamkeit, Daten, Geduld. > 2
+? "Zahl die Gebühr, um dein Guthaben freizuschalten." Was ist das? | Normal | *Betrug :: Keine seriöse App verlangt Geld für das, was dir gehört. > 3
+# Was "ohne Einsatz" heißt
+Dass nie Geld aus deiner Tasche geht: keine Anmeldegebühr, keine Einzahlung, keine "Auszahlungsgebühr". Was du gibst, ist Zeit und Aufmerksamkeit. Dafür zahlt jemand, fast immer ein Werbekunde, ein Umfrageinstitut oder der Hersteller einer anderen App.
+# Die vier Wege im Vergleich
+| Weg | Wer zahlt | Gut zu wissen
+| Spiele mit Werbung | Werbekunden | Wenig pro Runde, aber unterhaltsam
+| Umfragen | Institute und Marken | Manchmal fliegst du mittendrin raus
+| Apps testen | Ihre Hersteller | Lies genau, wie weit du kommen musst
+| Freunde einladen | Die App selbst | Es zählt nur, wer wirklich spielt
+# Versprechen und was dahintersteckt
+= "50 am Tag, ohne etwas zu tun" :: Niemand kann wissen, was du bekommst. Ein Betrag pro Tag ist das deutlichste Zeichen für Betrug.
+= "Nur eine kleine Gebühr, dann ist dein Guthaben frei" :: Danach kommt die nächste Gebühr. Das Guthaben auf dem Bildschirm gibt es nicht.
+= "Angebot nur noch 10 Minuten" :: Die Eile soll dich vom Nachfragen abhalten. Eine gute App ist morgen noch da.
+= "Lade die Datei aus der Gruppe" :: Außerhalb des Stores hat niemand etwas geprüft. Sie kann deine Nachrichten lesen.
+# Gut anfangen in fünf Schritten
++ Wähle eine einzige App, nicht fünf auf einmal.
++ Prüfe, wer dahintersteht. [Der Test mit zehn Fragen](@legit) dauert fünf Minuten.
++ Leg das Konto mit einem Passwort an, das du nirgends sonst benutzt, oder mit Google.
++ Sammle bis zum kleinsten Minimum und lös es ein.
++ Angekommen? Dann mach weiter. Nichts? Du hast ein paar Tage verloren und kein Geld.
+# Unsere eigene App in dieser Liste
+[Clinko](@clinko) gehört uns, wir sind also nicht neutral. Sie ist kostenlos, man kann nichts kaufen, und es gibt Spiele, Aufgaben, Umfragen und Einladungen. Prämien öffnen Land für Land; im Tab Rewards siehst du, ob deins dabei ist. [So fängst du an](@start).
+# Wann Schluss ist
+!! Will eine App Geld, einen Code aus einer SMS oder Zugriff auf deinen Bildschirm, dann schließ und lösch sie. Es gibt keine Ausnahme.
+Q Geht das wirklich ohne Geld? :: Ja, in kleinem Umfang. Es zahlt ein Werbekunde oder ein Umfrageinstitut, nicht du.
+Q Welche App ist die beste? :: Die, die in deinem Land Wort hält. Probier eine, lös das Minimum ein und entscheide dann.
+Q Muss ich das versteuern? :: Das hängt vom Land und vom Betrag ab. Frag das Finanzamt, nicht eine App.
+
+@ legit geld-verdienen-app-serioes
+T Geld-verdienen-App: seriös oder Betrug? 10 schnelle Checks
+H Ist diese Geld-verdienen-App seriös? Zehn schnelle Checks
+S Der schnellste Test: Will sie Geld von dir? Eine seriöse App tut das nie. Dann schau, wer dahintersteht und ob die Regeln irgendwo stehen.
+D In fünf Minuten erkennen, ob eine Geld-verdienen-App seriös ist: zehn Checks, die häufigsten Maschen und was zu tun ist, wenn du schon bezahlt hast.
+? Was ist das deutlichste Zeichen für eine falsche App? | Viel Werbung | *Sie will zuerst Geld :: Werbung ist normal. Eine Gebühr ist es nie. > 1
+? Welche Bewertungen sagen am meisten? | Die mit fünf Sternen | *Die neuesten :: Alte und gekaufte zeigen nicht, was heute passiert. > 2
+? Du hast schon eine "Gebühr" bezahlt. Und nun? | Die nächste bezahlen | *Nichts mehr zahlen, Bank anrufen :: Je früher, desto besser. > 4
+# Der Test in einer Minute
+Will sie Geld, einen Code aus einer SMS oder deinen Bildschirm sehen? Dann ist sie falsch, egal wie schön sie aussieht. Mehr musst du nicht prüfen.
+!! Eine "Steuer", eine "Freischaltgebühr" oder eine "Einzahlung, die du zurückbekommst" sind dieselbe Falle mit anderem Namen.
+# Die zehn Fragen
+% checker | Denk an eine App und antworte
+# So funktioniert die Falle
++ Eine Werbung oder Gruppe verspricht einen Betrag pro Tag.
++ Die ersten Schritte sind leicht, und dein "Guthaben" wächst schnell.
++ Beim Auszahlen fehlt etwas: eine Gebühr, eine Steuer, eine höhere Stufe.
++ Du zahlst, und die nächste Bedingung taucht auf.
++ Eines Tages ist die Gruppe weg, und das Guthaben auch.
+# Wenn du schon bezahlt hast
++ Zahl nichts mehr, egal was man dir sagt.
++ Ruf noch heute deine Bank oder den Zahlungsdienst an.
++ Ändere die Passwörter, die du angegeben hast, und lösch die App.
++ Heb Bildschirmfotos von allem auf und geh zur Polizei.
+# Zeichen, die täuschen
+= Sie hat viele Downloads :: Die kann man kaufen. Schau lieber auf die Bewertungen des letzten Monats.
+= Ein Video empfiehlt sie :: Viele bekommen Geld dafür. Zeigen sie eine abgeschlossene Einlösung?
+= Ein Freund hat schon etwas bekommen :: Die ersten Male klappt es manchmal, damit du mehr gibst.
+= Sie hat eine Website :: Die ist an einem Nachmittag gemacht. Wichtig sind ein Firmenname und eine Adresse, die antwortet.
+# Und unsere App?
+[Clinko](@clinko) gehört uns, also glaub uns nicht, sondern prüf es nach. Sie ist bei Google Play, die Firma heißt AKgroupz, man kann nichts bezahlen, und das Konto lässt sich in der App löschen. Mach mit ihr denselben Test.
+Q Ist diese App echt? :: Prüf zuerst drei Dinge: Sie kostet nichts, sie kommt aus einem offiziellen Store, und wer sie gemacht hat, hat einen Namen und eine E-Mail-Adresse. Fehlt eins davon, lass sie.
+Q Sind Quiz-Apps zum Geldverdienen echt oder Betrug? :: Es gibt beides. Eine echte ist kostenlos, zeigt Werbung und nennt ihr Minimum von Anfang an. Eine falsche verlangt eine Gebühr oder erhöht das Minimum, kurz bevor du es erreichst.
+Q Ist eine App bei Google Play immer sicher? :: Nein, aber viel sicherer als eine Datei aus einem Chat. Mach auch die anderen Checks.
+Q Warum haben seriöse Apps so viel Werbung? :: Weil sie die Prämien bezahlt. Das nervt, ist aber kein Betrug.
+Q Bekomme ich mein Geld zurück? :: Manchmal, wenn du schnell bist. Deine Bank ist die erste Adresse. Wer es gegen eine Gebühr zurückholen will, ist die nächste Falle.
+
+@ codes kostenlose-geschenkkarten-codes
+T Kostenlose Geschenkkarten-Codes: was echt ist, was nicht
+H Kostenlose Geschenkkarten-Codes: was echt ist und was nicht
+S Echte Codes kommen vom Händler, aus einer Aktion oder einer Prämien-App. "Generatoren" können nicht funktionieren, und hier siehst du, warum.
+? Woher kommt ein gültiger Code? | Aus einem Generator | *Vom Händler, der ihn verkauft :: Er gilt nur, wenn der Händler ihn gespeichert hat. > 1
+? Warum kann niemand einen Code erraten? | Es ist verboten | *Es gibt zu viele Möglichkeiten :: Mehr, als man je ausprobieren könnte. > 2
+? Eine Seite will mit drei Apps "prüfen, ob du ein Mensch bist". Was passiert? | Der Code kommt | *Sie wird bezahlt, du bekommst nichts :: Das ist das ganze Geschäft solcher Seiten. > 3
+# Woher echte Codes kommen
+- **Vom Händler:** gekauft, als Karte oder online.
+- **Aus einer Aktion:** von der Marke selbst, auf ihrer Seite oder in ihrer App.
+- **Aus einer Prämien-App:** Du sammelst Punkte und tauschst sie, wenn es das in deinem Land gibt.
+- **Von einem Freund:** Jemand hat ihn gekauft und schenkt ihn dir.
+In allen vier Fällen hat jemand für den Code bezahlt. Das macht ihn gültig.
+# Warum ein Generator nicht funktionieren kann
+Ein Code ist eine zufällige Reihe aus Buchstaben und Ziffern. Dass es ihn gibt, reicht nicht: Der Händler muss ihn verkauft haben. Schieb den Regler und sieh, wie viele Möglichkeiten es gibt.
+% codes | Wie lange es dauert, alle zu probieren
+# Echter Weg oder Falle?
+g Was meinst du? | Echt | Falle
+n Eine Seite, die live Codes erzeugt :: Sie zeigt zufällige Buchstaben. Kein Händler kennt sie.
+y Eine Aktion in der offiziellen App einer Marke :: Dort stehen die Bedingungen und wer sie anbietet.
+n Ein Video mit "noch unbenutzten Codes" :: Wären sie gültig, hätte der erste Zuschauer sie eingelöst.
+n Jemand zahlt mit einer Geschenkkarte und will den Code :: Wer den Code hat, hat das Geld. Schick ihn nie.
+# Einen Code sicher einlösen
++ Gib ihn nur auf der Seite oder in der App des Händlers ein.
++ Achte auf das Land: Viele Codes gelten nur dort, wo sie verkauft wurden.
++ Zeig nie ein Foto des Codes, auch keinem "Support".
++ Heb die Quittung auf, bis das Guthaben auf deinem Konto ist.
+# Und in Clinko?
+In [unserer App](@clinko) sammelst du beim Spielen Münzen und wählst aus den Prämien, die es in deinem Land gibt. Nicht jede Karte gibt es überall. Es gilt, was im Tab Rewards steht. [So löst du ein](@redeem).
+Q Gibt es kostenlose Codes für Google Play? :: Ja, in Aktionen und in manchen Prämien-Apps. Nie aus einem Generator.
+Q Mein Code geht nicht. Warum? :: Meistens: anderes Land, ein verwechseltes Zeichen (O und 0) oder schon benutzt. Frag den Händler, mit Quittung.
+Q Ist es gefährlich, einen Generator zu probieren? :: Ja. Solche Seiten leben von deinen Daten, von installierten Apps und irreführender Werbung.
+
+@ spin gluecksrad-und-rubbellos-apps
+T Glücksrad- und Rubbellos-Apps: so funktionieren sie
+H Glücksrad, Rubbellos und Quiz: was hinter den Apps steckt
+S Beim Rad und beim Rubbellos wird das Ergebnis beim Tippen gezogen, die Animation zeigt es nur. Im Quiz entscheidest du. Werbung bezahlt die Gewinne.
+? Wann steht eine Drehung fest? | Wenn das Rad stehen bleibt | *Bevor es sich bewegt :: Eine Zufallszahl entscheidet. Das Rad dreht zu einem Feld, das schon gezogen ist. > 1
+? Zehn Drehungen ohne großen Gewinn. Ist er jetzt wahrscheinlicher? | *Nein | Ja, er ist fällig :: Drehung elf hat dieselben Chancen wie die erste. > 2
+? Worin kannst du besser werden? | Rad | Rubbellos | *Quiz :: Dort wird nichts gezogen. > 3
+# Nicht das Rad entscheidet, sondern die Ziehung
+Eine gut gemachte App zieht das Ergebnis auf ihrem Server, wenn du tippst, und dann hält das Rad an der richtigen Stelle. Das ist eine gute Nachricht: Niemand kann es auf dem Handy ändern. Wie fest du tippst, ist egal.
+% wheel | Gleiche Felder, verschiedene Chancen
+# Was viele über Räder glauben
+= Gleich große Felder haben die gleiche Chance. :: Die Zeichnung sagt nichts. Ein großes Feld kann selten kommen.
+= Nachts gewinnt man mehr. :: Die Ziehung kennt keine Uhrzeit.
+= Nach einer Pechsträhne ist ein Gewinn fällig. :: Jede Drehung fängt bei null an.
+= Es gibt den genau richtigen Moment. :: Das Ergebnis fällt beim Tippen, egal wann.
+# Rad, Rubbellos und Quiz
+| | Wer entscheidet | Hilft Übung?
+| Rad | Der Zufall | Nein
+| Rubbellos | Der Zufall | Nein
+| Quiz | Du | Ja
+Nimm die Glücksspiele also für das, was kostenlos ist, und deine Zeit für die anderen.
+# Warum vor dem Gewinn ein Video kommt
+Der Werbekunde zahlt für das Video, und daraus kommt der Gewinn. Schließt du es zu früh, gibt es weder Zahlung noch Gewinn. Eine ehrliche App sagt dir das vorher und will nie Geld statt des Videos.
+# Ein ehrliches Rad erkennen
+X Drehen kostet kein Geld, niemals
+X Es steht klar da, was man gewinnen kann
+X Der Gewinn ist direkt nach dem Video auf dem Konto
+X Es gibt eine Firma mit Namen und einen Support, der antwortet
+# In unserer App
+In [Clinko](@clinko) sind Rad und Rubbellos kostenlos und bringen Diamanten. Damit startest du die Spiele, in denen es Münzen gibt. Genaueres: [das Rad](@spin-win) und [die Rubbellose](@scratch).
+Q Sind Glücksrad-Apps manipuliert? :: In seriösen sind die Chancen fest und für alle gleich. Große Gewinne kommen selten, das sollte man wissen.
+Q Funktionieren "Hacks" für Glücksräder? :: Nein. Das Ergebnis ist nicht auf dem Handy. Was man herunterlädt, ist oft Schadsoftware.
+Q Ist das Glücksspiel? :: Solange nichts Geld kostet, setzt du nichts ein. Sobald du für eine Drehung zahlen sollst, hör auf.
+
+@ arrows pfeil-puzzle-loesen
+T Pfeil-Puzzle lösen: 7 Tipps für schwere Level
+H Pfeil-Puzzle lösen: sieben Tipps, die immer helfen
+S Such die Pfeile, deren Weg bis zum Rand frei ist, und tippe sie zuerst an. Jeder, der geht, macht anderen Platz. Immer von außen nach innen.
+D Du hängst in einem Pfeil-Puzzle fest? Die Regel, sieben Tipps für schwere Level, ein Beispiel zum Spielen und 100 Level mit Lösung.
+? Wo fängst du auf einem vollen Feld an? | In der Mitte | *Am Rand :: Dort ist der Weg nach draußen am kürzesten. > 2
+? Kann das Feld schlechter werden, wenn ein Pfeil geht? | Ja | *Nein, es wird nur mehr Platz :: Deshalb gibt es keine Sackgasse. > 1
+? Was kostet mehr Herzen? | *Tippen nach Gefühl | Lange überlegen :: Ohne Uhr ist Schauen umsonst. > 3
+# Die Regel all dieser Spiele
+Ein Pfeil kann nur gehen, wenn vor seiner Spitze bis zum Rand nichts liegt. Geht er, macht er Platz und nimmt nie welchen weg. Ein gut gemachtes Feld ist also immer lösbar. Probier es mit dem Fisch:
+% board 2 | Neun Pfeile, mehrere Wege
+# Die sieben Tipps
++ **Fang am Rand an.** Pfeile, die dort nach außen zeigen, sind fast immer frei.
++ **Folge der Linie bis zum Ende.** Nicht nur bis zum Nachbarn.
++ **Bleib in der Nähe.** Wo ein Pfeil ging, wird oft der nächste frei.
++ **Geh rückwärts.** Blockiert? Schau, wer blockiert, und wer den blockiert.
++ **Die langen zuerst.** Ihr Körper versperrt viele Wege auf einmal.
++ **Arbeite in Bereichen.** Eine ganze Ecke statt überall ein bisschen.
++ **Lieber ein Hinweis als ein Herz.** Hinweise gibt es im nächsten Level neu.
+# Was Herzen kostet
+= Schnell tippen :: Die meisten dieser Spiele haben keine Uhr. Tempo bringt nichts.
+= Nur auf die Spitze schauen :: Der Weg kann am anderen Ende des Feldes versperrt sein.
+= Den Körper vergessen :: Ein langer Pfeil geht um Ecken und blockiert, wo du es nicht erwartest.
+= Denselben Fehler wiederholen :: Der Pfeil bleibt blockiert, bis der vor ihm weg ist.
+# Wenn nur einer frei ist
+Auf großen Feldern kann am Anfang ein einziger Pfeil frei sein. Dann hilft es, einmal den Rand abzugehen, ohne etwas anzutippen. Schritt für Schritt, mit einem Feld aus 41 Pfeilen zum Üben: [schwere Level](@a-hard).
+# Unser eigenes Spiel
+[Arrow Puzzle](@a-start) ist von uns: 100 gezeichnete Felder in [zehn Welten](@a-lands), ohne Uhr und mit drei Herzen. Es wird gerade getestet. Die Tipps dieser Seite gelten auch für andere Spiele mit derselben Regel.
+Q Gibt es immer eine Lösung? :: In gut gemachten Spielen ja. In unserem ist jedes Feld geprüft.
+Q Gibt es nur eine richtige Reihenfolge? :: Nein, meistens viele. Sobald mehrere Pfeile frei sind, ist es egal, welcher zuerst geht.
+Q Helfen diese Spiele bei der Konzentration? :: Beim Spielen muss man auf jeden Fall genau hinsehen. Mehr versprechen wir nicht.
+`;

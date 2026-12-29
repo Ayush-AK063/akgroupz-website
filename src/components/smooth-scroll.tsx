@@ -11,6 +11,12 @@ export function scrollToY(y: number) {
   else window.scrollTo({ top: y, behavior: "smooth" });
 }
 
+/** Puts the page at an offset at once. Without telling Lenis, it would pull the page back to where it was going. */
+export function jumpToY(y: number) {
+  if (instance) instance.scrollTo(y, { immediate: true, force: true });
+  else window.scrollTo({ top: y, behavior: "instant" });
+}
+
 export function SmoothScroll() {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;

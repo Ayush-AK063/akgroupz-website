@@ -1,0 +1,777 @@
+export const SHORT_PT = `
+@ start como-comecar-no-clinko
+T Como começar no Clinko: os primeiros dez minutos
+H Como começar no Clinko: seus primeiros dez minutos
+S Instale o Clinko pelo Google Play, entre com o Google e comece pela roleta grátis. Dez minutos tranquilos bastam para entender como tudo funciona.
+? O que você precisa para entrar? | *Uma conta Google | Um número de telefone | Um cartão :: Só há um botão: Continue with Google. Não é preciso inventar senha. > 1
+? Por onde é melhor começar? | Jogo da velha | *A roleta | Os dados :: A roleta é grátis e dá diamantes, e com eles os outros jogos se abrem. > 2
+? Quanto custa uma partida? | Uma pequena entrada | *Nada mesmo :: No Clinko não dá para comprar nada, nem sem querer. > 3
+# Instale e entre
++ Abra o Google Play e procure por "Clinko". O desenvolvedor é AKgroupz.
++ Toque em **Continue with Google** e escolha sua conta.
++ Um amigo mandou um código? Digite antes de coletar a primeira moeda. Depois não dá mais.
+# O que fazer nos primeiros dez minutos
+X Girar a roleta uma vez e coletar os diamantes
+X Raspar uma raspadinha
+X Coletar o bônus diário
+X Jogar uma partida fácil de jogo da velha
+X Abrir as tarefas e ver o que é pedido hoje
+X Olhar o ranking, para saber como estão os outros
+# Moedas e diamantes são coisas diferentes
+| | Diamantes | Moedas
+| De onde vêm | Roleta, raspadinhas | Jogos, tarefas, bônus, amigos
+| Para que servem | Começar uma partida | Recompensas e seu lugar no ranking
+| Dá para comprar? | Não | Não
+Mais sobre isso: [como juntar diamantes](@diamonds).
+# Por que aparece um vídeo antes do prêmio
+Um prêmio só conta quando você coleta, e antes disso quase sempre passa um vídeo curto. É esse vídeo que paga os prêmios, e por isso você nunca paga. Se fechar no meio, nada é somado.
+! Antes de começar, desligue a VPN. Com ela o app não abre. As [poucas regras](@rules) você lê em dois minutos.
+Q O Clinko é grátis? :: Sim, totalmente. Não há nada para comprar e nenhuma assinatura. O app vive de anúncios.
+Q Qual é a idade mínima? :: 18 anos.
+Q Existe Clinko para iPhone? :: Não, por enquanto só para Android.
+
+@ spin-win roleta-do-clinko
+T Roleta do Clinko: como funciona e como aproveitar bem
+H A roleta do Clinko: como girar e o que ela dá
+S A roleta é grátis e dá de 1 a {spinMax} diamantes. Prêmios pequenos saem sempre, os grandes raramente. Com diamantes você joga as partidas que dão moedas.
+? O que se ganha na roleta? | *Diamantes | Moedas | Vales :: Diamantes são o seu ingresso para os outros jogos. > 1
+? Você toca com mais força. O que muda? | A roleta gira mais | *Nada :: O resultado é sorteado no nosso servidor assim que você toca. > 2
+? Dez prêmios pequenos seguidos. E o giro onze? | Agora vem um grande | *As mesmas chances :: A roleta não tem memória. > 2
+# Como girar
++ Abra a roleta na tela Home ou Games.
++ Toque no botão uma vez e deixe girar.
++ Veja o vídeo curto e colete os diamantes. Só então eles são seus.
+# Quem decide onde ela para
+Nem o seu dedo nem a roleta. Quando você toca, nosso servidor sorteia o resultado com chances fixas, e a roleta gira até aquela casa. Assim é justo para todos: ninguém consegue mudar o resultado pelo telefone.
+% wheel | Veja você mesmo como a sorte se comporta
+# O que fazer com os diamantes
+A maioria dos jogos custa {play} diamantes por partida. Poucos giros já pagam uma rodada de [Quiz](@quiz) ou de [jogo da velha](@tictactoe), onde o resultado depende de você e onde estão as moedas.
+# Faça isto, esqueça aquilo
+g Boa ideia ou não? | Boa ideia | Melhor não
+y Primeiro girar, depois jogar :: A roleta é grátis e enche seus diamantes.
+n Fechar o vídeo assim que o prêmio aparece :: Aí o prêmio não é coletado.
+n Pagar por um "truque da roleta" :: O resultado não está no telefone, então nada ali pode mudá-lo.
+y Fazer uma pausa quando nenhum vídeo carrega :: Às vezes não há. Tente um pouco mais tarde.
+Q Dá para ganhar moedas na roleta? :: Não, a roleta dá diamantes. As moedas vêm dos jogos, das tarefas e dos bônus.
+Q Existe hora melhor para girar? :: Não. As chances são iguais o dia inteiro.
+Q Por que meu prêmio não chegou? :: Quase sempre o vídeo foi fechado cedo demais ou a internet caiu por um instante. Se acontecer de novo, escreva no chat de suporte.
+
+@ scratch raspadinha-do-clinko
+T Raspadinha do Clinko: diamantes grátis e como funciona
+H As raspadinhas do Clinko: raspe, veja, colete
+S Uma raspadinha não custa nada e esconde de 1 a {scratchMax} diamantes. Raspe até ela abrir sozinha, veja o vídeo curto e os diamantes são seus.
+? É preciso raspar tudo? | Sim, até o canto | *Não, ela abre sozinha :: Quando já há bastante à vista, ela abre por conta própria. > 1
+? Faz diferença por onde você começa? | *Não | Sim, pelo meio :: O que está embaixo já foi decidido. > 2
+? Quanto custa uma raspadinha? | *Nada | {play} diamantes :: Roleta e raspadinha são os dois jogos grátis. > 3
+# Como raspar
++ Abra a raspadinha e esfregue a camada prateada com o dedo.
++ Quando falta pouco, ela abre sozinha.
++ Colete os diamantes depois do vídeo curto.
+# O que está embaixo já foi decidido
+O prêmio é sorteado no nosso servidor antes de você ver. Rápido, devagar, esquerda ou direita: tanto faz. Aproveite o raspar e não procure truque nenhum.
+# Roleta ou raspadinha?
+| | Roleta | Raspadinha
+| Preço | Grátis | Grátis
+| Prêmio | De 1 a {spinMax} diamantes | De 1 a {scratchMax} diamantes
+| Como é | Altos e baixos | Pequeno e constante
+Use as duas. Juntas elas enchem seus diamantes mais rápido.
+# No que as pessoas acreditam
+= As raspadinhas da esquerda são melhores. :: Nenhuma sabe onde está. Cada uma é sorteada por si.
+= Depois de muitas pequenas vem uma grande. :: Cada raspadinha começa do zero. Ela não conhece a anterior.
+= Raspar devagar ajuda. :: O prêmio é decidido antes de você tocar.
+= Preciso de diamantes para raspar. :: Não precisa. É o contrário: raspar dá diamantes.
+Q Quantos diamantes há em uma raspadinha? :: No momento, entre 1 e {scratchMax}. Podemos mudar os números; vale o que o app mostra.
+Q A raspadinha não abre. E agora? :: Raspe uma parte maior. Se continuar fechada, saia do jogo e entre de novo.
+Q Para que servem os diamantes? :: Para começar partidas de jogos como Quiz e jogo da velha. Tudo aqui: [diamantes](@diamonds).
+
+@ quiz quiz-do-clinko
+T Quiz do Clinko: regras, tempo e dicas para acertar mais
+H O Quiz do Clinko: cinco perguntas, vinte segundos cada
+S Uma rodada tem cinco perguntas com 20 segundos para cada uma. Cada acerto dá moedas, e as perguntas são novas toda vez.
+? Quanto tempo há por pergunta? | 10 segundos | *20 segundos | Um minuto :: Dá para ler com calma, mas não para pesquisar. > 1
+? O que acontece se você errar? | A rodada acaba | *Vem a próxima pergunta :: Você fica com as moedas dos acertos. > 1
+? Qual jogo premia o que você sabe? | A roleta | Os dados | *Quiz :: Aqui nada é sorteado. Só a sua resposta conta. > 2
+# Como funciona uma rodada
++ Comece a rodada. Ela custa {play} diamantes.
++ Leia a pergunta e escolha uma resposta antes de o tempo acabar.
++ No fim você vê quantas acertou e coleta todas as moedas juntas.
+# Teste os vinte segundos aqui
+% round | Cinco perguntinhas contra o relógio
+# Cinco hábitos que ajudam
+- **Leia a pergunta inteira.** Um "not" pequeno muda tudo.
+- **Descarte primeiro as impossíveis.** Escolher entre duas é mais fácil que entre quatro.
+- **Fique com a primeira ideia** quando houver dúvida. Resposta vazia nunca acerta.
+- **Jogue quando estiver desperto,** não um minuto antes de dormir.
+- **Guarde o que você errou.** A pergunta não volta, mas o assunto volta.
+# O que não ajuda
+!! Pesquisar a resposta leva mais tempo do que você tem. E várias contas, programas ou um app modificado levam a um bloqueio, não a mais moedas.
+Q As perguntas se repetem? :: Não, cada rodada traz perguntas novas.
+Q E se a internet cair no meio da rodada? :: Uma pergunta sem resposta conta como vazia. Jogue onde a conexão for estável.
+Q Em que idioma estão as perguntas? :: Em inglês. O inglês simples da escola basta.
+
+@ tictactoe jogo-da-velha-clinko
+T Jogo da velha no Clinko: como vencer em cada nível
+H Jogo da velha no Clinko: como vencer e como nunca perder
+S Três em linha dão moedas: até {hard} no difícil. Até o empate é premiado. Com dois hábitos simples você quase não perde mais.
+? Qual é a melhor casa para começar? | *O centro ou um canto | Uma lateral :: Dali há mais linhas abertas. > 2
+? O que um empate dá? | Nada | *Algumas moedas :: Menos que a vitória, mais que nada. > 1
+? O adversário tem dois em linha. E agora? | Sigo com a minha linha | *Eu bloqueio :: Se não dá para vencer já, bloquear vem primeiro. > 3
+# O que uma partida dá
+| Nível | Vitória | Empate
+| Fácil | {easy} moedas | {drawEasy} moedas
+| Médio | {medium} moedas | {drawMedium} moedas
+| Difícil | {hard} moedas | {drawHard} moedas
+Uma partida custa {play} diamantes. As moedas são suas depois que você coleta.
+# A primeira jogada
+Pegue um canto ou o centro. O centro está em quatro linhas, um canto em três e uma lateral só em duas. Se o adversário já tem o centro, pegue um canto e siga com calma.
+# Três perguntas antes de cada jogada
++ Posso vencer agora? Então vença.
++ O adversário pode vencer na próxima? Então bloqueie.
++ Há uma casa que abre duas linhas ao mesmo tempo? Isso é um garfo, e não dá para parar.
+# Treine aqui
+% tictactoe | Um tabuleiro sem moedas e sem relógio
+Q Que nível devo escolher? :: Comece pelo fácil. Quando não perder mais, suba. O difícil dá mais, e um empate ali vale mais que uma vitória no fácil.
+Q Dá para vencer no difícil? :: Contra quem não erra, a partida termina empatada. Por isso um empate no difícil também tem valor.
+Q Eu jogo contra pessoas? :: Não, contra o app.
+
+@ latent clinko-got-latent-numero-secreto
+T Clinko Got Latent: como jogar o jogo do número secreto
+H Clinko Got Latent: descubra o número secreto
+S O app pensa em um número de 0 a 10 e você tenta adivinhar. Acertar em cheio dá mais moedas, mas chegar perto também é premiado.
+? Entre quais números está o secreto? | 1 e 100 | *0 e 10 :: Onze números possíveis, todos com a mesma chance. > 1
+? Você disse 6 e era 7. O que recebe? | Nada | *Moedas por chegar perto :: Errar por um é o segundo melhor resultado. > 2
+? Qual palpite nunca fica longe? | 0 | *5 | 10 :: Do 5 são no máximo cinco passos, para os dois lados. > 3
+# Como jogar
++ Comece uma partida por {play} diamantes.
++ Escolha um número de 0 a 10.
++ O número secreto aparece. Se você chegou perto, colete suas moedas.
+# Chegar perto conta
+| Seu palpite | Moedas no momento
+| Exato | {exact}
+| Errou por 1 | {near}
+| Errou por 2 a 5 | {close}
+| Mais longe | Nenhuma
+# Existe um número esperto?
+Acertar em cheio é pura sorte: todos os números têm a mesma chance. Mas chegar perto depende do lugar. Da ponta, metade dos números fica longe. Do meio, nenhum. Experimente e veja as casas coloridas.
+% latent | Escolha um número e veja quanto ele cobre
+# No que não acreditar
+= Um número que saiu duas vezes não sai mais. :: Cada partida é sorteada de novo. A anterior é esquecida.
+= Existem listas com os próximos números. :: O número é sorteado no nosso servidor quando a partida começa. Ninguém pode saber antes.
+= Mais diamantes aumentam a chance. :: Toda partida custa o mesmo e tem as mesmas chances.
+Q O que significa "Latent" aqui? :: Algo escondido. O número está lá, você só ainda não vê.
+Q É um jogo de conhecimento? :: Não, é de sorte, com um pouco de cabeça para escolher onde. Se quer vencer pelo que sabe, jogue o [Quiz](@quiz).
+Q Por que recebi menos moedas que um amigo? :: Provavelmente ele chegou mais perto. Quanto mais perto, mais moedas.
+
+@ luck dados-moeda-e-baloes-clinko
+T Dados, moeda e balões no Clinko: todas as regras
+H Dados, moeda e balões: três jogos rápidos de sorte
+S Par ou ímpar, moeda ou diamante, qual balão? Três jogos de dez segundos. Aqui estão as regras, o que cada acerto dá e qual combina com você.
+? Qual aposta no dado acerta mais vezes? | Um número exato | *Par ou ímpar :: Três lados de seis contra um de seis. > 1
+? A moeda caiu quatro vezes do mesmo lado. E agora? | É a vez do outro | *Continua meio a meio :: Uma moeda não se lembra de nada. > 2
+? Quantos balões você pode estourar por partida? | *Um | Todos :: Um toque, um balão, um resultado. > 3
+# Dados: seguro ou corajoso
+Escolha par ou ímpar e você acerta em metade dos lances: de 1 a {oddMax} moedas. Escolha um número exato e acerta uma vez em seis, mas isso dá de 5 a {dieMax} moedas.
+# Flip the Coin: um de dois lados
+Escolha o lado da moeda ou o do diamante e lance. Meio a meio, sempre. Um acerto dá de 1 a {coinMax} moedas.
+# Balloon Pop: escolha um
+Vários balões flutuam na sua frente e alguns guardam moedas, de 1 a {balloonMax}. Estoure um e veja. Cor e lugar não dizem nada sobre o que há dentro.
+# Qual combina com você?
+| Se você gosta de ... | Jogue
+| Algo rápido e simples | Flip the Coin
+| Escolher o próprio risco | Dados
+| Uma pequena surpresa | Balloon Pop
+| Decidir por conta própria | [Quiz](@quiz) ou [jogo da velha](@tictactoe)
+Cada partida custa {play} diamantes. O resultado é sorteado no nosso servidor, então no telefone não há truque que funcione.
+# Jogue com a cabeça
+g Verdadeiro ou falso? | Verdadeiro | Falso
+n Depois de cinco derrotas vem uma vitória :: Cada partida é nova. Ninguém deve nada a você.
+y O número exato no dado sai menos, mas dá mais :: Um lado de seis em vez de três.
+y Você pode parar quando quiser :: Os diamantes que sobram ficam na conta para amanhã.
+Q Qual jogo dá mais moedas? :: Uma partida difícil de jogo da velha ou um bom Quiz. Os jogos de sorte são para os intervalos.
+Q Os resultados são justos? :: São sorteados ao acaso no nosso servidor, do mesmo jeito para todos.
+Q Posso perder moedas? :: Não. Uma partida custa diamantes, nunca moedas.
+
+@ future future-games-clinko
+T Future Games do Clinko: histórias em que você decide
+H Future Games: histórias curtas, e você decide como continuam
+S Future Games são histórias para tocar e ler. Você lê, decide, e a história segue. Não dão moedas: são só uma boa pausa por {story} diamantes.
+? O que se ganha em Future Games? | Moedas | Diamantes | *Nada, é uma história :: É o único canto do Clinko feito só por diversão. > 1
+? Quanto custa uma história? | *{story} diamantes | {play} diamantes :: Menos que os outros jogos. > 1
+? Dá para escolher errado? | Sim | *Não, todo caminho continua :: Cada decisão apenas leva a outro lugar. > 2
+# O que é
+No resto do Clinko uma partida acaba em segundos. Aqui você vai sem pressa: uma cena, uma pergunta e dois ou mais jeitos de seguir. Uma história custa {story} diamantes e não dá moedas. Dizemos isso às claras, para ninguém ficar esperando.
+# Como jogar
++ Escolha Future Games na tela Games.
++ Leia a cena e toque na sua decisão.
++ Veja o que acontece e decida de novo.
+Quer saber o que teria acontecido? Jogue outra vez e siga pelo outro caminho.
+# Quando é o jogo certo
+- Você tem dois minutos e nenhuma vontade de competir.
+- Sobraram alguns diamantes e todas as tarefas estão feitas.
+- Você gosta mais do "e se" do que do "quantas".
+! Está juntando para o ranking? Então jogue antes [jogo da velha](@tictactoe) ou [Quiz](@quiz) e venha aqui depois.
+# Você sabia?
+= Por que histórias em um app de recompensas? :: Porque nem toda pausa precisa de pontos. Há quem abra o Clinko só para isso.
+= É um jogo de sorte? :: Não. Nada é sorteado. A história segue as suas decisões.
+Q Ganho moedas no fim? :: Não. Future Games é o único jogo sem prêmio.
+Q Posso ler uma história de novo? :: Sim, quantas vezes quiser.
+Q As histórias são para todos? :: O Clinko é para maiores de 18 anos, e as histórias também.
+
+@ leaderboard ranking-clinko-top-3
+T Ranking do Clinko: como chegar ao top 3 e quais os prêmios
+H Como chegar ao topo do ranking do Clinko
+S Junte mais moedas que todos de segunda a domingo. No mundo todo, o primeiro ganha {first} moedas, o segundo {second} e o terceiro {third} mais {thirdGems} diamantes.
+? O que decide o seu lugar? | Diamantes | *Moedas coletadas nesta semana | Dias no app :: Contam todas as moedas da semana, desde a segunda-feira. > 2
+? Qual lista tem os prêmios? | *Global | A do seu país :: A do país é só para comparar. Prêmios e coroa são do top 3 mundial. > 1
+? O que acontece toda segunda-feira? | Nada | *Todos recomeçam do zero :: Assim todos têm uma nova chance a cada semana. > 3
+# Os prêmios do primeiro, segundo e terceiro
+| Lugar no mundo | Prêmio
+| 1º | {first} moedas e a coroa
+| 2º | {second} moedas
+| 3º | {third} moedas e {thirdGems} diamantes
+Quando a semana termina, abra **Claim Rewards**, veja um vídeo e colete seu prêmio. Ele não chega sozinho.
+# O que conta e o que não conta
+| Conta | Não conta
+| Moedas dos jogos | O bônus de boas-vindas
+| Bônus diário e de cada hora | Presentes de eventos
+| Tarefas, pesquisas, ofertas | Correções da nossa equipe
+| Moedas por amigos convidados | Diamantes
+# Quando a semana começa e termina
+A semana começa na segunda-feira às 00:00 UTC. Em Brasília são 21 horas do domingo, em Lisboa é meia-noite no inverno. A lista é renovada mais ou menos a cada meia hora, então moedas novas demoram um pouco para aparecer.
+% clock week | Até a próxima largada
+# Um plano para a semana
++ **Início:** comece logo. Uma vantagem cedo faz os outros correrem atrás.
++ **Todo dia:** bônus diário, tarefas do dia e o baú de cada hora quando passar por ali.
++ **Com os diamantes:** primeiro roleta e raspadinha, depois use-os em [Quiz](@quiz) e [jogo da velha](@tictactoe), onde você decide.
++ **Com tempo:** uma pesquisa ou oferta costuma dar mais que uma hora de jogos.
++ **Último dia:** colete tudo o que ainda espera. O que você não coleta não conta.
+# O que tira você da lista
+!! Várias contas, programas, um app modificado ou uma VPN. Contas bloqueadas saem da lista e o próximo sobe.
+Q Por que minha pontuação é diferente das minhas moedas? :: A lista conta o que você juntou nesta semana. O saldo inclui moedas antigas, e dele já saíram as que você resgatou.
+Q Sou o primeiro do meu país. Ganho algo? :: Prêmio não, só a satisfação. Prêmios e coroa são do top 3 mundial.
+Q Dois têm a mesma pontuação. Quem fica na frente? :: Melhor não depender disso: uma partida a mais coloca você claramente na frente.
+
+@ bonus bonus-diario-e-sequencia-clinko
+T Bônus diário do Clinko, baú de cada hora e sequência
+H Bônus diário, baú de cada hora e sequência: moedas por voltar
+S Colete o bônus uma vez por dia e abra um baú pequeno a cada hora. Volte sem falhar e baús maiores esperam nos dias 7, 20, 50 e 100.
+? De quanto em quanto tempo o baú pequeno abre? | Uma vez por dia | *A cada hora :: É pequeno, mas vai somando. > 2
+? Você falta um dia. O que acontece com a sequência? | Faz uma pausa | *Volta ao dia 1 :: Só contam dias seguidos. > 3
+? Em que dia espera o primeiro baú da sequência? | Dia 3 | *Dia 7 | Dia 30 :: Depois, nos dias 20, 50 e 100. > 3
+# O bônus diário
+Abra o app, toque no bônus diário e pronto. No momento são {daily} moedas. Depois aparece "come back tomorrow", e no dia seguinte você coleta de novo.
+# O baú de cada hora
+Um segundo baú pequeno enche de novo a cada hora. {hourly} moedas não são muito. Mas cinco vezes em um dia normal valem o bônus diário, e cada uma leva alguns segundos.
+# A sequência: 7, 20, 50, 100
+Cada dia em que você coleta o bônus aumenta a sequência em um. Nos dias 7, 20, 50 e 100 um baú se abre depois de um vídeo. Um dia perdido leva você de volta ao dia 1.
+= Dia 7 :: O primeiro baú. Uma semana sem falhar, e a maioria já para antes.
+= Dia 20 :: Agora já é hábito. Dá para coletar enquanto o café passa.
+= Dia 50 :: O terceiro baú. Poucos chegam até aqui.
+= Dia 100 :: O último. Depois o caminho começa de novo.
+# Como não esquecer
+X Ligar a algo que você sempre faz, como o primeiro café do dia
+X Permitir as notificações do Clinko no telefone
+X Coletar de manhã, não no fim do dia
+X Em viagem: coletar antes de ligar o modo avião
+Q Os bônus contam para o ranking? :: Sim. O diário, o de cada hora e os baús da sequência contam para a semana.
+Q Posso recuperar um dia perdido? :: Não. A sequência recomeça, e os baús podem ser alcançados de novo.
+Q Quando começa um novo dia? :: À meia-noite na Índia. Em Brasília são 15h30 do dia anterior.
+
+@ tasks tarefas-do-clinko
+T Tarefas do Clinko: diárias, semanais e Hot, explicadas
+H As tarefas do Clinko: moedas pelo que você já faz
+S Há tarefas diárias, semanais e Hot. Muitas se completam sozinhas enquanto você joga. Leia primeiro, jogue depois, e uma partida conta duas vezes.
+? Quando é melhor olhar as tarefas? | *Antes de jogar | Depois de jogar :: Assim as mesmas partidas contam também para uma tarefa. > 1
+? Quantas vezes dá para fazer uma tarefa Hot? | Todo dia | Toda semana | *Uma vez :: Tarefas Hot são de uma vez só. > 2
+? A tarefa está pronta. As moedas já chegaram? | Sim, sozinhas | *Só depois de coletar :: Toque nela antes de o dia ou a semana acabar. > 3
+# Primeiro ler, depois jogar
+"Jogue três rodadas de Quiz" não é trabalho extra se você já ia jogar Quiz. Abra primeiro as tarefas e escolha os jogos que combinam. O truque é só esse.
+# Três tipos
+| | Quando renova | O que são
+| Diárias | Toda meia-noite da Índia | Coisas pequenas para um dia
+| Semanais | Segunda, à meia-noite da Índia | Mais partidas, mais moedas
+| Hot | Uma vez cada | Por exemplo, seguir um canal ou testar algo novo
+% clock day | Novas tarefas diárias em
+# Como coletar
++ Abra a tarefa. O botão **? Rules** explica exatamente o que conta.
++ Faça. A barra mostra quanto falta.
++ Colete as moedas. Algumas tarefas pedem antes um ou mais vídeos, e o número aparece de antemão.
+# Três erros
+= Coletar amanhã :: Uma tarefa diária some com o dia, e as moedas também. Colete no mesmo dia.
+= Não ler as regras :: "Vença três partidas" não é o mesmo que "jogue três partidas".
+= Deixar as semanais para o domingo :: Aí vira uma montanha. Um pouco por dia não é nada.
+Q Minha tarefa não anda. Por quê? :: Só conta o que você faz depois que a tarefa começou. Abra a lista de novo depois de uma partida, leva um instante.
+Q As tarefas contam para o ranking? :: Sim, as moedas delas contam inteiras.
+Q Há tarefas que custam dinheiro? :: Não. Nada no Clinko pede pagamento.
+
+@ diamonds diamantes-do-clinko
+T Diamantes do Clinko: como conseguir mais e usar bem
+H Os diamantes do Clinko: de onde vêm e onde usar
+S Diamantes são seus ingressos para os jogos. Vêm de graça da roleta e da raspadinha, e a maioria das partidas custa {play}.
+? Como se consegue diamantes? | Comprando | *Com roleta e raspadinha :: Não dá para comprar, nem com moedas. > 1
+? Sobraram {play} diamantes. Onde rendem mais? | Em outro jogo de sorte | *Em um jogo em que você decide :: Em Quiz e jogo da velha o resultado está nas suas mãos. > 3
+? Diamantes que sobram somem durante a noite? | Sim | *Não :: Eles ficam na sua conta. > 2
+# De onde vêm os diamantes
+| De | Quantos
+| Roleta | De 1 a {spinMax}, grátis
+| Raspadinha | De 1 a {scratchMax}, grátis
+| Terceiro lugar no ranking | {thirdGems}, junto com moedas
+# Quanto custa uma partida
+| Jogo | Diamantes
+| Quiz, jogo da velha, Latent | {play}
+| Dados, Flip the Coin, Balloon Pop | {play}
+| Future Games | {story}
+| Roleta, raspadinha | Grátis
+Os números podem mudar. Vale o que está no botão do app. Diamantes não usados não se perdem.
+# Use onde você decide
+Em um jogo de sorte, a sorte decide. Em [Quiz](@quiz) e [jogo da velha](@tictactoe), você. Se quer moedas, leve seus diamantes para lá primeiro e deixe uma partida de sorte para a sobremesa.
+# Ficou sem diamantes?
++ Gire a roleta, depois raspe uma raspadinha.
++ Enquanto isso, faça o que não precisa deles: [bônus diário e baú de cada hora](@bonus), [tarefas](@tasks), uma pesquisa.
++ Volte mais tarde. Ninguém precisa jogar sem parar.
+!! Páginas de "diamantes ilimitados do Clinko" são sempre falsas. Os diamantes ficam no nosso servidor, não no telefone, então nenhum gerador consegue somar nada. Eles só querem a sua conta.
+Q Posso trocar diamantes por recompensas? :: Não. As recompensas são escolhidas com moedas. Diamantes só começam partidas.
+Q Posso mandar diamantes para um amigo? :: Não, cada um junta os seus.
+Q Por que não há botão para comprar? :: De propósito. Ninguém deveria pagar por um jogo que promete recompensa.
+
+@ invite convidar-amigos-clinko
+T Convidar amigos para o Clinko: como o código traz {friend} moedas
+H Convidar amigos para o Clinko: como o código funciona de verdade
+S Para cada amigo que entra com seu código, joga e coleta a primeira moeda, você recebe {friend} moedas. Há baús com 5, 10, 15, 25 e 50 amigos.
+? Quando chegam suas {friend} moedas? | Quando o amigo instala | *Quando o amigo tem a primeira moeda :: Só instalar o app não basta. > 1
+? Até quando dá para digitar o código? | Sempre | *Antes da primeira moeda :: Por isso mande o código junto com o link. > 2
+? Dá para convidar a si mesmo com outra conta? | Sim | *Não, as duas podem ser bloqueadas :: Uma pessoa, uma conta. > 4
+# Como funciona
++ Abra **Refer & Earn** e compartilhe seu código.
++ Seu amigo instala o Clinko e digita o código.
++ Seu amigo joga uma partida e coleta a primeira moeda.
++ Você recebe {friend} moedas.
+# Por que tantos códigos não dão em nada
+O código só pode ser digitado **antes da primeira moeda**. Quase todos começam a jogar na hora e procuram o código depois, quando já é tarde. Escreva-o na mesma mensagem do link e diga: "Digite o código primeiro."
+# Os baús por mais amigos
+| Amigos | Moedas extras no momento
+| 5 | 50
+| 10 | 100
+| 15 | 150
+| 25 | 250
+| 50 | 500
+Para os baús só contam amigos que jogam de verdade.
+# Quem convidar, e como
+g Você faria? | Sim | Melhor não
+y Mandar para amigos que gostam de jogos curtos :: Eles vão jogar de verdade, e é isso que conta.
+n Colar o código em vídeos de desconhecidos :: Isso é spam. Incomoda e quase nunca traz alguém.
+n Criar você mesmo outras contas :: Nós percebemos, e todas podem ser bloqueadas.
+y Dizer com franqueza que é um pequeno extra :: Ninguém se decepciona depois, e seu amigo fica.
+Q Meu amigo ganha algo extra pelo código? :: No momento, não. As {friend} moedas são de quem convidou.
+Q O amigo entrou, mas não vejo moedas. :: Provavelmente falta a primeira moeda dele, ou o código foi digitado tarde. Pergunte em que ponto está.
+Q Essas moedas contam para o ranking? :: Sim, na semana em que chegam.
+
+@ redeem resgatar-moedas-clinko
+T Como resgatar moedas no Clinko: passos, prazo e dicas
+H De moedas a recompensa: como resgatar no Clinko
+S Abra a aba Rewards, escolha um cartão e digite seus dados. Um pedido leva em geral de {daysFrom} a {daysTo} dias úteis. O que existe depende do seu país.
+? Onde você vê o que está aberto para você? | Neste site | *Na aba Rewards do app :: Ela mostra o que há no seu país, e nada mais. > 1
+? Quanto tempo leva um pedido, em geral? | Um minuto | *De {daysFrom} a {daysTo} dias úteis :: Pessoas olham cada pedido. Em alguns casos leva até {daysMax}. > 3
+? Quem pode pedir sua senha ou um código? | Nosso suporte | *Ninguém :: Nós nunca pedimos. Quem pede não é dos nossos. > 4
+# O que está aberto no seu país
+Abrimos as recompensas país por país, e a Índia foi a primeira. A aba Rewards mostra sempre a situação atual. Se ainda estiver vazia para você, já dá para jogar e juntar: suas moedas ficam.
+# Como resgatar
++ Abra a aba **Rewards**. O menor cartão é de {card} moedas no momento.
++ Escolha um cartão e a forma que serve para você.
++ Digite seus dados com cuidado. Pedimos toda vez e não guardamos na sua conta.
++ Confira tudo e envie o pedido. Nesse momento as moedas saem do saldo.
+# Quanto tempo leva
+Cada pedido aparece em **History** com sua situação. Leva em geral de {daysFrom} a {daysTo} dias úteis, às vezes até {daysMax}, porque verificamos se tudo foi limpo. Se um pedido não puder ser atendido, você lê ali o motivo.
+# Antes de enviar
+X Nome e dados estão escritos exatamente como devem ser
+X Nenhuma VPN está ligada
+X Uso uma só conta
+X Ninguém me pediu senha nem código
+Q Por que meu pedido ainda está em análise? :: Nas duas primeiras semanas é normal. Depois disso, escreva no chat de suporte e diga o dia do pedido.
+Q Digitei algo errado. E agora? :: Escreva logo ao suporte. Enquanto está em análise, muitas vezes ainda podemos ajudar.
+Q Quando chega a vez do meu país? :: Só anunciamos um país quando ele está aberto. Olhe a aba Rewards de vez em quando.
+
+@ rules regras-do-clinko
+T Regras do Clinko: o que pode e o que bloqueia a conta
+H O que você pode fazer no Clinko e o que bloqueia uma conta
+S Uma pessoa, uma conta, sem VPN, sem truques. Quem joga normalmente nem percebe essas regras. Aqui estão todas, em dois minutos.
+? Quantas contas uma pessoa pode ter? | *Uma | Duas | Quantas quiser :: Uma pessoa, uma conta. > 1
+? O app não abre. O que olhar primeiro? | A bateria | *Se há uma VPN ligada :: Com uma VPN, o Clinko fica fechado. > 2
+? Alguém oferece um "Clinko mod" com moedas grátis. O que é? | Uma pechincha | *Uma armadilha :: As moedas estão no nosso servidor. Um app modificado só pode roubar sua conta. > 3
+# Pode ou não pode?
+g Decida você | Pode | Não pode
+y Jogar o tempo que quiser :: Da nossa parte não há limite. Pausas continuam sendo boa ideia.
+n Abrir uma segunda conta para ter mais bônus :: Uma pessoa, uma conta. Senão todas podem ser bloqueadas.
+y Dois irmãos, cada um com seu telefone e sua conta :: Duas pessoas, duas contas. Tudo certo.
+n Jogar com VPN :: O app não abre com ela.
+n Deixar um programa tocar por você :: Nosso servidor reconhece esses padrões.
+y Perguntar ao suporte quando algo não está claro :: Sempre. O chat é para isso.
+# Por que sem VPN e sem emulador
+Anunciantes pagam por pessoas reais em um país real. Com VPN, telefone com root ou emulador no computador, não dá para saber, e aí ninguém paga. Por isso o app não abre nesses casos. Desligue a VPN, abra o Clinko de novo, pronto.
+# O que bloqueia uma conta
+- Várias contas da mesma pessoa
+- Versões modificadas do app, "mods", programas que tocam sozinhos
+- Respostas inventadas em pesquisas
+- Convidar a si mesmo com o próprio código
+!! Uma conta bloqueada não joga nem resgata mais e sai do ranking. Não vale a pena.
+# Sair também é fácil
+Você mesmo pode apagar sua conta no app. Enviamos um código ao seu e-mail para que ninguém mais faça isso por você. Se houver um pedido de resgate em análise, espere ele terminar.
+Q Fui bloqueado e não fiz nada. E agora? :: Escreva ao suporte e conte o que aconteceu. Uma pessoa analisa.
+Q Posso usar o Clinko com menos de 18 anos? :: Não, o Clinko é para maiores de 18 anos.
+Q Posso jogar em dois telefones? :: Com a mesma conta, sim. Em um telefone novo talvez você precise confirmar que é você.
+
+@ a-start arrow-puzzle-primeiros-passos
+T Arrow Puzzle para iniciantes: regras e primeiras fases
+H Arrow Puzzle para iniciantes: as regras em dois minutos
+S Toque em uma seta e ela sai voando, se nada estiver na frente da ponta. Tire todas e a fase está feita. Sem relógio e sem beco sem saída.
+? Quando uma seta pode sair? | Sempre | *Quando o caminho da ponta está livre :: Só importa o que está na frente, não atrás. > 1
+? Quanto tempo você tem? | Um minuto | *O quanto quiser :: No Arrow Puzzle não há relógio. > 3
+? Dá para estragar um tabuleiro? | *Não | Sim, com a ordem errada :: Uma seta que sai só abre espaço. > 3
+# A única regra
+Cada seta olha para um lado. Siga com os olhos da ponta até a borda. Nada no caminho? Toque. Há outra seta? Então ela precisa sair primeiro.
+# Experimente
+% board 1,2 | Dois tabuleiros reais do jogo
+# O que pode dar errado
+Um toque errado custa um dos seus três corações, e a seta volta. Só isso. Não há relógio nem beco sem saída: cada seta que sai abre mais espaço. Por isso um tabuleiro sempre tem solução, não importa o que você tocou antes.
+# Três dicas para a primeira noite
++ Olhe primeiro as bordas. Setas que apontam para fora ali quase sempre estão livres.
++ Depois de cada seta, olhe o espaço que ela deixou. A vizinha muitas vezes está livre agora.
++ Travou? Use uma dica. Você tem três por fase, e elas existem para isso.
+! O jogo está em testes agora e ainda não está aberto para todos na loja. [Sobre o jogo](/products/arrow-puzzle) (em inglês)
+Q O Arrow Puzzle custa alguma coisa? :: Não, é grátis.
+Q Dá para jogar sem internet? :: Sim. As fases funcionam offline. Só a loja precisa de conexão.
+Q O que vem depois das primeiras fases? :: Tabuleiros maiores: de 7 setas até 79. Aí ajudam as [dicas para fases difíceis](@a-hard).
+
+@ a-stars arrow-puzzle-estrelas-e-niveis
+T Arrow Puzzle: como conseguir 3 estrelas, XP e o nível máximo
+H Corações, estrelas e níveis no Arrow Puzzle
+S Estrelas são os corações que sobram: sem erro, três. Cada fase nova dá XP, e o XP leva você de Rookie até Mythic.
+? Você errou um toque. Quantas estrelas? | Três | *Duas | Uma :: Três corações menos um. > 1
+? O que dá repetir uma fase? | Nada | *Setas douradas de novo :: Uma por estrela, sempre. O XP vem só uma vez. > 2
+? Qual é o nível mais alto? | Hero | Champion | *Mythic :: Começa em 12.200 XP. > 3
+# Como conseguir três estrelas
+Cada fase começa com três corações. Cada erro custa um, e os que sobram são suas estrelas. Três estrelas não querem dizer rapidez, e sim cuidado. Olhe duas vezes, toque uma. Uma dica não custa coração.
+# O que uma fase dá
+| Por | XP
+| Completar a fase | {xpLevel}
+| Cada seta do tabuleiro | {xpArrow}
+| Cada estrela | {xpStar}
+Um tabuleiro de 40 setas com três estrelas dá 130 XP e 3 setas douradas. O XP vem uma vez por fase, as setas douradas sempre.
+# Os dez níveis
+| Nível | A partir de XP
+| Rookie, Scout, Ranger | 0, 220, 700
+| Ace, Master, Hero | 1.500, 2.600, 3.900
+| Legend, Champion | 5.200, 7.400
+| Titan, Mythic | 9.800, 12.200
+# Subir mais rápido
+= Siga em frente :: O XP vem de fases novas, e os tabuleiros seguintes têm mais setas. Cada fase nova vale mais que a anterior.
+= Volte pelas estrelas que faltam :: Cada estrela que você ainda não tinha soma {xpStar} XP, também em fases antigas.
+= Sem pressa :: Não há relógio. Um coração perdido custa uma estrela; olhar devagar não custa nada.
+Q Perco estrelas se jogar pior na segunda vez? :: Não, fica o seu melhor resultado.
+Q O que acontece sem corações? :: Você perde a fase e joga de novo. Nada mais é tirado.
+Q Qualquer um pode chegar a Mythic? :: Sim. Três estrelas nas 100 fases dão 14.072 XP, mais do que o necessário.
+Q Dicas tiram estrelas? :: Não. Só toques errados.
+
+@ a-shop arrow-puzzle-setas-douradas
+T Setas douradas do Arrow Puzzle: como conseguir e usar
+H Setas douradas: como juntar e o que fazer com elas
+S Cada estrela de uma fase completa é uma seta dourada, toda vez que você joga. Na loja elas viram cores, rastros, efeitos e o tabuleiro 3D.
+? Quantas setas douradas dá uma fase com três estrelas? | Uma | *Três | Dez :: Uma por estrela. > 1
+? Dá para comprar setas douradas? | Sim | *Não, só juntar :: Elas só vêm de jogar. > 1
+? Onde você coloca o que pegou na loja? | *Em Customize | Fica pronto sozinho :: A loja vende, o Customize coloca. > 2
+# De onde elas vêm
+| Por | Setas douradas
+| Cada estrela de uma fase completa | 1
+| A última fase de um mundo, uma vez | {landGift} extras
+Você pode repetir qualquer fase, e sempre conta. Não dá para comprar, e fora do jogo elas não valem nada. Servem para deixar o jogo com a sua cara.
+# O que há na loja
+162 coisas de 24 tipos: cores e formas para as setas, rastros, sons, fundos e mais. Pegue na loja e abra **Customize** para colocar. Troque quantas vezes quiser.
+# O tabuleiro 3D
+Por {board3d} setas douradas, uma única vez, você tem o tabuleiro em 3D. As setas ficam na sua frente como sobre uma mesa. O desafio é o mesmo, e dá para voltar ao 2D quando quiser.
+# O que pegar primeiro?
+- **O tabuleiro 3D,** se você quer ver a maior mudança de uma vez.
+- **Um rastro,** porque ele aparece com cada seta.
+- **Cores,** se é difícil distinguir uma seta da outra.
+! Nada na loja deixa uma fase mais fácil. É só aparência e som, e é de propósito.
+Q Preciso de internet para a loja? :: Sim, para pegar coisas. O que já é seu funciona também offline.
+Q Como junto mais rápido? :: Repita as fases que você faz com três estrelas sem pensar.
+Q Perco minhas coisas se trocar de telefone? :: Não, se você entrou na sua conta. Elas são dela.
+
+@ a-lands arrow-puzzle-dez-mundos
+T Os 10 mundos do Arrow Puzzle: 100 fases até o castelo
+H Dez mundos, cem fases: a viagem pelo Arrow Puzzle
+S Do fundo do mar ao castelo dourado: cada mundo tem dez fases, seus desenhos e um emblema no fim. Os tabuleiros vão de 7 a 79 setas.
+? Quantas fases tem cada mundo? | Cinco | *Dez | Vinte :: Dez mundos com dez fases são cem. > 1
+? Como a próxima fase se abre? | Com setas douradas | *Completando a anterior :: Uma depois da outra. Não dá para comprar a passagem. > 2
+? O que espera no fim de um mundo? | *Um emblema e setas douradas | Nada :: E o caminho para o próximo mundo. > 2
+# Os dez mundos
+| Fases | Mundo
+| 1 a 10 | Fundo do mar
+| 11 a 20 | Ilha ensolarada
+| 21 a 30 | Altas colinas
+| 31 a 40 | Céu aberto
+| 41 a 50 | Espaço sideral
+| 51 a 60 | Terra dos doces
+| 61 a 70 | Terra gelada
+| 71 a 80 | Vale dos dinossauros
+| 81 a 90 | Floresta mágica
+| 91 a 100 | Castelo dourado
+# Como você avança
+Complete uma fase e a próxima se abre. Depois da décima fase de um mundo você recebe o emblema e {landGift} setas douradas, uma vez. Então começa outro mundo com desenhos novos: cada tabuleiro é um desenho feito de setas, de uma gota a um dragão.
+# Onde fica difícil
+= Fases 1 a 10 :: De 7 a 23 setas. Feitas para aprender.
+= Fase 32, a pipa :: Aqui, pela primeira vez, só duas setas estão livres no começo.
+= Fase 49, a galáxia :: De 41 setas, só uma pode sair primeiro.
+= Da fase 71 em diante :: 59 setas ou mais. Agora a ordem ajuda mais que a rapidez.
+# Se uma fase não sai
++ Use uma dica. Ela mostra uma seta que está livre.
++ Deixe o telefone de lado um pouco. Parece bobo, e funciona.
++ Veja a solução: o [guia de fases](/products/arrow-puzzle/levels) (em inglês) tem um desenho com a ordem dos 100 tabuleiros.
+Q Posso pular uma fase? :: Não, mas toda fase tem solução, e elas estão no nosso site.
+Q Posso voltar a um mundo anterior? :: Sim, quando quiser, e cada fase completa dá setas douradas de novo.
+Q Haverá mais mundos? :: Começamos com 100 fases. Haverá mais quando muita gente tiver chegado ao castelo.
+
+@ a-hard arrow-puzzle-fases-dificeis
+T Fases difíceis do Arrow Puzzle: resolver um tabuleiro cheio
+H Fases difíceis do Arrow Puzzle: como entrar em um tabuleiro cheio
+S Em um tabuleiro difícil só uma ou duas setas estão livres no começo. Procure na borda e siga o espaço que cada seta deixa ao sair.
+? Cinquenta setas, uma livre. Onde você olha? | No meio | *Na borda :: Ali a saída é mais curta. > 1
+? Uma seta está bloqueada. O que você segue? | A cauda dela | *A seta que a bloqueia :: Essa precisa sair antes. Faça ali a mesma pergunta. > 2
+? O que vale mais em um tabuleiro grande? | Rapidez | *Uma ordem fixa :: Não há relógio, mas só há três corações. > 3
+# Primeiro a borda, depois o interior
+Dê uma volta no tabuleiro com os olhos. Uma seta na borda que aponta para fora tem o caminho mais curto e quase sempre está livre. Nos tabuleiros mais cheios há exatamente uma livre no começo, então capriche no primeiro olhar.
+# Ande para trás a partir da bloqueada
++ Escolha uma seta que você quer tirar.
++ Veja o que está na frente da ponta dela. Essa seta precisa sair antes.
++ Veja o que está na frente dessa, e assim por diante.
++ A última da corrente está livre. Toque nela, e a corrente se desfaz de trás para a frente.
+# Experimente na fase 49
+De 41 setas, só uma pode sair no começo. Depois o tabuleiro se abre aos poucos, como um nó que se soltou.
+% board 49 | A galáxia, um dos tabuleiros mais cheios
+# Cinco erros que custam corações
+= Tocar porque "parece livre" :: Siga a linha até a borda. Setas longas costumam cruzar lá longe.
+= Pular pelo tabuleiro :: Fique onde você acabou de tirar uma. É ali que algo novo se libera.
+= Olhar só a ponta das setas longas :: O corpo dobra esquinas e bloqueia várias outras.
+= Guardar as dicas :: São três por fase, e elas somem no fim. Use.
+= Continuar jogando irritado :: Três corações somem em dez segundos. O tabuleiro espera.
+Q Existe fase sem solução? :: Não. Todo tabuleiro foi verificado, e uma seta que sai só facilita.
+Q Essas dicas servem para outros jogos de setas? :: Sim, para todos com a mesma regra. Mais em [sete dicas para jogos de setas](@arrows).
+Q Qual é a fase mais difícil? :: A maior tem 79 setas. Muitos acham mais difíceis as que têm uma única seta livre, como a 49 ou a 68.
+`;
+
+export const GENERAL_PT = `
+@ play jogo-que-ganha-dinheiro
+T Jogo que ganha dinheiro sem pagar nada: a verdade em 2027
+H Jogo que ganha dinheiro sem pagar nada: como funciona de verdade
+S Jogos grátis com recompensas mostram anúncios e devolvem uma parte aos jogadores em moedas ou pontos. É um pequeno extra, não um salário.
+D Existe jogo que ganha dinheiro de graça? Quem paga os prêmios, quanto esperar, a diferença para jogos de aposta e como escolher um app seguro.
+? Quem paga os prêmios de um jogo grátis? | Os outros jogadores | *Os anunciantes :: Eles pagam um valor pequeno cada vez que alguém vê um anúncio. > 1
+? Um jogo pede depósito antes de você poder ganhar. O que faz? | Coloco pouco | *Fecho :: Isso já não é app de recompensas, é jogar com o próprio dinheiro. > 2
+? Alguém pode dizer quanto você vai receber por dia? | Sim | *Não :: Depende do país, dos anúncios e do tempo. > 4
+# Como um jogo grátis pode dar prêmios
+Um anunciante paga ao app um valor pequeno cada vez que alguém vê um anúncio. O app fica com uma parte e transforma outra em moedas para você. Por isso os prêmios são pequenos, e por isso quase sempre passa um vídeo antes de coletar.
+# Jogar grátis ou pagar para jogar
+| | App de recompensas grátis | Jogo com dinheiro real
+| Quanto custa | Nada | Uma entrada, um depósito ou uma aposta
+| O que você pode perder | Tempo | Seu dinheiro
+| Quem paga os prêmios | Os anunciantes | Os outros jogadores
+Se um jogo pede dinheiro antes de você poder ganhar, feche.
+# Que tipos de jogos existem
+- **De sorte:** roletas, raspadinhas, dados. Partidas de poucos segundos. [Assim funcionam por dentro](@spin).
+- **De habilidade:** perguntas, jogo da velha, quebra-cabeças. Aqui conta o que você sabe.
+- **Rankings sem entrada:** os mais ativos da semana recebem um extra.
+[Clinko](@clinko) é o nosso app, leia sabendo disso: é grátis, tem nove jogos rápidos e um ranking semanal. As recompensas abrem país por país, começando pela Índia.
+# Verdade ou mentira?
+g Decida antes de ler a resposta | Verdade | Mentira
+y As recompensas dependem do seu país :: Em cada país os anunciantes pagam diferente, e nem todo cartão existe em todo lugar.
+n Com tempo suficiente substitui um emprego :: Não. É um extra para as horas vagas. Quem promete mais quer algo de você.
+n Um app sério precisa da senha do seu cartão :: Nunca. Para dar algo a você, ninguém precisa de senha.
+y Com VPN muitos desses apps não abrem :: Anunciantes pagam por pessoas reais em um país real.
+# Como aproveitar melhor o tempo
++ Entre todo dia: sequências e bônus diário são o que pede menos esforço.
++ Olhe primeiro as tarefas, porque jogar costuma contar para elas também.
++ Jogue onde você decide, e não a sorte: perguntas, jogo da velha.
++ Resgate cedo um valor pequeno. Assim você sabe se o app cumpre.
+# Antes de instalar
+X Sei qual é o mínimo para resgatar
+X Sei quanto demora e o que existe no meu país
+X Li as avaliações mais novas, não as melhores
+X Sei quem está por trás do app
+A lista completa está aqui: [este app é confiável?](@legit)
+Q É verdade que existe jogo para ganhar dinheiro? :: Sim, mas em escala pequena. Jogos grátis dividem uma parte do que recebem dos anúncios, em moedas ou pontos. Quem promete salário não está dizendo a verdade.
+Q Com quais jogos dá para ganhar alguma coisa? :: Roletas, raspadinhas, perguntas, quebra-cabeças curtos e jogos com tarefas. Mais do que o tipo de jogo, conta o app: grátis, de uma loja oficial e com regras claras.
+Q Existe jogo para ganhar dinheiro sem depositar nada? :: Sim, os apps de recompensas grátis não pedem depósito. Alguns trocam os pontos por vales ou outras recompensas a partir de um mínimo. Veja quais antes de começar. Se um jogo pede depósito antes do saque, saia.
+Q Qual jogo dá prêmios sem investir? :: Qualquer app de recompensas sério: são grátis e vivem de anúncios. Se pede depósito, não é um deles.
+Q Quanto dá para ganhar jogando? :: Pouco, e depende do país, dos anúncios e do tempo. Desconfie de quem diz um valor por dia.
+Q Existe jogo que paga na hora? :: As moedas caem na hora. Resgatar demora mais em quase todos os apps, porque antes se verifica se não houve trapaça.
+
+@ no-investment app-para-ganhar-dinheiro-sem-investir
+T App para ganhar dinheiro sem investir: o que funciona em 2027
+H App para ganhar dinheiro sem investir: o que funciona de verdade
+S Sem investir quer dizer: você entra com tempo, nunca com dinheiro. Pesquisas, testes de apps e jogos com anúncios permitem isso, cada um com limites.
+? O que você coloca em um app sem investimento? | *Tempo | Um depósito pequeno | Os dados do cartão :: Se pede dinheiro, já não é sem investir. > 1
+? O que costuma dar mais por minuto? | A roleta | *Uma pesquisa ou oferta :: Também pede mais: atenção, dados e paciência. > 2
+? "Pague a taxa para liberar seu saldo". O que é? | Algo normal | *Um golpe :: Nenhum app sério cobra para entregar o que é seu. > 3
+# O que quer dizer "sem investir"
+Que nunca sai dinheiro do seu bolso: nem cadastro, nem depósito, nem "taxa de saque". O que você coloca é tempo e atenção. Alguém paga por isso, quase sempre um anunciante, um instituto de pesquisa ou o criador de outro app.
+# As quatro formas, comparadas
+| Forma | Quem paga | Bom saber
+| Jogos com anúncios | Anunciantes | Pouco por partida, mas divertido
+| Pesquisas | Institutos e marcas | Às vezes você é dispensado no meio
+| Testar apps | Os criadores | Leia bem até onde é preciso chegar
+| Convidar amigos | O próprio app | Só conta quem joga de verdade
+# Promessas e o que há por trás
+= "Ganhe 50 por dia sem fazer nada" :: Ninguém pode saber quanto você vai receber. Um valor por dia é o sinal mais claro de golpe.
+= "Só uma pequena taxa e seu saldo é liberado" :: Depois vem outra taxa. O saldo na tela não existe.
+= "Oferta só pelos próximos 10 minutos" :: A pressa serve para você não perguntar. Um app bom continua lá amanhã.
+= "Baixe o arquivo pelo grupo" :: Fora da loja ninguém verificou nada. Ele pode ler suas mensagens.
+# Começar bem em cinco passos
++ Escolha um app só, não cinco ao mesmo tempo.
++ Veja quem está por trás. [O teste das dez perguntas](@legit) leva cinco minutos.
++ Crie a conta com uma senha que você não usa em outro lugar, ou com o Google.
++ Junte até o menor mínimo e resgate.
++ Chegou? Então continue. Não chegou? Você perdeu alguns dias e nenhum dinheiro.
+# Nosso próprio app nessa lista
+[Clinko](@clinko) é nosso, então não somos neutros. É grátis, não há nada para comprar e tem jogos, tarefas, pesquisas e convites. As recompensas abrem país por país; na aba Rewards você vê se o seu já está lá. [Assim se começa](@start).
+# Quando parar
+!! Se um app pede dinheiro, um código que chegou por SMS ou acesso à sua tela, feche e apague. Não existe exceção.
+Q Dá mesmo para fazer sem colocar dinheiro? :: Sim, em valores pequenos. Quem paga é um anunciante ou um instituto de pesquisa, não você.
+Q Qual app é o melhor? :: O que cumpre no seu país. Teste um, resgate o mínimo e decida depois.
+Q Preciso declarar isso? :: Depende do seu país e do valor. Pergunte a um contador, não a um app.
+
+@ legit app-de-ganhar-dinheiro-e-confiavel
+T App de ganhar dinheiro é confiável? 10 sinais de golpe
+H Este app de ganhar dinheiro é confiável? Dez checagens rápidas
+S O teste mais rápido: ele pede dinheiro? Um app sério nunca pede. Depois veja de onde ele vem, quem está por trás e se as regras estão escritas.
+D Como saber em cinco minutos se um app de ganhar dinheiro é confiável: dez checagens, os golpes mais comuns e o que fazer se você já pagou.
+? Qual é o sinal mais claro de um app falso? | Muitos anúncios | *Pede dinheiro antes de dar algo :: Anúncios são normais. Uma taxa nunca é. > 1
+? Quais avaliações dizem mais? | As de cinco estrelas | *As mais novas :: As antigas e as compradas não mostram o que acontece hoje. > 2
+? Você já pagou uma "taxa". E agora? | Pago a próxima | *Não pago mais e ligo para o banco :: Quanto antes, melhor. > 4
+# O teste de um minuto
+Ele pede dinheiro, um código que chegou por SMS ou para compartilhar a tela? Então é falso, por mais bonito que pareça. Não é preciso olhar mais nada.
+!! Um "imposto", uma "taxa de liberação" ou um "depósito que volta" são a mesma armadilha com outro nome.
+# As dez perguntas
+% checker | Pense em um app e responda
+# Como funciona a armadilha
++ Um anúncio ou um grupo promete um valor por dia.
++ Os primeiros passos são fáceis e seu "saldo" cresce rápido.
++ Na hora de sacar, falta algo: uma taxa, um imposto, um nível maior.
++ Você paga, e aparece a próxima condição.
++ Um dia o grupo some, e o saldo com ele.
+# Se você já pagou
++ Não pague mais nada, digam o que disserem.
++ Fale hoje mesmo com seu banco ou com o serviço que usou.
++ Troque as senhas que você informou e apague o app.
++ Guarde capturas de tudo e registre um boletim de ocorrência.
+# Sinais que enganam
+= Tem muitos downloads :: Eles podem ser comprados. Veja melhor as avaliações do último mês.
+= Um vídeo recomenda :: Muitos recebem por isso. Veja se mostram um resgate concluído.
+= Um amigo já recebeu :: As primeiras vezes às vezes pagam, para você colocar mais.
+= Tem um site :: Um site se faz em uma tarde. O que importa é o nome da empresa e um endereço que responde.
+# E o nosso app?
+[Clinko](@clinko) é nosso, então não acredite em nós: verifique. Está no Google Play, a empresa se chama AKgroupz, não dá para pagar nada e a conta se apaga no próprio app. Faça com ele o mesmo teste de cima.
+Q Este app é verdadeiro? :: Veja primeiro três coisas: não custa nada, vem de uma loja oficial e quem fez tem nome e e-mail. Se faltar uma, deixe para lá.
+Q Apps de quiz para ganhar dinheiro são reais ou golpe? :: Existem os dois. O sério é grátis, mostra anúncios e diz desde o começo qual é o mínimo. O falso cobra uma taxa ou aumenta o mínimo quando você está quase lá.
+Q Um app no Google Play é sempre seguro? :: Não, mas é bem mais seguro que um arquivo de um chat. Faça também as outras checagens.
+Q Por que apps sérios têm tantos anúncios? :: Porque eles pagam as recompensas. Muitos anúncios incomodam, mas não são golpe.
+Q Consigo meu dinheiro de volta? :: Às vezes, se agir rápido. Seu banco é o primeiro lugar. Quem promete recuperar cobrando uma taxa é a próxima armadilha.
+
+@ codes codigos-de-gift-card-gratis
+T Códigos de gift card grátis: o que é real e o que não é
+H Códigos de gift card grátis: o que é real e o que não é
+S Códigos reais vêm de uma loja, de uma promoção ou de um app de recompensas. "Geradores" não podem funcionar, e aqui você vê por quê.
+? De onde vem um código válido? | De um gerador | *Da loja que o vende :: Ele só vale se a loja o guardou no sistema dela. > 1
+? Por que ninguém consegue adivinhar um código? | É proibido | *Há possibilidades demais :: Mais do que alguém poderia testar algum dia. > 2
+? Um site pede para "provar que é humano" com três apps. O que acontece? | O código chega | *Ele recebe e você não ganha nada :: É todo o negócio dessas páginas. > 3
+# De onde vêm os códigos reais
+- **Da loja:** comprados, como cartão ou online.
+- **De uma promoção:** da própria marca, no site ou app dela.
+- **De um app de recompensas:** você junta pontos e troca, se existir no seu país.
+- **De um amigo:** alguém comprou e deu a você.
+Nos quatro casos alguém pagou pelo código. É isso que o torna válido.
+# Por que um gerador não pode funcionar
+Um código é uma fila de letras e números ao acaso. Não basta existir: a loja precisa ter vendido. Mova o controle e veja quantas combinações há.
+% codes | Quanto tempo levaria testar todos
+# Caminho real ou armadilha?
+g O que você acha? | Real | Armadilha
+n Um site que gera códigos ao vivo :: Ele mostra letras ao acaso. Nenhuma loja as conhece.
+y Uma promoção no app oficial de uma marca :: Ali você vê as condições e quem oferece.
+n Um vídeo com "códigos ainda não usados" :: Se valessem, o primeiro que viu já teria gastado.
+n Alguém paga com gift card e pede o código :: Quem tem o código tem o dinheiro. Nunca envie.
+# Usar um código com segurança
++ Digite-o só no site ou app da própria loja.
++ Veja o país: muitos códigos só valem onde foram vendidos.
++ Nunca mostre uma foto do código, nem para o "suporte".
++ Guarde o recibo até o saldo estar na sua conta.
+# E no Clinko?
+No [nosso app](@clinko) você junta moedas jogando e escolhe entre as recompensas que há no seu país. Nem todo cartão existe em todo lugar. Vale o que você vê na aba Rewards. [Assim se resgata](@redeem).
+Q Existem códigos grátis para o Google Play? :: Sim, em promoções e em alguns apps de recompensas. Nunca em um gerador.
+Q Meu código não funciona. Por quê? :: O mais comum: outro país, uma letra trocada (O e 0) ou já usado. Fale com a loja, com o recibo.
+Q É perigoso testar um gerador? :: Sim. Essas páginas vivem dos seus dados, de apps instalados e de anúncios enganosos.
+
+@ spin roletas-e-raspadinhas-com-premios
+T Apps de roleta e raspadinha com prêmios: como funcionam
+H Apps de roleta, raspadinha e quiz: o que acontece por trás
+S Na roleta ou raspadinha o resultado é sorteado no toque; a animação só mostra. No quiz você decide. Os anúncios pagam os prêmios.
+? Quando um giro é decidido? | Quando a roleta para | *Antes de ela se mover :: Um número ao acaso decide. A roleta gira até uma casa já sorteada. > 1
+? Dez giros sem prêmio grande. Agora é mais provável? | *Não | Sim, está na hora :: O giro onze tem as mesmas chances do primeiro. > 2
+? Em qual dá para melhorar? | Roleta | Raspadinha | *Quiz :: Ali nada é sorteado. > 3
+# Quem decide é o sorteio, não a roleta
+Um app bem feito sorteia o resultado no servidor quando você toca, e a roleta para no lugar certo. É uma boa notícia: ninguém pode mudar o resultado pelo telefone. A força do seu dedo não muda nada.
+% wheel | Casas iguais, chances diferentes
+# No que as pessoas acreditam
+= Casas iguais têm a mesma chance. :: O desenho não diz nada. Uma casa grande pode sair raramente.
+= À noite se ganha mais. :: O sorteio não conhece a hora.
+= Depois de uma fase ruim vem um prêmio. :: Cada giro começa do zero.
+= Existe o momento exato de tocar. :: O resultado é decidido no toque, seja quando for.
+# Roleta, raspadinha e quiz
+| | Quem decide | Dá para melhorar treinando?
+| Roleta | O acaso | Não
+| Raspadinha | O acaso | Não
+| Quiz | Você | Sim
+Por isso faz sentido usar os jogos de sorte para o que é grátis e guardar o tempo para os outros.
+# Por que há um vídeo antes do prêmio
+O anunciante paga pelo vídeo, e dali sai o prêmio. Se você fecha antes, não há pagamento nem prêmio. Um app honesto avisa antes de começar, e nunca pede dinheiro no lugar do vídeo.
+# Como reconhecer uma roleta honesta
+X Girar não custa dinheiro, nunca
+X Está escrito com clareza o que se pode ganhar
+X O prêmio está na conta logo depois do vídeo
+X Há uma empresa com nome e um suporte que responde
+# No nosso app
+No [Clinko](@clinko) a roleta e a raspadinha são grátis e dão diamantes. Com eles você começa os jogos que dão moedas. Os detalhes: [a roleta](@spin-win) e [as raspadinhas](@scratch).
+Q Apps de roleta são manipulados? :: Nos sérios as chances são fixas e iguais para todos. Prêmios grandes saem raramente, e isso é bom saber.
+Q "Hacks" de roleta funcionam? :: Não. O resultado não está no telefone. O que se baixa costuma ser um programa nocivo.
+Q Isso é jogo de azar? :: Enquanto nada custa dinheiro, você não aposta nada. Assim que pedirem para pagar por um giro, pare.
+
+@ arrows como-resolver-jogos-de-setas
+T Jogo de setas: como passar de cada fase, com 7 dicas
+H Como resolver um jogo de setas: sete dicas que sempre funcionam
+S Procure as setas com caminho livre até a borda e toque nelas primeiro. Cada uma que sai abre passagem para outras. De fora para dentro.
+D Travou em um jogo de setas? A regra do quebra-cabeça, sete dicas para as fases difíceis, um exemplo para jogar e 100 fases com a solução.
+? Onde você começa em um tabuleiro cheio? | No meio | *Na borda :: Ali o caminho para fora é mais curto. > 2
+? O tabuleiro pode piorar quando uma seta sai? | Sim | *Não, só sobra mais espaço :: Por isso não existe beco sem saída. > 1
+? O que custa mais corações? | *Tocar no palpite | Pensar muito :: Sem relógio, olhar é grátis. > 3
+# A regra de todos esses jogos
+Uma seta só pode sair se nada estiver na frente da ponta, até a borda. Quando sai, ela abre espaço e nunca tira. Um tabuleiro bem feito sempre tem solução. Experimente com o peixe:
+% board 2 | Nove setas, vários caminhos
+# As sete dicas
++ **Comece pela borda.** Setas que apontam para fora quase sempre estão livres.
++ **Siga a linha até o fim.** Não só até a seta vizinha.
++ **Fique por perto.** Onde uma seta saiu, a próxima costuma se liberar.
++ **Ande para trás.** Bloqueada? Veja quem bloqueia, e quem bloqueia essa.
++ **Primeiro as longas.** O corpo delas tapa muitos caminhos de uma vez.
++ **Trabalhe por áreas.** Um canto inteiro em vez de um pouco de tudo.
++ **Use uma dica antes de um coração.** As dicas voltam na próxima fase.
+# O que custa corações
+= Tocar rápido :: Na maioria desses jogos não há relógio. A pressa não traz nada.
+= Olhar só a ponta :: O caminho pode estar fechado do outro lado do tabuleiro.
+= Esquecer o corpo :: Uma seta longa dobra esquinas e bloqueia onde você não espera.
+= Repetir o mesmo erro :: A seta continua bloqueada até sair a que está na frente.
+# Quando só há uma livre
+Em tabuleiros grandes pode haver uma única seta livre no começo. Aí ajuda percorrer a borda uma vez, sem tocar em nada. O passo a passo, com um tabuleiro de 41 setas para treinar: [fases difíceis](@a-hard).
+# Nosso próprio jogo
+[Arrow Puzzle](@a-start) é nosso: 100 tabuleiros com desenhos em [dez mundos](@a-lands), sem relógio e com três corações. Está em testes agora. As dicas desta página valem também para outros jogos com a mesma regra.
+Q Sempre há solução? :: Nos jogos bem feitos, sim. No nosso todos os tabuleiros foram verificados.
+Q Existe uma única ordem certa? :: Não, em geral muitas. Assim que várias setas estão livres, tanto faz qual sai antes.
+Q Esses jogos ajudam na concentração? :: Enquanto joga, com certeza é preciso olhar bem. Mais que isso não prometemos.
+`;

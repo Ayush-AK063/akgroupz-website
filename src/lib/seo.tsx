@@ -14,21 +14,23 @@ type Page = {
   title: string;
   description: string;
   path: string;
-  /** 1200 × 630, in public/og */
-  image?: "akgroupz" | "clinko" | "arrow-puzzle" | "guides";
+  /** 1200 × 630, in public/og, without .jpg. Every guide and post has its own (scripts/make-page-images.mjs). */
+  image?: string;
   /** The same page in all its languages, this one included: { en: path, es: path } */
   languages?: Partial<Record<Lang, string>>;
   lang?: Lang;
   article?: { published: string; updated: string };
+  /** For feed readers */
+  feed?: string;
 };
 
-export function pageMeta({ title, description, path, image = "akgroupz", languages, lang = "en", article }: Page): Metadata {
+export function pageMeta({ title, description, path, image = "akgroupz", languages, lang = "en", article, feed }: Page): Metadata {
   const url = absolute(path), images = [{ url: `/og/${image}.jpg`, width: 1200, height: 630, alt: title }];
   const twins = languages && Object.fromEntries([...Object.entries(languages), ["x-default", languages.en ?? path]].map(([l, p]) => [l, absolute(p!)]));
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: url, ...(twins && { languages: twins }) },
+    alternates: { canonical: url, ...(twins && { languages: twins }), ...(feed && { types: { "application/rss+xml": absolute(feed) } }) },
     openGraph: {
       title,
       description,
@@ -121,8 +123,8 @@ export const questions = (list: { q: string; a: string }[]) => ({
   mainEntity: list.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
 });
 
-export const articleData = (a: { title: string; description: string; path: string; lang: Lang; published: string; updated: string; about?: object[]; image?: string }) => ({
-  "@type": "Article",
+export const articleData = (a: { title: string; description: string; path: string; lang: Lang; published: string; updated: string; about?: object[]; image?: string; type?: "Article" | "BlogPosting" }) => ({
+  "@type": a.type ?? "Article",
   headline: a.title,
   description: a.description,
   mainEntityOfPage: absolute(a.path),

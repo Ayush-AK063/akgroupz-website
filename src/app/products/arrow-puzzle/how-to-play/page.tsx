@@ -1,4 +1,5 @@
-import { Blocks, More, Questions, Reading, type Step } from "@/components/article";
+import { More, Questions, Reading, type Step, Story } from "@/components/article";
+import { GuideArt } from "@/components/guide-art";
 import { DATES, LEVELS_PATH } from "@/data/arrow-guide";
 import type { Block, Faq } from "@/data/guides/types";
 import { arrowApp, articleData, JsonLd, pageMeta, trail } from "@/lib/seo";
@@ -39,10 +40,11 @@ export default function Page() {
         heading={heading}
         short="Tap arrows to send them off the board. An arrow can only leave when the line in front of its tip is empty. Clear all of them and the level is yours."
         dates={DATES}
-        after={<More title="Read next" items={[{ name: "All 100 levels", text: "Every board with an order that clears it.", path: LEVELS_PATH }, { name: "How to solve arrow puzzles", text: "Eight tips that work on every board.", path: "/guides/how-to-solve-arrow-puzzles" }]} />}
+        art={<GuideArt name="how-to-play" />}
+        after={<More wide title="Read next" items={[{ name: "All 100 levels", text: "Every board with an order that clears it.", path: LEVELS_PATH }, { name: "How to solve arrow puzzles", text: "Eight tips that work on every board.", path: "/guides/how-to-solve-arrow-puzzles" }]} />}
       >
-        <Blocks blocks={blocks} />
-        <Questions list={faq} />
+        <Story blocks={blocks} />
+        <Questions list={faq} wide />
       </Reading>
     </>
   );

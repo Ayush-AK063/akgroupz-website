@@ -10,16 +10,21 @@ import { ThemeSwitch } from "./theme-switch";
 
 const links = [
   { href: "/#services", label: "Services" },
-  { href: "/#demos", label: "Live demos" },
   { href: "/#products", label: "Products" },
-  { href: "/#approach", label: "How we work" },
+  { href: "/blog", label: "Blog" },
+  { href: "/guides", label: "Guides" },
 ];
 
+/** Blog and Guides are pages of their own, so the menu shows when you are in one of them (guides exist in several languages: /hi/guides …). */
+const isHere = (href: string, path: string) => !href.includes("#") && new RegExp(`^(/[a-z]{2})?${href}(/|$)`).test(path);
+
 /** Pages that can be black or white; they carry the class "themed" (see globals.css): home, legal pages and everything made with components/article.tsx. */
-const canSwitch = (path: string) => path === "/" || langOf(path) !== "en" || /^\/(about|guides|privacy)(\/|$)|\/(privacy-policy|terms-and-conditions|games|how-it-works|is-clinko-real|how-to-play)$|^\/products\/arrow-puzzle\/levels/.test(path);
+const canSwitch = (path: string) => path === "/" || langOf(path) !== "en" || /^\/(about|blog|guides|privacy)(\/|$)|\/(privacy-policy|terms-and-conditions|games|how-it-works|is-clinko-real|how-to-play)$|^\/products\/arrow-puzzle\/levels/.test(path);
 
 export function Nav() {
-  const themed = canSwitch(usePathname());
+  const path = usePathname(), themed = canSwitch(path);
+  // Who reads in Spanish gets the Spanish list.
+  const lang = langOf(path), to = (href: string) => (href === "/guides" && lang !== "en" ? `/${lang}/guides` : href);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -47,7 +52,7 @@ export function Nav() {
         <ul className="hidden items-center gap-1 md:flex">
           {links.map((l) => (
             <li key={l.href}>
-              <Link href={l.href} className="rounded-full px-4 py-2 text-sm text-muted transition-colors hover:text-fg">
+              <Link href={to(l.href)} prefetch={false} aria-current={isHere(l.href, path) ? "page" : undefined} className="rounded-full px-4 py-2 text-sm text-muted transition-colors hover:text-fg aria-[current]:bg-veil aria-[current]:text-fg">
                 {l.label}
               </Link>
             </li>
@@ -83,7 +88,7 @@ export function Nav() {
       >
         <nav className="flex flex-col">
           {links.map((l) => (
-            <Link key={l.href} href={l.href} onClick={() => setOpen(false)} className="border-b border-line py-4 text-[2rem] font-semibold tracking-[-0.03em] text-fg active:text-accent">
+            <Link key={l.href} href={to(l.href)} prefetch={false} aria-current={isHere(l.href, path) ? "page" : undefined} onClick={() => setOpen(false)} className="border-b border-line py-4 text-[2rem] font-semibold tracking-[-0.03em] text-fg active:text-accent aria-[current]:text-accent-2">
               {l.label}
             </Link>
           ))}

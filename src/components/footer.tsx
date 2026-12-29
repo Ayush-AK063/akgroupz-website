@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/data/site";
+import { BLOG, postPath, POSTS } from "@/data/blog";
 import { FOREIGN, listPath } from "@/data/guides";
 import { WORDS } from "@/data/guides/words";
 import { products } from "@/data/products";
@@ -11,8 +12,8 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-line bg-ink pt-14 text-fg">
       <Container className="relative z-10">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-[1.7fr_1fr_1.35fr_1fr_1fr] md:gap-10">
-          <div className="col-span-2 max-w-sm md:col-span-1">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3 lg:grid-cols-[1.75fr_0.85fr_1.45fr_1.5fr_1.05fr_1.05fr] lg:gap-8">
+          <div className="max-w-sm max-md:col-span-2">
             <LogoFull className="-ml-1 h-auto w-44" />
             <p className="mt-5 text-sm leading-relaxed text-muted">{site.description}</p>
           </div>
@@ -32,6 +33,10 @@ export function Footer() {
             <FooterLink href="/guides/real-or-fake-earning-app">Legit or fake earning app</FooterLink>
             <FooterLink href="/products/arrow-puzzle/levels">Arrow Puzzle levels</FooterLink>
             <FooterLink href="/guides">All guides</FooterLink>
+          </FooterCol>
+          <FooterCol title="Blog">
+            {POSTS.slice(0, 5).map((p) => <FooterLink key={p.slug} href={postPath(p)}>{p.name}</FooterLink>)}
+            <FooterLink href={BLOG}>All posts</FooterLink>
           </FooterCol>
           <FooterCol title="Company">
             <FooterLink href="/about">About us</FooterLink>

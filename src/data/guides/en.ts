@@ -1,9 +1,10 @@
 import type { Guide } from "./types";
 
-/* English guides. Rules: say openly that Clinko is ours, never promise an income, never write that Clinko pays money for coins, only facts we can show a source for. */
+/* English guides. Rules: say openly that Clinko is ours, never promise an income, never write that Clinko pays money for coins, only facts we can show a source for.
+   A guide should leave no question open: a flow diagram, a table, something to try out (components/demos), and the questions people really ask. */
 
 const LAW = "[Online Gaming Act, 2025](https://prsindia.org/billtrack/the-promotion-and-regulation-of-online-gaming-bill-2025)";
-const day = { published: "2026-12-27", updated: "2026-12-27" };
+const day = { published: "2026-12-27", updated: "2026-12-29" };
 
 export const EN: Guide[] = [
   {
@@ -16,9 +17,26 @@ export const EN: Guide[] = [
     heading: "Earning apps without investment: what really works in 2027",
     description: "Free earning apps compared by type: surveys, play and earn, cashback, tasks. What each one asks from you, what to expect, and how to stay clear of fakes.",
     short: "A genuine earning app never asks you to pay first. It gives you something small for your time, your opinion or your shopping, and it earns from advertisers or shops. Expect pocket money, not a salary.",
+    quiz: [
+      { q: "Who pays for the rewards in a genuine free app?", options: ["Companies that want attention or opinions", "The people who join later"], right: 0, why: "Advertisers, survey companies and shops. If the money only comes from the users, it is a trap.", to: "Where the reward comes from" },
+      { q: "An app wants a small fee before you can start. What do you do?", options: ["Pay, it is only small", "Close it"], right: 1, why: "A genuine earning app never asks you to pay first.", to: "How to choose: six quick checks" },
+      { q: "What is a good number of apps to start with?", options: ["Ten", "As many as possible", "Two or three"], right: 2, why: "Every app has its own minimum. With ten of them you reach none.", to: "Your first week, day by day" },
+      { q: "What size are the rewards?", options: ["A treat", "A rent", "A salary"], right: 0, why: "Pocket money for empty minutes. Whoever promises more wants something from you.", to: "What is realistic?" },
+    ],
     blocks: [
       { h: "Where the reward comes from" },
       { p: "Before you install anything, ask one question: who pays for this? If the answer is clear, the app can be genuine. If the only money in the system comes from its users, it is a trap." },
+      {
+        flow: [
+          { t: "A company wants something", d: "Attention, an opinion, a new customer" },
+          { t: "It pays the app", d: "For each ad, answer or sale" },
+          { t: "The app shares a part", d: "As points, coins or credit" },
+          { t: "You redeem it", d: "For what the app offers in your country" },
+        ],
+        title: "The way of a reward in a genuine app",
+        loop: "Take away the first station and nothing is left to share. Then the money can only come from you or from the next person who joins.",
+      },
+      { h: "Five kinds of earning apps compared", hook: "Who pays, what you do, and which kind fits your day." },
       {
         table: {
           head: ["Type of app", "What you do", "Who pays", "What to expect"],
@@ -31,16 +49,37 @@ export const EN: Guide[] = [
           ],
         },
       },
-      { h: "Good free options, by type" },
+      {
+        pick: [
+          { label: "A few empty minutes a day", title: "A survey app and one play-and-earn app", text: "Both fit into short breaks and cost nothing. Surveys come when they come, games are always there. Two apps are enough: ten apps mean ten half-full balances." },
+          { label: "I shop online anyway", title: "Cashback, and only for what you need", text: "You get a little back on things you would have bought in any case. The moment you buy something because of the cashback, the shop has won and you have lost." },
+          { label: "An hour in the evening", title: "Offer and task apps, with patience", text: "Bigger rewards for finishing a level or trying a service. Read the conditions of each offer first, take a screenshot of them, and never enter payment details for a \"free\" trial you might forget." },
+          { label: "I need a real income", title: "Not an app, a skill", text: "Writing, design, translation, data work, repairing things: on freelance platforms your own work is paid by your own clients. It starts slowly, but it is the only entry in this list that can grow." },
+        ],
+        ask: "What do you have to give?",
+      },
+      { h: "Good free options, by type", hook: "What each kind is good for, with examples." },
       { h3: "Surveys: Google Opinion Rewards" },
       { p: "Google's own survey app. On Android you get Google Play credit for each paid survey, and it is available in [39 countries](https://support.google.com/opinionrewards/answer/6322274?hl=en), from the US and Brazil to India and Japan, for people [over 18](https://support.google.com/opinionrewards/answer/6322274?hl=en). Surveys come when they come, so you can't sit down and do twenty of them." },
       { h3: "Play and earn: Clinko and others" },
       { p: "Play and earn apps show ads and share a part of that with players as in-app coins. [Clinko](/products/clinko) is ours, so read this with that in mind: it is free, has nine quick games, daily bonuses and a weekly leaderboard, and coins can be redeemed for the rewards shown in the app. Rewards open country by country, India first. [Mistplay](https://www.mistplay.com/) is a well-known one that gives points for playing other games. Which rewards and countries an app supports changes, so check the store page first. More on this in [how play-and-earn apps work](/guides/play-games-and-earn-rewards)." },
       { h3: "Cashback" },
       { p: "Fine as an extra on something you had already decided to buy. If a cashback offer makes you buy something you didn't need, you lost money." },
-      { h: "How to choose: six quick checks" },
+      { h3: "Offer and task apps" },
+      { p: "They list small jobs from other companies: try an app, reach level 20, open an account. The rewards look big because the work is bigger, and because many people stop halfway. Look at three things before you start: how many days you have, whether you must be a new user, and what happens if the offer isn't counted." },
+      { h3: "Freelance work" },
+      { p: "Not an earning app in the usual sense, and that is why it belongs here. If you can write, draw, translate, edit videos or tidy up a spreadsheet, your hour is worth far more to a client than to any advertiser." },
+      { h: "What is realistic?", hook: "A treat or a rent? The honest answer." },
+      { p: "People ask for a number, and an honest page can't give one. It depends on your country, on the season, on how many companies are advertising that week, and on your time. What we can tell you is the size: it is the size of a treat, not of a rent." },
       {
-        steps: [
+        versus: [
+          { t: "You can expect", list: ["A small extra for minutes you would have scrolled away", "Good days and days with nothing to do", "Rewards that differ from country to country", "A minimum you have to reach before you can redeem"] },
+          { t: "Don't expect", bad: true, list: ["A salary, or a fixed sum per day", "The same offers as somebody in another country", "To speed things up with a second account", "That an app will always stay as it is today"] },
+        ],
+      },
+      { h: "How to choose: six quick checks", hook: "Tick them off for the app you have in mind." },
+      {
+        check: [
           "**It is free.** No joining fee, no deposit, no \"unlock your withdrawal\" fee.",
           "**It is on Google Play,** not an APK file from a chat group.",
           "**You can find the company:** a website, an email address, a privacy policy with a name in it.",
@@ -50,7 +89,7 @@ export const EN: Guide[] = [
         ],
       },
       { p: "Not sure about one app? Go through our longer list: [is this earning app real or fake?](/guides/real-or-fake-earning-app)" },
-      { h: "What to stay away from" },
+      { h: "What to stay away from", hook: "Four offers that take more than they give." },
       {
         list: [
           `**Games you pay to enter.** That is gambling or close to it: licensed in some countries, banned in others. In India, for example, the ${LAW} forbids online games in which people pay or stake money to win money.`,
@@ -60,13 +99,28 @@ export const EN: Guide[] = [
         ],
       },
       { note: "Lost money to a fake app? Call your bank first, then report it: [where to report, country by country](/guides/real-or-fake-earning-app#where-to-report). The sooner the bank knows, the better the chance to stop the payment." },
-      { h: "An honest way to use them" },
-      { p: "Pick two or three apps, not fifteen. Use minutes that are empty anyway: the bus, the queue, the break. Redeem early instead of saving up for months, because offers and rules can change. And if you need a real income, put the bigger part of your time into a skill." },
+      { h: "Your first week, day by day" },
+      { p: "Most people install ten apps on one evening and have forgotten nine of them by Sunday. This works better:" },
+      {
+        steps: [
+          "**Day 1: choose two apps.** One for surveys, one for playing. Go through the six checks for each of them.",
+          "**Day 1: look at the reward page before you start.** What is there for your country, and what is the minimum?",
+          "**Days 2 to 5: use them only in empty minutes.** The bus, the queue, the break. Take the daily bonus first, it is the least work.",
+          "**Day 6: do the sum.** How far did you get, and how long would the minimum take at this speed? If the answer is \"half a year\", change the app.",
+          "**Day 7: throw one out.** Keep the one you didn't mind opening.",
+        ],
+      },
+      { p: "After that, redeem early instead of saving up for months, because offers and rules can change. And if you need a real income, put the bigger part of your time into a skill." },
+      { h: "What you pay with, even if it is free", hook: "It isn't money, but it isn't nothing." },
+      { p: "Free means that you don't pay money. You still give something: attention, because you see ads, and data, because surveys and advertisers want to know roughly who you are. That is a fair trade as long as you know about it. Look at the permissions, say no to everything a game doesn't need, and use an email address that you don't mind getting a newsletter on." },
     ],
     faq: [
       { q: "Do these apps work in every country?", a: "No. Rewards depend on the country, because advertisers and shops do. Look at the reward page of an app before you start collecting." },
       { q: "Can I really earn without any investment?", a: "Yes, small rewards for small tasks are real: surveys, play-and-earn apps, cashback. A regular monthly income from them is not realistic." },
       { q: "Which earning app is best for students?", a: "If you are 18 or over, a survey app plus one play-and-earn app is an easy start, because both fit into short breaks. For more than pocket money, learn a skill you can sell online." },
+      { q: "Which earning app gives rewards the fastest?", a: "Points are added at once in most of them. How soon you can redeem depends on the minimum and on the check that follows, so compare those two numbers and not the adverts." },
+      { q: "Can I use several earning apps at the same time?", a: "Yes, but two or three are plenty. Every app has its own minimum, and with ten of them you reach none." },
+      { q: "Do I have to pay tax on rewards?", a: "That depends on your country and on the amount. For small vouchers it is rarely a question, but the rules differ, so ask at the official place if you are not sure." },
       { q: "Do I need to give my bank details to try an app?", a: "No. A genuine app lets you look around and collect rewards first. Details are only needed at the moment you redeem something, and nobody ever needs your UPI PIN or your password." },
       { q: "Is Clinko free?", a: "Yes. There is nothing to buy in Clinko and no deposit. It is paid for by advertising and is meant for people aged 18 and over." },
     ],
@@ -81,10 +135,26 @@ export const EN: Guide[] = [
     heading: "Play games and earn rewards: how these free apps work",
     description: "Which games give rewards for playing, how play-and-earn apps can afford it, what you can expect without paying anything, and how to choose a safe one.",
     short: "Play-and-earn apps are free games that show ads and give a share back to players as coins or points. You redeem those for the rewards the app offers. You never have to pay to play, and you shouldn't.",
+    quiz: [
+      { q: "Where do the coins in a free game come from?", options: ["From other players", "From advertising"], right: 1, why: "An advertiser pays the app for each ad, and a part of it becomes coins for you.", to: "How a free game can give rewards" },
+      { q: "A game wants money in your wallet before you can earn. Is that normal?", options: ["No, close it", "Yes, most do it"], right: 0, why: "Then it isn't a free rewards game. You could lose what you put in.", to: "Free to play or pay to play: not the same" },
+      { q: "What brings more?", options: ["70 minutes on Sunday", "10 minutes every day"], right: 1, why: "Most bonuses count days, not minutes.", to: "Ten minutes a day: a routine that works" },
+      { q: "Two accounts on one phone, is that a good idea?", options: ["No, both can be blocked", "Yes, twice the coins"], right: 0, why: "Nearly every app allows one account per person, and it notices.", to: "Mistakes that cost rewards" },
+    ],
     blocks: [
       { h: "How a free game can give rewards" },
       { p: "An advertiser pays the app a small amount each time an ad is watched. The app keeps a part and turns a part into coins for you. That is the whole secret, and it explains two things: why rewards are small, and why most of these apps ask you to watch a video before you collect." },
-      { h: "Free to play or pay to play: not the same" },
+      {
+        flow: [
+          { t: "You play a round", d: "A spin, a quiz, a game of tic tac toe" },
+          { t: "You see a short ad", d: "The advertiser pays the app for it" },
+          { t: "Coins are added", d: "Your share of it, as points inside the app" },
+          { t: "You choose a reward", d: "When you have enough, from the list for your country" },
+        ],
+        title: "What happens in a play-and-earn app",
+        loop: "No ad, no reward: if an ad doesn't load, a fair app says so and lets you try again.",
+      },
+      { h: "Free to play or pay to play: not the same", hook: "In one of them you can only lose time." },
       {
         table: {
           head: ["", "Play-and-earn app", "Real-money game"],
@@ -96,8 +166,8 @@ export const EN: Guide[] = [
           ],
         },
       },
-      { p: "If a game asks you to add money to a wallet before you can \"earn\", close it." },
-      { h: "Kinds of games you will find" },
+      { note: "If a game asks you to add money to a wallet before you can \"earn\", close it.", warn: true },
+      { h: "Kinds of games you will find", hook: "Luck, skill or hours: what each of them wants from you." },
       {
         list: [
           "**Luck games:** spin wheels, scratch cards, coin flips, dice. Fast, no skill, small rewards.",
@@ -106,7 +176,26 @@ export const EN: Guide[] = [
           "**Competitions without entry fee:** weekly leaderboards where the most active players get an extra.",
         ],
       },
-      { p: "Clinko, the app we make, has the first two kinds and a weekly leaderboard: [all nine games and their rules](/products/clinko/games)." },
+      { h3: "Luck or skill: which is better for you?" },
+      {
+        table: {
+          head: ["", "Luck games", "Skill games", "Play-time apps"],
+          rows: [
+            ["A round takes", "Seconds", "One to five minutes", "Hours, over several days"],
+            ["Your influence", "None", "Large", "Only how long you stay"],
+            ["Good for", "The queue at the shop", "The bus", "Evenings, if you like the game anyway"],
+            ["Watch out for", "\"Just one more\"", "A clock that makes you rush", "Games you wouldn't play for fun"],
+          ],
+        },
+      },
+      {
+        split: [
+          { h: "An example: the app we make" },
+          { p: "Clinko has luck games, skill games and a weekly leaderboard. The wheel and the scratch cards bring diamonds. Diamonds start the rounds in the other games, and those bring coins. Coins are for the rewards on the Rewards tab. There is nothing to buy anywhere in between." },
+          { p: "All of them are explained here: [the nine games and their rules](/products/clinko/games). Rewards open country by country, India first, so look at the Rewards tab before you begin." },
+        ],
+        beside: { pic: "wheel", alt: "The wheel from Spin & Win, one of the nine games in the Clinko app", text: "Spin & Win, the quickest way to new diamonds in Clinko." },
+      },
       { h: "How to get more out of the same time" },
       {
         steps: [
@@ -117,12 +206,37 @@ export const EN: Guide[] = [
           "**Play without a VPN.** Many of these apps stop working with one, because advertisers pay by country.",
         ],
       },
+      { h: "Ten minutes a day: a routine that works", hook: "Bonus, tasks, quiz, luck. The order matters." },
+      {
+        flow: [
+          { t: "Daily bonus", d: "One tap. A streak grows only if you don't skip a day" },
+          { t: "Tasks", d: "See what is asked today, then play exactly that" },
+          { t: "Quiz or skill game", d: "While your head is still fresh" },
+          { t: "Luck games", d: "Whatever is left, then close the app" },
+        ],
+        title: "In this order you get the most out of a short break",
+        loop: "Tomorrow again. Ten minutes on seven days bring more than seventy minutes on Sunday, because most bonuses count days.",
+      },
+      { h: "Mistakes that cost rewards", hook: "Five things that look clever and end badly." },
+      {
+        list: [
+          "**Two accounts on one phone.** It looks clever and ends with both blocked.",
+          "**Closing the ad early.** Many ads only count when they have run to the end.",
+          "**Saving for the biggest reward.** The rules can change on the way. Take the first one you really want.",
+          "**A changed or cracked version of the app.** It is the quickest way to lose the account, and sometimes the phone.",
+          "**Forgetting which address you signed in with.** Write it down. Support can't guess it.",
+        ],
+      },
+      { h: "Keep it a game" },
+      { p: "These apps are made so that you come back, ours included. That is fine for ten minutes. If you notice that you play when you should sleep, or that you are annoyed because a number didn't move, put the app away for a week. Nothing in it runs away from you. And if a game with real stakes has a hold on you, talk to somebody: most countries have a free helpline for it." },
       { h: "What to check before you install" },
-      { p: "Look for the minimum to redeem, the time it takes, the rewards for your country and the age limit. Then read the newest reviews, not the best ones. Our checklist helps: [real or fake earning app](/guides/real-or-fake-earning-app)." },
+      { p: "Look for the minimum to redeem, the time it takes, the rewards for your country and the age limit. Then read the newest reviews, not the best ones. Our checklist helps, and it has a quick test you can click through: [real or fake earning app](/guides/real-or-fake-earning-app)." },
     ],
     faq: [
       { q: "Which game gives rewards without investment?", a: "Any genuine play-and-earn app: they are free and paid for by ads. Clinko by AKgroupz is one of them, with spin, scratch, quiz and other quick games." },
       { q: "How much can I earn by playing games?", a: "It is a small extra for spare minutes. It depends on your country, on how many ads are available and on how often you play. Be careful with anyone who names a daily sum." },
+      { q: "Can I play and earn without watching ads?", a: "Hardly. The ads are what pays for the rewards. An app that gives rewards with neither ads nor payments has to get its money from somewhere else, so ask from where." },
+      { q: "Do these games work offline?", a: "Mostly not. Results and coins are kept on the server so that nobody can cheat, and the ads need a connection too." },
       { q: "Are play-and-earn games legal?", a: "Gambling laws are usually about games in which you pay or stake something to win. A free app without any payment is a different thing, but rules vary by country. This is general information, not legal advice." },
       { q: "Are there games that give rewards instantly?", a: "Coins are added at once. Turning them into a reward takes longer almost everywhere, because apps check for cheating first. The rules of the app should name the time." },
       { q: "Can people under 18 use these apps?", a: "Most are for adults only, and so is Clinko. Check the age in the store and in the terms." },
@@ -134,12 +248,20 @@ export const EN: Guide[] = [
     lang: "en",
     clinko: true,
     ...day,
-    title: "Is This Money Making App Legit or Fake? 10 Quick Checks",
-    heading: "Is this earning app legit or fake? Ten checks that take five minutes",
-    description: "How to tell a genuine earning app from a fake one: ten quick checks, the most common tricks, and what to do if you already paid.",
+    title: "Earning App Real or Fake? 10 Quick Checks Before You Install",
+    heading: "Is this earning app real or fake? Ten checks that take five minutes",
+    description: "Is an earn money app real or fake, and is it safe? Ten quick checks for quiz, game and pay to earn apps, the usual tricks, and what to do if you already paid.",
     short: "The fastest test: does it ask you for money? A genuine earning app never does. After that, check where it comes from, who is behind it and whether its rules are written down.",
+    quiz: [
+      { q: "The app shows a big balance and asks for a small \"tax\" before you get it. What is that?", options: ["A normal fee", "A scam"], right: 1, why: "Whoever really owes you something takes the fee out of it and doesn't ask you to send more.", to: "How the release fee works, step by step" },
+      { q: "Which permission does a quiz app have no reason to ask for?", options: ["Your SMS", "Notifications"], right: 0, why: "One-time codes arrive there.", to: "Permissions: what an app may ask for" },
+      { q: "Which reviews tell you the most?", options: ["The ones with five stars", "New ones with two or three stars"], right: 1, why: "They come from people who really used the app and say what bothers them.", to: "Where to look in the store" },
+      { q: "Somebody offers to get your lost money back, for a fee. What is that?", options: ["The next scam", "A useful service"], right: 0, why: "First your bank, then the official place for reports. Both cost nothing.", to: "You already paid. What now?" },
+    ],
     blocks: [
-      { h: "The ten checks" },
+      { p: "Take the app you are thinking about and go through these ten questions. It works for every app of this kind, and yes, for ours too." },
+      { demo: "checker", title: "Real or fake? Test an app now", text: "This is a help for your own judgement. It can't look into the app, it only adds up what you see." },
+      { h: "The ten checks, explained" },
       {
         steps: [
           "**No payment, ever.** No fee to join, to upgrade or to release your balance.",
@@ -154,7 +276,23 @@ export const EN: Guide[] = [
           "**You can leave.** A genuine app lets you delete your account and data.",
         ],
       },
-      { h: "Tricks that come back every year" },
+      {
+        split: [
+          { h: "Where to look in the store", hook: "The useful parts are further down than the pretty pictures." },
+          { p: "You don't have to install anything for most of the checks. Everything is on the store page, but the useful parts are further down than the pretty pictures." },
+          { list: ["**Under the name:** the developer. Tap it and see what else they have made.", "**About this app:** when it was updated last. Two years ago is a bad sign.", "**Data safety:** what it collects and whether you can ask for deletion.", "**Ratings:** sort by newest. Look for answers from the developer.", "**App support:** a website, an email address, a privacy policy."] },
+        ],
+        beside: {
+          flow: [
+            { t: "Developer", d: "A name you can find outside the store" },
+            { t: "Newest reviews", d: "Two and three stars tell the most" },
+            { t: "Data safety", d: "Does it fit what the app does?" },
+            { t: "Privacy policy", d: "Is the same name in it?" },
+          ],
+          title: "Two minutes on the store page",
+        },
+      },
+      { h: "Tricks that come back every year", hook: "The names change, the tricks don't." },
       {
         list: [
           "**The release fee.** Your balance shows a big sum. To get it you pay \"tax\" or \"KYC charges\". The sum was never there.",
@@ -163,9 +301,38 @@ export const EN: Guide[] = [
           "**The false support.** A \"helper\" in a comment asks for a screen-sharing app or an OTP. Real support writes from the address in the store.",
         ],
       },
+      { h: "How the release fee works, step by step", hook: "The most common trick of all, and it works on clever people." },
+      { p: "It is the most common trick of all, and it works on clever people, because the hook is not greed. It is the feeling that something already belongs to you." },
+      {
+        flow: [
+          { t: "Easy start", d: "Every tap brings a lot. The balance grows quickly" },
+          { t: "A big number", d: "More than any advertiser would ever pay for your time" },
+          { t: "\"Withdraw\"", d: "Now a fee appears: tax, KYC, unlocking" },
+          { t: "You pay", d: "It is small compared to the number on the screen" },
+          { t: "Another fee", d: "\"Only this one last step\"" },
+          { t: "Silence", d: "The app is gone, or your account is \"blocked\"" },
+        ],
+        title: "The trick with the release fee",
+        loop: "The number on the screen was never money. It was a picture of money. Whoever really owes you something takes the fee out of it and doesn't ask you to send more.",
+      },
+      { h: "Permissions: what an app may ask for", hook: "Which ones are normal, and which ones are a reason to leave." },
+      {
+        table: {
+          head: ["Permission", "Normal for a game?", "When to be careful"],
+          rows: [
+            ["Notifications", "Yes", "Never dangerous, at most annoying"],
+            ["Location, roughly", "Sometimes, rewards depend on the country", "If it wants the exact place all the time"],
+            ["Camera, photos", "Only for a profile picture", "If the app doesn't start without it"],
+            ["Contacts", "No", "Always. It is not about you, it is about your friends"],
+            ["SMS and calls", "No", "Always. One-time codes arrive there"],
+            ["Showing over other apps", "No", "Always. A false login page can lie on top of the real one"],
+            ["Accessibility service", "No", "Always. It can read and tap everything"],
+          ],
+        },
+      },
       { h: "Keep your phone on your side" },
       { p: "Leave [Google Play Protect](https://support.google.com/googleplay/answer/2812853) switched on. It checks apps before you install them and scans the phone for harmful ones. In the Play Store: your picture, then Play Protect, then Settings." },
-      { h: "You already paid. What now?" },
+      { h: "You already paid. What now?", hook: "What to do first. Every hour counts." },
       {
         steps: [
           "Stop paying. A second payment never brings back the first.",
@@ -174,7 +341,7 @@ export const EN: Guide[] = [
           "Keep screenshots, numbers and transaction IDs. Then report the app in the store.",
         ],
       },
-      { h: "Where to report, country by country", id: "where-to-report" },
+      { h: "Where to report, country by country", hook: "The official places, with links.", id: "where-to-report" },
       {
         table: {
           head: ["Country", "Official place"],
@@ -195,8 +362,14 @@ export const EN: Guide[] = [
     ],
     faq: [
       { q: "How do I know if an earning app is real?", a: "It is free, it comes from an official store, you can find the company behind it, and its rules on redeeming are written down and don't change when you get close." },
+      { q: "Are quiz and earn apps real or fake?", a: "Both exist. A genuine one is free, shows ads and says from the start how much you need to redeem. A fake one asks for a fee, or raises the minimum just before you reach it." },
+      { q: "Is a pay to earn app real or fake?", a: "If you have to pay before you can earn, treat it as fake. A genuine rewards app lives from adverts and costs you nothing, so there is no reason for a fee, a plan or a deposit." },
+      { q: "Are make money apps safe?", a: "The ones from an official store that ask for no payment and no strange permissions are usually harmless. The danger starts with a file from a chat, a fee, or a request for your SMS or contacts." },
       { q: "Is an app safe because it is on Google Play?", a: "Safer, not automatically genuine. Google checks apps, but you should still look at the developer, the permissions and the newest reviews." },
       { q: "Why do some apps never pay?", a: "Because showing ads to hopeful users already makes them money. They set a minimum that almost nobody reaches. That is why a clear, reachable minimum matters." },
+      { q: "The app paid me once. Is it genuine then?", a: "Not necessarily. A small first payment is a well-known way to win trust before the deposit is asked for. The written rules count, and whether they stay the same." },
+      { q: "Can I get my money back?", a: "Sometimes, if you are fast. Call the bank first, then report it. Whoever offers to bring your money back for a fee is the next scam." },
+      { q: "How do I report a fake app?", a: "On its page in Google Play: the three dots at the top, then \"Flag as inappropriate\". It helps the next person, even if it doesn't bring your money back." },
       { q: "Should I share a payment screenshot from a group as proof?", a: "No, and don't trust one either. Screenshots are made in seconds. Reviews in the store and an answer from support tell you more." },
     ],
   },
@@ -210,10 +383,29 @@ export const EN: Guide[] = [
     heading: "Games and apps that give gift cards: the genuine ways, and the fakes",
     description: "Which games and apps really give gift cards or redeem codes, how it works, how long it takes, and why free gift card code generators never work.",
     short: "A gift card or redeem code is a prepaid voucher, so somebody always paid for it. Survey, play-and-earn and cashback apps can give you one for your time. A \"code generator\" can't, whatever it shows on the screen.",
+    quiz: [
+      { q: "Can a website generate a gift card code that works?", options: ["No", "Yes, with luck"], right: 0, why: "A code only works if the company that made it has it on its own server.", to: "Why nobody can guess a code" },
+      { q: "What does \"human verification\" on such a page really do?", options: ["It checks that you are a person", "It makes money with your installs and data"], right: 1, why: "Somebody gets paid for every app you install there. You don't.", to: "What a generator really does" },
+      { q: "You have a genuine code. What now?", options: ["Use it soon, on the real site", "Send a photo to a friend to be safe"], right: 0, why: "Whoever sees the code can use it.", to: "When you have a code" },
+      { q: "The card is from another country. Will it work?", options: ["Always", "Usually not"], right: 1, why: "Most cards belong to one country and one currency.", to: "The code doesn't work. What now?" },
+    ],
     blocks: [
       { h: "What a redeem code is" },
       { p: "It is the number on a gift card, for example for a shop or an app store. Each code is made by the company that issues the card, sold once and used once. It can't be guessed or calculated, which is why every \"free code generator\" is a page full of ads or worse." },
-      { h: "Genuine ways to get one" },
+      {
+        flow: [
+          { t: "The company makes a code", d: "By chance, long, and stored on its own server" },
+          { t: "Somebody buys it", d: "A shop, an app or a person pays the full value" },
+          { t: "It is given to you", d: "As a present or as a reward" },
+          { t: "You type it in", d: "The server compares, adds the value and crosses the code out" },
+        ],
+        title: "The life of a gift card code",
+        loop: "A number that isn't on that server is only a number, however real it looks.",
+      },
+      { h: "Why nobody can guess a code", hook: "Move the slider and see how much luck it would take." },
+      { p: "\"But maybe by luck?\" Move the slider and see how much luck that would be. Each character can be one of 26 letters or 10 digits, so every extra one makes 36 times as many codes." },
+      { demo: "codes", title: "How long would it take to try all codes?", text: "And that is with a million tries per second. Real shops block you after a few wrong ones." },
+      { h: "Genuine ways to get one", hook: "Surveys, games, cashback: what each of them asks of you." },
       {
         table: {
           head: ["Way", "How it works", "Good to know"],
@@ -225,6 +417,15 @@ export const EN: Guide[] = [
           ],
         },
       },
+      {
+        split: [
+          { h: "From playing to a voucher" },
+          { p: "In a play-and-earn app you never deal with codes until the very end. You collect points, look at the list of rewards and choose one. Then the app checks whether everything was fair, for example that there is only one account per person, and sends you what you chose." },
+          { p: "The check is the reason why it takes some time. An app that promises \"instantly, always\" either doesn't check, and then it won't live long, or it doesn't tell the truth." },
+        ],
+        beside: { pic: "scratch", alt: "A golden scratch card from the Clinko app", text: "A scratch card from our app. What is under it are diamonds for the next rounds, not a code." },
+        flip: true,
+      },
       { h: "Five signs of a fake" },
       {
         list: [
@@ -235,6 +436,18 @@ export const EN: Guide[] = [
           "A \"seller\" offers a code for half its value and wants the money first.",
         ],
       },
+      { h: "What a generator really does", hook: "Six stations, and none of them is a gift card." },
+      {
+        flow: [
+          { t: "You choose a card and a value", d: "So that it feels like a shop" },
+          { t: "A bar fills up", d: "\"Connecting to the server\". Nothing is connected" },
+          { t: "Half a code appears", d: "The rest is hidden, so close" },
+          { t: "\"Prove that you are human\"", d: "Install an app, do a survey, leave your number" },
+          { t: "Somebody gets paid", d: "For your install or your data. Not you" },
+          { t: "Back to the beginning", d: "\"Something went wrong, please try again\"" },
+        ],
+        title: "Six stations, and none of them is a gift card",
+      },
       { h: "When you have a code" },
       {
         list: [
@@ -243,12 +456,24 @@ export const EN: Guide[] = [
           "If somebody tells you to pay a fine, a tax or a fee with gift cards, it is a scam. [Google warns about exactly this](https://support.google.com/googleplay/answer/9057338).",
         ],
       },
+      { h: "The code doesn't work. What now?", hook: "Five things to check before you write to anybody." },
+      {
+        check: [
+          "**Type it slowly.** O and 0, I and 1, B and 8 are easily mixed up. Copy it if you can.",
+          "**Check the country.** Many cards only work in the country they were made for, and only with an account from there.",
+          "**Check the shop.** A code for one shop doesn't work in another, even if the cards look alike.",
+          "**Look at the date.** Some vouchers run out.",
+          "**Write to whoever gave it to you,** with a screenshot of the error, and hide a part of the code on it.",
+        ],
+      },
       { h: "And Clinko?" },
       { p: "In [Clinko](/products/clinko), our own app, coins are redeemed on the Rewards tab. It shows what is available in your country and how many coins it takes. Rewards open country by country, India first, so have a look there before you start collecting, as you should with every app." },
     ],
     faq: [
       { q: "Is there an app that gives free redeem codes?", a: "Yes, survey and play-and-earn apps give vouchers or credit in return for time and attention. None gives an unlimited number of them." },
       { q: "Do redeem code generators work?", a: "No. Codes exist only at the company that issued the card. A generator shows invented numbers so that you watch ads or give away data." },
+      { q: "Can I use a gift card from another country?", a: "Usually not. App stores and most shops tie a card to one country and one currency. Look at the small print before you choose a reward." },
+      { q: "Is it safe to buy discounted codes from strangers?", a: "No. They are often used already or were bought with a stolen card, and then your account can be blocked too." },
       { q: "How long does it take to get a code from an app?", a: "It depends on the app: from some minutes to several weeks. The rules should name a time before you redeem." },
     ],
   },
@@ -262,14 +487,51 @@ export const EN: Guide[] = [
     heading: "Spin, scratch and quiz apps: what happens behind the wheel",
     description: "Are spin-and-earn and scratch card apps fair? How the result is chosen, why you see an ad before the reward, and how a quiz differs from a wheel.",
     short: "In a spin or scratch app the result is drawn at random the moment you tap, and the animation only shows it to you. In a quiz your answer decides. In both, ads pay for the rewards.",
+    quiz: [
+      { q: "When is the result of a spin decided?", options: ["When the wheel stops", "Before the wheel moves"], right: 1, why: "A random number decides. The wheel turns to a field that has already been drawn.", to: "The wheel doesn't decide, the draw does" },
+      { q: "Ten spins without a big prize. Is it more likely now?", options: ["No, the wheel doesn't remember", "Yes, it is due"], right: 0, why: "Spin eleven has the same chances as spin one.", to: "Three things people believe about wheels" },
+      { q: "Does it matter where you begin to scratch a card?", options: ["Yes", "No"], right: 1, why: "What is under the silver is known before you touch it.", to: "Scratch cards: the same idea, slower" },
+      { q: "Which of the three can you get better at?", options: ["Quiz", "Wheel", "Scratch card"], right: 0, why: "In a quiz nobody draws anything. Only your answer counts.", to: "Quiz: the one where you count" },
+    ],
     blocks: [
       { h: "The wheel doesn't decide, the draw does" },
       { p: "A well-made spin app picks the result on its server when you tap, then lets the wheel stop at the right place. That is good news: nobody can cheat by changing the app on their phone, and nobody who plays fairly loses out to those who do. The speed of your finger changes nothing." },
-      { h: "Small prizes often, big ones rarely" },
+      {
+        flow: [
+          { t: "You tap", d: "The app asks the server for a result" },
+          { t: "The server draws", d: "A random number decides, with fixed chances" },
+          { t: "The wheel turns", d: "It already knows where it has to stop" },
+          { t: "The result is written down", d: "On the server, not on your phone" },
+        ],
+        title: "Two seconds, seen from the inside",
+        loop: "That is why closing the app in the middle of a spin doesn't help: the result is there before the wheel moves.",
+      },
+      { h: "Small prizes often, big ones rarely", hook: "Spin a wheel a thousand times and look at the result." },
       { p: "Every field has its own chance. The small ones come up most of the time, the big one hardly ever, even if all fields are drawn in the same size. After ten small results the next spin is not \"due\": each draw starts from zero." },
+      { demo: "wheel", title: "Spin a wheel a thousand times", text: "All eight fields have the same size, but not the same chance. Spin once or twice, then a thousand times, and compare." },
+      { p: "Did you get the 50 early on? That happens too. Chance has no plan, and that is exactly why it feels like it has one. After a few thousand spins the columns stand where the thin lines are, for everybody." },
+      { h: "Three things people believe about wheels", hook: "Turn over three cards." },
+      { p: "Everybody has heard them, and they sound right. Turn the cards over." },
+      {
+        cards: [
+          { front: "\"I have had bad luck ten times, now the big one has to come.\"", back: "The wheel doesn't remember. Spin eleven has the same chances as spin one." },
+          { front: "\"It stopped right next to the big field, so close!\"", back: "The result was drawn before the wheel moved. Next to it is as far away as on the other side." },
+          { front: "\"At night the chances are better.\"", back: "They are fixed. What changes at night is how many ads are available." },
+        ],
+      },
+      {
+        split: [
+          { h: "Scratch cards: the same idea, slower" },
+          { p: "What is under the silver is known before you touch it. You can start in the left corner or in the middle, it makes no difference. The fun of a scratch card is the second in which you see half of the picture. That is all right, as long as you know that it is a show." },
+          { p: "You don't have to scratch everything either. In most apps the card opens by itself when enough is gone." },
+        ],
+        beside: { pic: "scratch", alt: "A golden scratch card from the Clinko app", text: "A scratch card, half open." },
+      },
+      { h: "Quiz: the one where you count", hook: "No draw, no luck. This is the one you can get better at." },
+      { p: "In a quiz nobody draws anything. The question comes from a list, the right answer is fixed, and only you decide what you tap. You can get better at it: play every day, remember what you got wrong, and read the question to the end before the clock makes you nervous. If you want your time to be worth something, start here." },
       { h: "Why the ad comes first" },
       { p: "The ad is what pays for your reward. If it doesn't load, the app gets nothing. A fair app tells you that and lets you try again instead of keeping your result." },
-      { h: "Spin, scratch or quiz: which one is for you?" },
+      { h: "Spin, scratch or quiz: which one is for you?", hook: "The three next to each other." },
       {
         table: {
           head: ["Game", "Luck or skill", "Good when"],
@@ -282,7 +544,7 @@ export const EN: Guide[] = [
           ],
         },
       },
-      { h: "Signs that a spin app isn't fair" },
+      { h: "Signs that a spin app isn't fair", hook: "The first spins are huge, and then nothing comes any more." },
       {
         list: [
           "The first spins are huge and then nothing comes any more.",
@@ -296,6 +558,9 @@ export const EN: Guide[] = [
     faq: [
       { q: "Can I choose where the wheel stops?", a: "No. The result is drawn when you tap. Timing and swiping harder make no difference." },
       { q: "Are spin and earn apps real?", a: "Some are. Look for a free app with a company behind it, written rules and a minimum you can reach. If it asks for a deposit, it is not a free rewards app." },
+      { q: "How do spin apps choose the result?", a: "With a random number. Each field has a fixed chance, the server draws, and the wheel turns to the field that was drawn." },
+      { q: "Why do I always get the small prize?", a: "Because it has the largest chance. If the big one came up often, the app couldn't pay for it and would have to close." },
+      { q: "Is a spin app gambling?", a: "Gambling means that you stake something of value. In a free app you stake nothing but time. As soon as you can buy spins, that changes, and the rules of your country may too." },
       { q: "Is a quiz app better than a spin app?", a: "If you know the answers, yes: your result depends on you. A wheel is quicker, but it is luck every time." },
     ],
   },
@@ -308,10 +573,26 @@ export const EN: Guide[] = [
     heading: "How to solve arrow puzzles: eight tips that work on every board",
     description: "Stuck in an arrow puzzle game? How tap-away arrow boards work, the order to clear them in, and eight tips for hard levels, with a solved example.",
     short: "Look for arrows whose way to the edge is empty and tap those first. Every arrow that leaves opens a way for others. Work from the outside to the middle, and a full board gets easier with every tap.",
+    quiz: [
+      { q: "Which part of an arrow decides whether it can leave?", options: ["The tip", "The tail", "The longest part"], right: 0, why: "It leaves in the direction of its tip. The bends of its body don't matter.", to: "The rule behind every arrow puzzle" },
+      { q: "Where do you start on a full board?", options: ["In the middle", "At the edge"], right: 1, why: "Arrows at the border that point outwards are free from the beginning.", to: "Eight tips" },
+      { q: "You took a free arrow too early. Is the board spoiled?", options: ["Yes", "No"], right: 1, why: "In the classic rules an arrow that leaves never closes a way for another.", to: "Eight tips" },
+      { q: "What makes a level hard?", options: ["Few free arrows at the start", "Many arrows"], right: 0, why: "The search for the way in takes the time, not the size of the board.", to: "Why hard levels feel hard" },
+    ],
     blocks: [
       { h: "The rule behind every arrow puzzle" },
       { p: "Each arrow leaves the board in the direction of its tip. If something stands in that line, it can't go. Only the tip counts: the bends of its body don't matter, because the arrow follows its own path like a snake." },
-      { h: "Eight tips" },
+      {
+        flow: [
+          { t: "Find the tip", d: "Not the tail, not the bend" },
+          { t: "Follow the line", d: "In your mind, all the way to the edge" },
+          { t: "Is something in it?", d: "Then leave this arrow and look at the one in the way" },
+          { t: "Free? Tap", d: "And look at once what it has opened" },
+        ],
+        title: "Four looks before every tap",
+        loop: "After a few boards you do all four at once, and that is when the game gets fast.",
+      },
+      { h: "Eight tips", hook: "From the first free arrow to the last hint." },
       {
         steps: [
           "**Start at the edge.** Arrows at the border that point outwards are free from the beginning.",
@@ -324,15 +605,51 @@ export const EN: Guide[] = [
           "**Keep hints for the end of a hard board,** when few arrows are left and you can't see the free one.",
         ],
       },
-      { h: "A solved example", id: "example" },
+      { h: "A solved example", hook: "Play the board yourself. It is a real level.", id: "example" },
       { p: "This is the level \"Fish\" from [Arrow Puzzle](/products/arrow-puzzle), the game we make. The numbers show one order that works. Arrows 1 to 6 are free at once. When 2 is gone, the right side is open for 7, 8 and 9." },
+      { h: "Thinking backwards, with an example" },
+      { p: "On a hard board the free arrows are rare, and searching the whole picture takes long. Turn it round: choose the arrow you want to get rid of, usually a long one in the middle, and ask your way back." },
+      {
+        flow: [
+          { t: "I want to free the long blue one", d: "Its tip points up" },
+          { t: "A yellow one stands above it", d: "So the yellow one has to go first" },
+          { t: "Yellow points right, a red one is there", d: "So red before yellow" },
+          { t: "Red points to the empty edge", d: "Tap red, then yellow, then blue" },
+        ],
+        title: "A chain of three",
+        loop: "If the chain gets longer than five, start with another arrow. You don't have to solve the hardest one first.",
+      },
       { h: "Why hard levels feel hard" },
       { p: "It isn't the number of arrows, it is how few of them are free at the start and how long the chains are. On Shield, our board with the most arrows, 79, only three can leave at the start. On level 75 it is a single one. If you get stuck, stop counting arrows and search for exits." },
+      { demo: "levels", title: "How hard are 100 levels?", text: "Switch to \"Free at the start\" and you see it: the more arrows are free, the easier the beginning. How we worked these numbers out is in the story [how we made 100 boards](/blog/how-we-made-100-arrow-puzzle-boards)." },
+      { h: "Five mistakes and what to do instead", hook: "Five cards to turn over." },
+      { p: "On the front what most people do, on the back what works better." },
+      {
+        cards: [
+          { front: "Tapping because the tip \"looks free\"", back: "Follow the line to the edge, to the very last square." },
+          { front: "Beginning in the middle", back: "Begin outside. The middle opens by itself." },
+          { front: "Using a hint in the first minute", back: "Keep it for the last ten arrows, there it saves the most time." },
+          { front: "Staring at the same corner", back: "Turn the phone upside down for a moment. The eye sees new lines." },
+          { front: "Tapping faster when hearts are gone", back: "Slow down. One heart is enough if every tap is checked." },
+        ],
+      },
+      { h: "Arrow puzzles come in different kinds", hook: "With bends, in 3D, against the clock." },
+      {
+        list: [
+          "**Tap away:** the kind on this page. Arrows leave in the direction of their tip.",
+          "**With bends:** the arrows are snakes. Only the tip counts, but the body blocks others in several lines at once.",
+          "**In 3D:** the arrows lie on a cube or a figure. The rule is the same, you only have to turn the picture.",
+          "**Against the clock:** the same boards with a time limit. If you want to think in peace, look for a game without one.",
+        ],
+      },
       { p: "Want to practise? Our [level guide](/products/arrow-puzzle/levels) shows all 100 boards of Arrow Puzzle with a working order." },
     ],
     faq: [
       { q: "Can an arrow puzzle become impossible to solve?", a: "Not with the classic rules. An arrow that leaves only makes room, so a board that could be solved at the start can be solved at every moment after." },
       { q: "Is there only one solution?", a: "No. Usually many arrows are free at the same time and you can take them in any order. Only the chains have to be followed." },
+      { q: "What is the fastest way to clear an arrow board?", a: "Take all free arrows on one side, then go round the board once. You see new exits sooner than when you jump from corner to corner." },
+      { q: "Are arrow puzzles good for the brain?", a: "They train you to look ahead and to check before you act. Don't expect wonders, but as a break they are better than scrolling." },
+      { q: "Is there an arrow puzzle without a time limit?", a: "Yes, for example ours: [Arrow Puzzle](/products/arrow-puzzle) has no clock. It is in testing for Android right now." },
       { q: "What does a 3D arrow puzzle change?", a: "Only the view. The rule stays the same: the line in front of the tip has to be empty." },
     ],
   },

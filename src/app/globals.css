@@ -262,3 +262,37 @@ html[data-theme="light"]:has(.themed) {
 @keyframes hero-pop {
   from { opacity: 0.3; transform: scale(0.75) rotate(-14deg); }
 }
+
+/* Reading pages: a dot of light walks through a flow diagram, station by station. --i is the station, --dx/--dy the direction. */
+@keyframes walk {
+  0% { transform: translate(0, 0); opacity: 0; }
+  3%, 14% { opacity: 1; }
+  17%, 100% { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+}
+@keyframes station {
+  0%, 22%, 100% { border-color: var(--color-line); }
+  5%, 14% { border-color: var(--color-accent-2); }
+}
+@keyframes snowfall {
+  to { transform: translateY(0); }
+}
+@keyframes shake {
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+@keyframes chapter {
+  from { opacity: 0; transform: translateY(18px); }
+}
+/* Figures come up while they are scrolled in. The browser does it by itself; one that can't simply shows everything. */
+@keyframes rise {
+  from { opacity: 0.15; transform: translateY(36px); }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .rise {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+}

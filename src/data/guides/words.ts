@@ -12,6 +12,10 @@ type Words = {
   by: string;
   next: string;
   ask: string;
+  /** Above something to try out */
+  tryit: string;
+  /** Around the chapters of a long page */
+  chapters: { count: string; all: string; one: string; list: string; next: string; back: string };
   card: string;
   get: string;
   about: string;
@@ -27,6 +31,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "By the AKgroupz team · Updated",
     next: "Read next",
     ask: "Questions people ask",
+    tryit: "Try it",
+    chapters: { count: "{n} short chapters. Tap one to open it.", all: "Open all", one: "One at a time", list: "All chapters", next: "Next chapter", back: "Previous chapter" },
     card: "Our own free rewards app: play quick games, collect coins and pick from the rewards shown in the app. Nothing to pay. For ages 18 and over.",
     get: "Get it on Google Play",
     about: "About Clinko",
@@ -45,6 +51,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "AKgroupz टीम ने लिखा · अपडेट",
     next: "और पढ़ें",
     ask: "लोग यह भी पूछते हैं",
+    tryit: "खुद आज़माएं",
+    chapters: { count: "{n} छोटे हिस्से। जो पढ़ना हो, उस पर टैप करें।", all: "सब खोलें", one: "एक-एक करके", list: "सभी हिस्से", next: "अगला हिस्सा", back: "पिछला हिस्सा" },
     card: "हमारा अपना फ्री रिवॉर्ड ऐप: गेम खेलो, कॉइन जमा करो और ऐप में दिख रहे रिवॉर्ड चुनो। कोई पैसा नहीं लगता। सिर्फ 18+ के लिए।",
     get: "Google Play पर देखें",
     about: "Clinko के बारे में",
@@ -63,6 +71,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "Por el equipo de AKgroupz · Actualizado el",
     next: "Sigue leyendo",
     ask: "Preguntas frecuentes",
+    tryit: "Pruébalo",
+    chapters: { count: "{n} capítulos cortos. Toca uno para abrirlo.", all: "Abrir todos", one: "De uno en uno", list: "Todos los capítulos", next: "Siguiente capítulo", back: "Capítulo anterior" },
     card: "Nuestra propia app de recompensas gratis: juega partidas cortas, reúne monedas y elige entre las recompensas que muestra la app. No se paga nada. Solo para mayores de 18 años.",
     get: "Ver en Google Play",
     about: "Sobre Clinko",
@@ -81,6 +91,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "Pela equipe AKgroupz · Atualizado em",
     next: "Leia também",
     ask: "Perguntas frequentes",
+    tryit: "Experimente",
+    chapters: { count: "{n} capítulos curtos. Toque em um para abrir.", all: "Abrir todos", one: "Um de cada vez", list: "Todos os capítulos", next: "Próximo capítulo", back: "Capítulo anterior" },
     card: "Nosso próprio app de recompensas grátis: jogue partidas curtas, junte moedas e escolha entre as recompensas mostradas no app. Não se paga nada. Só para maiores de 18 anos.",
     get: "Ver no Google Play",
     about: "Sobre o Clinko",
@@ -99,12 +111,14 @@ export const WORDS: Record<Lang, Words> = {
     by: "Par l'équipe AKgroupz · Mis à jour le",
     next: "À lire ensuite",
     ask: "Questions fréquentes",
-    card: "Notre propre appli de récompenses gratuite : jouez de courtes parties, collectez des pièces et choisissez parmi les récompenses affichées dans l'appli. Rien à payer. Réservée aux plus de 18 ans.",
+    tryit: "À vous d’essayer",
+    chapters: { count: "{n} chapitres courts. Touchez-en un pour l’ouvrir.", all: "Tout ouvrir", one: "Un par un", list: "Tous les chapitres", next: "Chapitre suivant", back: "Chapitre précédent" },
+    card: "Notre propre appli de récompenses gratuite : jouez de courtes parties, collectez des pièces et choisissez parmi les récompenses affichées dans l'appli. Rien à payer. Réservée aux plus de 18 ans.",
     get: "Voir sur Google Play",
     about: "À propos de Clinko",
     list: {
-      title: "Jeux et applis à récompenses gratuits : nos guides | AKgroupz",
-      description: "Des guides clairs par les créateurs de Clinko : jeux pour gagner de l'argent, appli fiable ou arnaque, et comment réussir un jeu de flèches.",
+      title: "Jeux et applis à récompenses gratuits : nos guides | AKgroupz",
+      description: "Des guides clairs par les créateurs de Clinko : jeux pour gagner de l'argent, appli fiable ou arnaque, et comment réussir un jeu de flèches.",
       heading: "Des réponses claires sur les jeux et applis à récompenses",
       short: "Quelles applis sont sérieuses, comment un jeu gratuit peut offrir des récompenses et où il faut faire attention. Nous créons ce genre d'applis, alors nous expliquons aussi l'envers du décor.",
     },
@@ -117,6 +131,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "Vom AKgroupz-Team · Aktualisiert am",
     next: "Weiterlesen",
     ask: "Häufige Fragen",
+    tryit: "Selbst ausprobieren",
+    chapters: { count: "{n} kurze Kapitel. Zum Öffnen antippen.", all: "Alle öffnen", one: "Einzeln lesen", list: "Alle Kapitel", next: "Nächstes Kapitel", back: "Voriges Kapitel" },
     card: "Unsere eigene kostenlose Prämien-App: kurze Spiele spielen, Münzen sammeln und aus den Prämien wählen, die die App anzeigt. Kostet nichts. Nur für Erwachsene ab 18.",
     get: "Bei Google Play ansehen",
     about: "Über Clinko",
@@ -135,6 +151,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "كتبه فريق AKgroupz · آخر تحديث",
     next: "اقرأ أيضاً",
     ask: "أسئلة شائعة",
+    tryit: "جرّب بنفسك",
+    chapters: { count: "عدد الأقسام القصيرة: {n}. اضغط على أي قسم لفتحه.", all: "افتح الكل", one: "قسماً بعد قسم", list: "كل الأقسام", next: "القسم التالي", back: "القسم السابق" },
     card: "تطبيق المكافآت المجاني الخاص بنا: العب جولات قصيرة، واجمع العملات، واختر من المكافآت المعروضة داخل التطبيق. لا تدفع شيئاً. لمن بلغ 18 عاماً فأكثر.",
     get: "شاهده في Google Play",
     about: "عن Clinko",
@@ -153,6 +171,8 @@ export const WORDS: Record<Lang, Words> = {
     by: "Oleh tim AKgroupz · Diperbarui",
     next: "Baca juga",
     ask: "Pertanyaan yang sering muncul",
+    tryit: "Coba sendiri",
+    chapters: { count: "{n} bab singkat. Ketuk satu untuk membukanya.", all: "Buka semua", one: "Satu per satu", list: "Semua bab", next: "Bab berikutnya", back: "Bab sebelumnya" },
     card: "Aplikasi hadiah gratis buatan kami: mainkan ronde singkat, kumpulkan koin, dan pilih dari hadiah yang tampil di aplikasi. Tidak ada yang perlu dibayar. Khusus usia 18 tahun ke atas.",
     get: "Lihat di Google Play",
     about: "Tentang Clinko",

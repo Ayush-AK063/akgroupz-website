@@ -1,0 +1,561 @@
+/* English: the pattern for all other languages. How a line is read: parse.ts */
+export const SHORT_EN = `
+@ start how-to-start-clinko
+T How to Start with Clinko: The First Ten Minutes
+H How to start with Clinko: your first ten minutes
+S Install Clinko from Google Play, sign in with Google and begin with the free wheel. Ten calm minutes are enough to see how everything works.
+? What do you need to sign in? | *A Google account | A phone number | A bank card :: There is only one button: Continue with Google. No password to invent. > 1
+? What should you play first? | Tic Tac Toe | *The wheel | Dice :: The wheel is free and gives diamonds, and diamonds open the other games. > 2
+? What does a round cost in rupees or dollars? | A small entry | *Nothing at all :: You can't buy anything in Clinko, not even by mistake. > 3
+# Install it and sign in
++ Open Google Play and look for "Clinko". The maker is AKgroupz.
++ Tap **Continue with Google** and choose your account.
++ Did a friend send you a code? Enter it before you collect your first coin. Later it is no longer possible.
+# What to do in the first ten minutes
+X Spin the wheel once and collect the diamonds
+X Scratch one card
+X Collect the daily bonus
+X Play one round of Tic Tac Toe on easy
+X Open the tasks and look at what today asks for
+X Look at the leaderboard, so you know what the others have
+# Coins and diamonds are two different things
+| | Diamonds | Coins
+| Where from | Wheel, scratch cards | Games, tasks, bonuses, friends
+| What for | Starting a round | Rewards and your place on the leaderboard
+| Can you buy them? | No | No
+More about it: [how to collect diamonds](@diamonds).
+# Why a video comes before a prize
+A win only counts once you have collected it. Mostly a short video plays first. That video is what pays for the prizes, and it is the reason why you never pay. If you close it halfway, nothing is added.
+! Before you begin, switch off your VPN. With one the app does not open. The [few rules](@rules) are quickly read.
+Q Is Clinko free? :: Yes, completely. There is nothing to buy and no subscription. The app lives from ads.
+Q How old do I have to be? :: 18 or older.
+Q Is there Clinko for iPhone? :: No, only for Android at the moment.
+
+@ spin-win clinko-spin-wheel
+T Clinko Spin Wheel: How It Works and How to Use It Well
+H The Clinko wheel: how to spin, and what it brings
+S The wheel is free and gives 1 to {spinMax} diamonds. Small prizes come often, big ones rarely. Diamonds then open the games in which you collect coins.
+? What do you win on the wheel? | *Diamonds | Coins | Vouchers :: Diamonds are your ticket to the other games. > 1
+? You tap a little harder. What changes? | The wheel turns further | *Nothing :: The result is drawn on our server the moment you tap. > 2
+? Ten small prizes in a row. What about spin eleven? | A big one is due | *Same chances as always :: The wheel has no memory. > 2
+# How to spin
++ Open the wheel on the Home or Games screen.
++ Tap the button once and let it turn.
++ Watch the short video and collect the diamonds. Only then are they yours.
+# Who decides where it stops
+Not your finger, and not the wheel. Our server draws the result when you tap, with fixed chances, and the wheel then turns to that field. That keeps it fair: nobody can change the result on their phone, neither you nor anyone else.
+% wheel | See for yourself how chance behaves
+# What to do with the diamonds
+Most games cost {play} diamonds for one round. So a few spins pay for a round of [Quiz](@quiz) or [Tic Tac Toe](@tictactoe), where you decide the result yourself and where the coins are.
+# Do this, skip that
+g A good idea or not? | Good idea | Skip it
+y Spin first, then play :: The wheel is free and fills up your diamonds.
+n Close the video as soon as the prize shows :: Then the prize is not collected.
+n Pay somebody for a "wheel hack" :: The result is not on the phone, so nothing there can change it.
+y Take a break when no video loads :: Sometimes there is none. Try again a little later.
+Q Can I win coins on the wheel? :: No, the wheel gives diamonds. Coins come from the games, tasks and bonuses.
+Q Is the wheel better at certain times? :: No. The chances are the same all day.
+Q Why did my prize not arrive? :: Usually the video was closed too early or the internet was gone for a moment. Write to us in the support chat if it happens again.
+
+@ scratch clinko-scratch-card
+T Clinko Scratch Card: Free Diamonds, and How It Works
+H Scratch cards in Clinko: rub, look, collect
+S A scratch card costs nothing and hides 1 to {scratchMax} diamonds. Rub until the card opens by itself, watch the short video and the diamonds are yours.
+? Do you have to rub off everything? | Yes, to the last corner | *No, it opens by itself :: Once enough is free, the card opens on its own. > 1
+? Does it matter where you begin? | *No | Yes, in the middle :: What is under it is already decided. > 2
+? What does a card cost? | *Nothing | {play} diamonds :: Wheel and scratch card are the two free ones. > 3
+# How to scratch
++ Open the scratch card and rub over the silver with your finger.
++ When enough of it is gone, the card opens by itself.
++ Collect the diamonds after the short video.
+# What is under it is already decided
+The prize is drawn on our server before you see it. Fast, slow, left or right: it makes no difference. Enjoy the rubbing, and don't look for a trick in it.
+# Wheel or scratch card?
+| | Wheel | Scratch card
+| Price | Free | Free
+| Prize | 1 to {spinMax} diamonds | 1 to {scratchMax} diamonds
+| How it feels | Big swings | Small and steady
+Take both. Together they fill your diamonds fastest.
+# What people believe
+= The cards on the left are better. :: No card knows where it lies. Each one is drawn on its own.
+= After many small ones a big one must come. :: Every card starts from zero. It does not know the last one.
+= Rubbing slowly helps. :: The prize is known before you touch the card.
+= I need diamonds to scratch. :: You don't. It is the other way round: scratching gives them.
+Q How many diamonds are on a card? :: Between 1 and {scratchMax} at the moment. We can change the numbers, the app always shows what counts.
+Q The card stays closed. What now? :: Rub a larger part of it. If it still does not open, close the game and start again.
+Q What are the diamonds good for? :: They start rounds in games such as Quiz and Tic Tac Toe. All about it: [diamonds](@diamonds).
+
+@ quiz clinko-quiz
+T Clinko Quiz: Rules, Timer and Tips for More Right Answers
+H The quiz in Clinko: five questions, twenty seconds each
+S One round has five questions with 20 seconds for each. You get coins for every right answer, and the questions are new every time.
+? How long do you have for a question? | 10 seconds | *20 seconds | A minute :: Enough to read calmly, too short to look it up. > 1
+? What happens after a wrong answer? | The round is over | *The next question comes :: You keep all coins for the right ones. > 1
+? Which game rewards what you know? | The wheel | Dice | *Quiz :: Here nothing is drawn. Only your answer counts. > 2
+# How a round works
++ Start the round. It costs {play} diamonds.
++ Read the question and choose one of the answers before the time is up.
++ At the end you see how many were right, and collect the coins for all of them together.
+# Try the twenty seconds here
+% round | Five little questions against the clock
+# Five habits that help
+- **Read the whole question.** A small "not" turns everything around.
+- **Throw out the impossible ones first.** Two answers are easier than four.
+- **Go with your first idea** when you are unsure. An empty answer is never right.
+- **Play when you are awake,** not in the last minute before sleep.
+- **Remember what you missed.** The question will not come back, but the subject will.
+# What does not help
+!! Searching for the answer costs more time than you have. And several accounts, scripts or a changed app lead to a block, not to more coins.
+Q Do the questions repeat? :: No, every round brings fresh ones.
+Q What if the internet drops during a round? :: A question without an answer counts as not answered. Play where your connection is steady.
+Q In which language are the questions? :: In English. Simple school English is enough.
+
+@ tictactoe clinko-tic-tac-toe
+T Tic Tac Toe in Clinko: How to Win on Every Level
+H Tic Tac Toe in Clinko: how to win, and how never to lose
+S Three in a row brings coins: up to {hard} on hard. Even a draw is rewarded. With two simple habits you will hardly lose any more.
+? Which field is best for your first move? | *The middle or a corner | An edge :: From there most lines are open. > 2
+? What does a draw bring? | Nothing | *A few coins :: Less than a win, but more than nothing. > 1
+? Two X in a row of the other side. What now? | Build your own row | *Block it :: If you can't win right now, blocking comes first. > 3
+# What a round brings
+| Level | Win | Draw
+| Easy | {easy} coins | {drawEasy} coins
+| Medium | {medium} coins | {drawMedium} coins
+| Hard | {hard} coins | {drawHard} coins
+A round costs {play} diamonds. Coins are yours after you have collected them.
+# The first move
+Take a corner or the middle. The middle belongs to four lines, a corner to three, an edge only to two. If the other side has the middle, take a corner and stay calm.
+# The three questions before every move
++ Can I win right now? Then do it.
++ Can the other side win with its next move? Then block.
++ Can I place a sign that opens two lines at once? This is called a fork, and it can't be blocked.
+# Practise here
+% tictactoe | A board without coins and without a clock
+Q Which level should I choose? :: Begin with easy. When you no longer lose there, go up. Hard brings the most, and a draw there still beats a win on easy.
+Q Can one win on hard? :: Against a player without mistakes it ends in a draw. That is why a draw on hard is worth something.
+Q Do I play against people? :: No, against the app.
+
+@ latent clinko-got-latent-game
+T Clinko Got Latent: How to Play the Secret Number Game
+H Clinko Got Latent: find the secret number
+S The app thinks of a number from 0 to 10 and you guess. Exactly right brings the most coins, but close is rewarded too.
+? Between which numbers is the secret one? | 1 and 100 | *0 and 10 :: Eleven possible numbers, and each is equally likely. > 1
+? You guess 6, it was 7. What do you get? | Nothing | *Coins for being close :: Off by one is the second best result. > 2
+? Which guess is never far away? | 0 | *5 | 10 :: From 5 it is five steps at most, in both directions. > 3
+# How to play
++ Start a round for {play} diamonds.
++ Choose a number from 0 to 10.
++ The secret number is shown. If you were close enough, collect your coins.
+# Close counts
+| Your guess | Coins at the moment
+| Exactly right | {exact}
+| Off by 1 | {near}
+| Off by 2 to 5 | {close}
+| Further away | None
+# Is there a clever number?
+Exactly right is pure luck: every number has the same chance. But close is a question of place. At the edge, half of the numbers are far away. In the middle, none is. Try it and watch the coloured fields.
+% latent | Guess a number and see what it covers
+# What you should not believe
+= A number that came twice will not come again. :: Every round is drawn anew. The last one is forgotten.
+= There are lists with the next numbers. :: The number is drawn on our server when the round begins. Nobody can know it.
+= More diamonds make the chance better. :: Every round costs the same and has the same chances.
+Q What does "Latent" mean here? :: Something hidden. The number is there, you just can't see it yet.
+Q Is the game about knowledge? :: No, it is about luck, with a little thinking about where to guess. If you want to win by knowing, play [Quiz](@quiz).
+Q Why did I get fewer coins than a friend? :: They were probably closer to the number. The closer, the more.
+
+@ luck clinko-dice-coin-balloon
+T Dice, Flip the Coin and Balloon Pop in Clinko: All Rules
+H Dice, coin and balloons: three quick games of luck
+S Odd or even, coin or diamond, or which balloon? Three games that take ten seconds each. Here are the rules, what a win brings and which suits you.
+? Which bet on the die wins more often? | One exact number | *Odd or even :: Three of six sides against one of six. > 1
+? The coin fell on the same side four times. And now? | The other side is due | *Still half and half :: A coin does not remember anything. > 2
+? How many balloons can you pop per round? | *One | All of them :: One tap, one balloon, one result. > 3
+# Dice: safe or brave
+Bet on odd or even and you are right in half of all throws: 1 to {oddMax} coins. Bet on one exact number and you are right once in six throws, but it brings 5 to {dieMax} coins.
+# Flip the Coin: one of two sides
+Choose the coin side or the diamond side and flip. Half and half, every single time. A right guess brings 1 to {coinMax} coins.
+# Balloon Pop: choose one
+Several balloons float in front of you and some hold coins, 1 to {balloonMax}. Pop one and see. Colour and place say nothing about what is inside.
+# Which one suits you?
+| If you like ... | Play
+| Quick and simple | Flip the Coin
+| Choosing your own risk | Dice
+| A little surprise | Balloon Pop
+| Deciding by yourself | [Quiz](@quiz) or [Tic Tac Toe](@tictactoe)
+Each round costs {play} diamonds. The result is drawn on our server, so there is no trick on the phone.
+# Play it smart
+g True or false? | True | False
+n After five losses a win is due :: Each round is new. Nothing is owed to you.
+y Exact numbers on the die win less often, but bring more :: One side of six instead of three of six.
+y You can stop at any time :: Unused diamonds stay in your account for tomorrow.
+Q Which game brings the most coins? :: One round of Tic Tac Toe on hard or a good quiz. Games of luck are meant for in between.
+Q Are the results fair? :: They are drawn on our server at random, the same way for everybody.
+Q Can I lose coins? :: No. A round costs diamonds, never coins.
+
+@ future clinko-future-games
+T Future Games in Clinko: Stories in Which You Decide
+H Future Games: short stories, and you decide how they go on
+S Future Games are stories to tap through. You read, you decide, the story goes on. There are no coins in them, just a good break for {story} diamonds.
+? What do you collect in Future Games? | Coins | Diamonds | *Nothing, it is a story :: This is the one corner of Clinko that is only for fun. > 1
+? What does a story cost? | *{story} diamonds | {play} diamonds :: Less than the other games. > 1
+? Can you choose wrongly? | Yes | *No, every way goes on :: Each decision simply leads somewhere else. > 2
+# What it is
+Everywhere else in Clinko a round ends after seconds. Here you take your time: a little scene, a question, and two or more ways to go on. A story costs {story} diamonds and brings no coins. We say so openly, so that nobody waits for them.
+# How to play
++ Choose Future Games on the Games screen.
++ Read the scene and tap your decision.
++ See what comes of it, and decide again.
+Want to know what would have happened? Play it once more and take the other way.
+# When it is the right game
+- You have two minutes and don't want to compete.
+- You have a few diamonds left and all your tasks are done.
+- You like the "what if" more than the "how many".
+! Collecting for the leaderboard? Then play [Tic Tac Toe](@tictactoe) or [Quiz](@quiz) instead and come here afterwards.
+# Did you know?
+= Why stories in a rewards app? :: Because not every break needs a score. Some people open Clinko just for this.
+= Is it a game of luck? :: No. Nothing is drawn. The story follows your decisions.
+Q Do I get coins at the end? :: No. Future Games are the only game without a prize.
+Q Can I read a story again? :: Yes, as often as you like.
+Q Are the stories suitable for everybody? :: Clinko is for people of 18 and over, and so are the stories.
+
+@ leaderboard clinko-leaderboard-top-3
+T Clinko Leaderboard: How to Reach the Top 3, and the Prizes
+H How to reach the top of the Clinko leaderboard
+S Collect the most coins between Monday and Sunday. Worldwide, first place gets {first} coins, second {second} and third {third} coins plus {thirdGems} diamonds.
+? What decides your place? | Diamonds | *Coins collected this week | Days in the app :: All coins of the week count, from Monday on. > 2
+? Which list has the prizes? | *Global | Your country :: The country list is there to compare. Prizes and crown belong to the worldwide top three. > 1
+? What happens every Monday? | Nothing | *All start again at zero :: So everybody has a new chance each week. > 3
+# The prizes for first, second and third
+| Place worldwide | Prize
+| 1st | {first} coins and the crown
+| 2nd | {second} coins
+| 3rd | {third} coins and {thirdGems} diamonds
+After the week has ended, open **Claim Rewards**, watch one video and collect your prize. It does not arrive by itself.
+# What counts and what doesn't
+| Counts | Doesn't count
+| Coins from games | The welcome bonus
+| Daily and hourly bonus | Gifts from events
+| Tasks, surveys, offers | Corrections by our team
+| Coins for invited friends | Diamonds
+# When the week begins and ends
+The week begins on Monday at 00:00 UTC, which is 5:30 in the morning in India. The list is renewed about every half hour, so new coins show up a little later.
+% clock week | Until the next start
+# A plan for the week
++ **Monday:** start at once. An early lead makes the others work for it.
++ **Every day:** daily bonus, daily tasks, and the hourly chest whenever you pass by.
++ **For the diamonds:** wheel and scratch card first, then spend them on [Quiz](@quiz) and [Tic Tac Toe](@tictactoe), where you decide yourself.
++ **When you have time:** a survey or an offer often brings more than an hour of games.
++ **Sunday:** collect everything that is still waiting. What you don't collect doesn't count.
+# What throws you off the list
+!! Several accounts, scripts, a changed app or a VPN. Blocked accounts are taken off the list, and the next one moves up.
+Q Why is my score different from my coins? :: The list counts what you collected this week. Your balance also holds older coins, and what you redeemed is missing from it.
+Q I am first in my country. Do I get something? :: No prize, only the good feeling. Prizes and crown are for the worldwide top three.
+Q Two have the same score. Who is ahead? :: Don't count on luck there: a single extra round puts you clearly in front.
+
+@ bonus clinko-daily-bonus-streak
+T Clinko Daily Bonus, Hourly Chest and Streak Explained
+H Daily bonus, hourly chest and streak: coins for coming back
+S Collect the daily bonus once a day and open a small chest every hour. Come back without a gap and bigger chests wait on days 7, 20, 50 and 100.
+? How often can you open the hourly chest? | Once a day | *Every hour :: It is small, but it adds up. > 2
+? You miss one day. What happens to your streak? | It takes a break | *It starts again at day 1 :: Only days in a row count. > 3
+? On which day does the first streak chest wait? | Day 3 | *Day 7 | Day 30 :: Then on days 20, 50 and 100. > 3
+# The daily bonus
+Open the app, tap the daily bonus, done. At the moment it is {daily} coins. After that it says "come back tomorrow", and the day after you can collect again.
+# The hourly chest
+A second little chest fills up again every hour. {hourly} coins are not much. Five times on a normal day are as many as the daily bonus, and it takes a few seconds.
+# The streak: 7, 20, 50, 100
+Every day on which you collect the daily bonus makes your streak one longer. On days 7, 20, 50 and 100 a chest opens, after a video. One missed day sets you back to day 1.
+= Day 7 :: The first chest. One week without a gap, and most people already stop before it.
+= Day 20 :: By now it is a habit. Collect while the kettle boils.
+= Day 50 :: The third chest. Few come this far.
+= Day 100 :: The last one. After that the path starts from the beginning.
+# How not to forget
+X Tie it to something you do anyway, like the first tea of the day
+X Allow notifications for Clinko in your phone
+X Collect in the morning, not just before midnight
+X On a journey: collect before you switch on flight mode
+Q Do the bonuses count for the leaderboard? :: Yes. Daily bonus, hourly chest and streak chests all count for the week.
+Q Can I make up for a missed day? :: No. The streak begins again, and the chests can be reached again.
+Q When does a new day begin? :: At midnight in India. Elsewhere that is another time of day, for example the evening before in Europe.
+
+@ tasks clinko-tasks
+T Clinko Tasks: Daily, Weekly and Hot Tasks Explained
+H Tasks in Clinko: coins for things you do anyway
+S There are daily, weekly and hot tasks. Many finish themselves while you play. Read them first, then play, and one round counts twice.
+? When is the best time to look at the tasks? | *Before you play | After you play :: Then the same rounds count for a task as well. > 1
+? How often can you do a hot task? | Every day | Every week | *Once :: Hot tasks are one-time things. > 2
+? The task is done. Are the coins there? | Yes, by themselves | *Only after you collect them :: Tap on it before the day or week is over. > 3
+# Read first, then play
+"Play three rounds of Quiz" is no extra work if you wanted to play Quiz anyway. So open the tasks first and choose your games to match. That is the whole trick.
+# Three kinds
+| | New | What it is
+| Daily | Every night at 12 in India | Small things for one day
+| Weekly | Monday, 12 at night in India | More rounds, more coins
+| Hot | Once each | For example following a channel or trying something new
+% clock day | New daily tasks arrive in
+# How to collect
++ Open the task. The button **? Rules** explains exactly what counts.
++ Do it. The bar shows how far you are.
++ Collect the coins. Some tasks ask for one or more videos first, and the number is shown beforehand.
+# Three mistakes
+= Collecting tomorrow :: A daily task is gone at midnight in India, with its coins. Collect on the same day.
+= Not reading the rules :: "Win three rounds" is not the same as "play three rounds".
+= Leaving weekly tasks for Sunday :: Then it is a mountain. A little every day is nothing.
+Q My task does not move. Why? :: Only what you do after the task has begun counts. Open the list again after a round, it needs a moment.
+Q Do tasks count for the leaderboard? :: Yes, their coins count fully.
+Q Are there tasks that cost something? :: No. Nothing in Clinko asks for a payment.
+
+@ diamonds clinko-diamonds
+T Clinko Diamonds: How to Get More and Spend Them Well
+H Diamonds in Clinko: where they come from, where they should go
+S Diamonds are your tickets for the games. You get them from the wheel and the scratch card, free of charge, and most rounds cost {play}.
+? How can you get diamonds? | Buy them | *Wheel and scratch card :: They can't be bought, not even with coins. > 1
+? You have {play} diamonds left. What brings the most? | Another game of luck | *A game in which you decide :: In Quiz and Tic Tac Toe you have the result in your own hands. > 3
+? Do unused diamonds disappear overnight? | Yes | *No :: They stay in your account. > 2
+# Where diamonds come from
+| From | How many
+| Wheel | 1 to {spinMax}, free
+| Scratch card | 1 to {scratchMax}, free
+| Third place on the leaderboard | {thirdGems}, together with coins
+# What a round costs
+| Game | Diamonds
+| Quiz, Tic Tac Toe, Latent | {play}
+| Dice, Flip the Coin, Balloon Pop | {play}
+| Future Games | {story}
+| Wheel, scratch card | Free
+The numbers can change. What stands on the button in the app is what counts. Unused diamonds stay where they are.
+# Spend them where you decide
+In a game of luck chance decides. In [Quiz](@quiz) and [Tic Tac Toe](@tictactoe) you do. So if you want coins, take your diamonds there first and keep one round of luck as dessert.
+# Out of diamonds?
++ Spin the wheel, then scratch a card.
++ Meanwhile do what needs none: [daily bonus, hourly chest](@bonus), [tasks](@tasks), a survey.
++ Come back later. Nobody has to play through.
+!! Pages with "unlimited Clinko diamonds" are always fake. Diamonds are kept on our server, not in the phone, so no generator can add any. They only want your account.
+Q Can I turn diamonds into rewards? :: No. Rewards are chosen with coins. Diamonds only start rounds.
+Q Can I send diamonds to a friend? :: No, everybody collects their own.
+Q Why is there no button to buy some? :: On purpose. Nobody should pay for a game that promises a reward.
+
+@ invite clinko-refer-friends
+T Clinko Refer and Earn: How Your Code Brings {friend} Coins
+H Invite friends to Clinko: how the code really works
+S For every friend who joins with your code, plays a game and collects a first coin, you get {friend} coins. Chests wait at 5, 10, 15, 25 and 50 friends.
+? When do your {friend} coins arrive? | When the friend installs | *When the friend has the first coin :: An installed app alone is not enough. > 1
+? When can a friend enter your code? | At any time | *Before their first coin :: So send the code together with the link. > 2
+? Can you invite yourself with a second account? | Yes | *No, both can be blocked :: One person, one account. > 4
+# How it works
++ Open **Refer & Earn** and share your code.
++ Your friend installs Clinko and enters the code.
++ Your friend plays a game and collects a first coin.
++ You get {friend} coins.
+# Why so many codes come to nothing
+The code can only be entered **before the first coin**. Most people start playing at once and look for the code later, and then it is too late. So write it in the same message as the link, and say: "Enter the code first."
+# The chests for more friends
+| Friends | Extra coins at the moment
+| 5 | 50
+| 10 | 100
+| 15 | 150
+| 25 | 250
+| 50 | 500
+Only friends who really play count for the chests.
+# Whom to ask, and how
+g Would you do it? | Yes | Better not
+y Send it to friends who like small games :: They will really play, and only that counts.
+n Post the code under strangers' videos :: That is spam. It annoys people and rarely brings anybody.
+n Create second accounts yourself :: We notice, and all of them can be blocked.
+y Say honestly that it is a small extra :: Nobody is disappointed later, and your friend stays.
+Q Does my friend get something extra for the code? :: Not at the moment. The {friend} coins go to the one who invited.
+Q The friend has joined, but I see no coins. :: Probably the first coin is still missing, or the code was entered too late. Ask how far they are.
+Q Do these coins count for the leaderboard? :: Yes, in the week in which they arrive.
+
+@ redeem clinko-redeem-rewards
+T How to Redeem Coins in Clinko: Steps, Time and Tips
+H From coins to a reward: how redeeming works in Clinko
+S Open the Rewards tab, choose a card and enter your details. A request usually takes {daysFrom} to {daysTo} business days. Which rewards exist depends on your country.
+? Where do you see what is open for you? | On this website | *On the Rewards tab in the app :: It shows what exists in your country, and nothing else. > 1
+? How long does a request usually take? | A minute | *{daysFrom} to {daysTo} business days :: People look at every request. In some cases it takes up to {daysMax}. > 3
+? Who may ask you for a password or a code? | Our support | *Nobody :: We never do. Whoever asks is not from us. > 4
+# What is open in your country
+We open rewards country by country, and India was first. The Rewards tab always shows the current state. If it is still empty for you, you can play and collect already, your coins stay.
+# How to redeem
++ Open the **Rewards** tab. The smallest card is {card} coins at the moment.
++ Choose a card and the way that suits you.
++ Enter your details carefully. We ask for them every time and do not keep them in your account.
++ Look at everything once more and send the request. The coins are taken from your balance at that moment.
+# How long it takes
+You find every request under **History** with its state. Usually it takes {daysFrom} to {daysTo} business days, in some cases up to {daysMax}, because we check that everything is fair. If a request can't be fulfilled, you read there why.
+# Before you tap on send
+X Name and details are written exactly as they should be
+X No VPN is running
+X I use one account only
+X Nobody has asked me for a password or a code
+Q Why is my request still being checked? :: That is normal in the first two weeks. After that, write to us in the support chat and name the day of the request.
+Q I typed something wrong. What now? :: Write to support at once. As long as it is being checked we can often still help.
+Q When does my country follow? :: We only name a country when it is open. Look at the Rewards tab from time to time.
+
+@ rules clinko-rules-what-is-allowed
+T Clinko Rules: What Is Allowed and What Gets You Blocked
+H What you may do in Clinko, and what gets an account blocked
+S One person, one account, no VPN, no tricks. Whoever plays normally will never notice these rules. Here is all of it in two minutes.
+? How many accounts may one person have? | *One | Two | As many as they like :: One person, one account. > 1
+? The app does not open. What is the first thing to check? | The battery | *Whether a VPN is on :: With a VPN Clinko stays closed. > 2
+? Somebody sells a "Clinko mod" with free coins. What is it? | A bargain | *A trap :: Coins are on our server. A changed app can only steal your account. > 3
+# Allowed or not?
+g Decide for yourself | Allowed | Not allowed
+y Playing as long as you like :: There is no limit from our side. Breaks are still a good idea.
+n Opening a second account for more bonuses :: One person, one account. Otherwise all of them can be blocked.
+y A brother and a sister, each with their own phone and account :: Two people, two accounts. That is fine.
+n Playing with a VPN :: The app does not open with one.
+n Letting a program tap for you :: Our server notices such patterns.
+y Asking support when something is unclear :: Always. That is what the chat is for.
+# Why no VPN and no emulator
+Advertisers pay for real people in a real country. With a VPN, a rooted phone or an emulator on a computer nobody can tell, and then nobody pays. So the app stays closed in these cases. Switch the VPN off, open Clinko again, done.
+# What gets you blocked
+- Several accounts of one person
+- Changed versions of the app, "mods", tapping programs
+- Invented answers in surveys
+- Inviting yourself with your own code
+!! A blocked account can't play or redeem any more and leaves the leaderboard. It is not worth it.
+# Leaving is easy too
+You can delete your account in the app yourself. We send a code to your email so that nobody else can do it for you. While a request for a reward is still being checked, finish that first.
+Q I was blocked and did nothing. What now? :: Write to support and tell us what happened. A person looks at it.
+Q May I use Clinko under 18? :: No, Clinko is for people of 18 and over.
+Q May I play on two phones? :: With the same account, yes. On a new phone you may have to confirm that it is you.
+
+@ a-start arrow-puzzle-first-steps
+T Arrow Puzzle for Beginners: Rules and Your First Levels
+H Arrow Puzzle for beginners: the rules in two minutes
+S Tap an arrow and it flies off the board, if nothing stands in front of its tip. Clear all arrows and the level is done. No clock, no dead ends.
+? When can an arrow leave? | Always | *When the way before its tip is free :: Only the way in front matters, not what is behind. > 1
+? How much time do you have? | One minute | *As much as you like :: There is no clock in Arrow Puzzle. > 3
+? Can you spoil a board? | *No | Yes, with a wrong order :: An arrow that leaves only makes room. > 3
+# The one rule
+Every arrow looks in one direction. Follow it with your eyes from its tip to the edge. Is nothing in the way? Tap. Is another arrow there? Then that one has to go first.
+# Try it
+% board 1,2 | Two real boards from the game
+# What can go wrong
+A wrong tap costs one of your three hearts, and the arrow comes back. That is all. There is no clock, and there is no dead end: every arrow that leaves only makes more room. So a board can always be solved, whatever you have tapped before.
+# Three tips for the first evening
++ Look at the edges first. Arrows that point outwards there are almost always free.
++ After each arrow, look at the place it left. Its neighbour is often free now.
++ Stuck? Take a hint. You have three per level, and they are there to be used.
+! The game is in testing right now and not yet open to everybody in the store. [About the game](/products/arrow-puzzle)
+Q Does Arrow Puzzle cost anything? :: No, it is free.
+Q Can I play without internet? :: Yes. The levels work offline. Only the shop needs a connection.
+Q What comes after the first levels? :: Bigger boards: from 7 arrows up to 79. Then the [tips for hard levels](@a-hard) help.
+
+@ a-stars arrow-puzzle-stars-and-ranks
+T Arrow Puzzle: How to Get 3 Stars, XP and the Highest Rank
+H Hearts, stars and ranks in Arrow Puzzle
+S Stars are the hearts you have left at the end: no wrong tap means three stars. Every cleared level also brings XP, and XP lifts you from Rookie to Mythic.
+? You tapped wrong once. How many stars? | Three | *Two | One :: Three hearts minus one. > 1
+? What do you get for replaying a level? | Nothing | *Golden arrows again :: One for each star, every time. XP comes only once. > 2
+? What is the highest rank? | Hero | Champion | *Mythic :: It begins at 12,200 XP. > 3
+# How to get three stars
+You begin every level with three hearts. Each wrong tap costs one, and what is left at the end are your stars. So three stars don't mean fast, they mean careful. Look twice, tap once. A hint costs no heart.
+# What a level brings
+| For | XP
+| Clearing the level | {xpLevel}
+| Every arrow on the board | {xpArrow}
+| Every star | {xpStar}
+Clearing a board of 40 arrows with three stars brings 130 XP and 3 golden arrows. XP comes once for each level, golden arrows every time.
+# The ten ranks
+| Rank | From XP
+| Rookie, Scout, Ranger | 0, 220, 700
+| Ace, Master, Hero | 1,500, 2,600, 3,900
+| Legend, Champion | 5,200, 7,400
+| Titan, Mythic | 9,800, 12,200
+# Climb faster
+= Go forward :: XP comes from new levels, and later boards have more arrows. So each new level is worth more than the last.
+= Go back for missing stars :: Every star you did not have yet adds {xpStar} XP, on old levels too.
+= Don't rush :: There is no clock. A lost heart costs a star, a slow look costs nothing.
+Q Do I lose stars when I play worse the second time? :: No, your best result stays.
+Q What happens without hearts? :: The level is lost and you play it again. Nothing else is taken from you.
+Q Can everybody become Mythic? :: Yes. Three stars on all 100 levels bring 14,072 XP, more than you need.
+Q Do hints cost a star? :: No. Only wrong taps do.
+
+@ a-shop arrow-puzzle-golden-arrows-shop
+T Arrow Puzzle Golden Arrows: How to Get and Use Them
+H Golden arrows: how to collect them and what to do with them
+S Every star of a cleared level is one golden arrow, every time you play. In the shop you turn them into colours, trails, effects and the 3D board.
+? How many golden arrows does a level with three stars bring? | One | *Three | Ten :: One for each star. > 1
+? Can you buy golden arrows? | Yes | *No, only collect them :: They only come from playing. > 1
+? Where do you put on what you have bought? | *Under Customize | It happens by itself :: The shop sells, Customize puts it on. > 2
+# Where they come from
+| For | Golden arrows
+| Every star of a cleared level | 1
+| Clearing the last level of a land, once | {landGift} extra
+You can repeat any level, and it counts each time. They can't be bought, and outside the game they are worth nothing. They are there to make your game look like yours.
+# What is in the shop
+There are 162 things in 24 kinds: colours for the arrows, tips and tails, trails, sounds, backgrounds and more. Buy in the shop, then open **Customize** to put it on. You can change it as often as you like.
+# The 3D board
+For {board3d} golden arrows, once, you get the board in 3D. The arrows then lie in front of you like on a table. The puzzle stays the same, and you can switch back to flat at any time.
+# What to buy first?
+- **The 3D board,** if you want to see the biggest change at once.
+- **A trail,** because you see it with every single arrow.
+- **Colours,** if you have trouble telling the arrows apart.
+! Nothing in the shop makes a level easier. It is only about looks and sound, and that is on purpose.
+Q Do I need the internet for the shop? :: Yes, for buying. Everything you own then works offline as well.
+Q How do I collect quickly? :: Repeat levels that you clear with three stars without thinking.
+Q Are my things gone when I change my phone? :: No, if you are signed in. They belong to your account.
+
+@ a-lands arrow-puzzle-ten-lands
+T Arrow Puzzle Lands: 100 Levels from Deep Sea to Castle
+H Ten lands, a hundred levels: the journey through Arrow Puzzle
+S From the deep sea to the golden castle: every land has ten levels, its own pictures and a badge at the end. The boards grow from 7 to 79 arrows.
+? How many levels does each land have? | Five | *Ten | Twenty :: Ten lands with ten levels make a hundred. > 1
+? How does the next level open? | With golden arrows | *By clearing the one before :: One after the other. You can't buy your way ahead. > 2
+? What waits at the end of a land? | *A badge and golden arrows | Nothing :: And the way into the next land. > 2
+# The ten lands
+| Levels | Land
+| 1 to 10 | Deep sea
+| 11 to 20 | Sunny island
+| 21 to 30 | High hills
+| 31 to 40 | Open sky
+| 41 to 50 | Outer space
+| 51 to 60 | Land of sweets
+| 61 to 70 | Frozen land
+| 71 to 80 | Dino valley
+| 81 to 90 | Magic forest
+| 91 to 100 | Golden castle
+# How you move on
+Clear a level and the next one opens. After the tenth level of a land you get its badge and {landGift} golden arrows, once. Then the next land begins, with new pictures: every board is a drawing made of arrows, from a drop to a dragon.
+# Where it gets hard
+= Levels 1 to 10 :: 7 to 23 arrows. Made for learning.
+= Level 32, the kite :: Here only two arrows are free at the start for the first time.
+= Level 49, the galaxy :: Out of 41 arrows just one can leave first.
+= From level 71 on :: 59 arrows and more. Now order helps more than speed.
+# If one level won't go
++ Take a hint. It shows an arrow that is free.
++ Put the phone away for a while. It sounds silly, and it works.
++ Look at the solution: the [level guide](/products/arrow-puzzle/levels) (in English) has a drawing with the order for all 100 boards.
+Q Can I skip a level? :: No, but every level can be solved, and the solutions are on our website.
+Q Can I go back to an earlier land? :: Yes, at any time, and every cleared level brings golden arrows again.
+Q Will there be more lands? :: We begin with 100 levels. More will come when many people have reached the castle.
+
+@ a-hard arrow-puzzle-hard-levels
+T Arrow Puzzle Hard Levels: How to Solve a Full Board
+H Hard levels in Arrow Puzzle: how to find a way into a full board
+S On a hard board only one or two arrows are free at the start. Look for them along the edge, then follow the gap that each arrow leaves behind.
+? Fifty arrows, one is free. Where do you look? | In the middle | *Along the edge :: The way out is shortest there. > 1
+? An arrow is blocked. What do you follow? | Its tail | *The arrow that blocks it :: That one has to go first. Ask the same question again there. > 2
+? What is worth more on a big board? | Speed | *A fixed order :: There is no clock, but there are only three hearts. > 3
+# First the edge, then the inside
+Go once around the board with your eyes. An arrow that points outwards and lies at the edge has the shortest way, and mostly it is free. On the fullest boards of the game exactly one is free at the start, so take your time for the first look.
+# Walk backwards from the blocked one
++ Choose an arrow that you want to get rid of.
++ Look at what stands in front of its tip. That arrow has to go first.
++ Look at what stands in front of that one, and so on.
++ The last one in the chain is free. Tap it, and the chain comes apart from behind.
+# Try it on level 49
+Of 41 arrows only one can leave at first. After that the board opens bit by bit, like a knot that has come loose.
+% board 49 | The galaxy, one of the fullest boards
+# Five mistakes that cost hearts
+= Tapping because it "looks free" :: Follow the line right to the edge. Long arrows often lie across it far away.
+= Jumping around the board :: Stay where you just removed one. That is where something new is free.
+= Only looking at the tip of long arrows :: Their body bends around corners and blocks several others.
+= Saving the hints :: You have three per level, and they are gone at the end of it. Use them.
+= Playing on when annoyed :: Three hearts are gone in ten seconds. The board will wait.
+Q Is there a level that can't be solved? :: No. Every board has been checked, and an arrow that leaves can only make things easier.
+Q Do these tips work for other arrow games too? :: Yes, for all with the same rule. More in [seven tricks for arrow puzzles](@arrows).
+Q Which is the hardest level? :: The biggest has 79 arrows. Many find the ones with a single free arrow harder, such as 49 or 68.
+`;

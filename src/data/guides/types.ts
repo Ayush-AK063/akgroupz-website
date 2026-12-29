@@ -7,17 +7,43 @@ const inFront = new RegExp(`^/(${LANG_PARTS})(?=/)`);
 /** The language of an address: /es/guides → es, /guides → en */
 export const langOf = (path: string) => (inFront.exec(path)?.[1] ?? "en") as Lang;
 
-/* One block of a page. In every text: [words](/address) is a link, **words** is bold. */
+/* One block of a page. In every text: [words](/address) is a link, **words** is bold. How each one looks: components/article.tsx */
 export type Block =
-  | { h: string; id?: string }
+  /** Begins a new chapter (components/chapters.tsx). `hook`: the line under a closed one, otherwise the first sentence of its text. */
+  | { h: string; id?: string; hook?: string }
   | { h3: string }
   | { p: string }
   | { list: string[] }
   | { steps: string[] }
   | { table: { head: string[]; rows: string[][] } }
-  | { note: string };
+  | { note: string; warn?: boolean }
+  /** A drawing from public/, already in the size it is shown in, with a line under it. `full`: a picture as wide as the text. */
+  | { img: string; wide: number; high: number; alt: string; text?: string; full?: boolean }
+  /** One of our 3D pictures (PICS in components/pics.ts) on a coloured panel. */
+  | { pic: string; alt: string; text?: string; back?: "violet" | "blue" | "night" }
+  /** A flow diagram, two to six stations. `loop`: what makes it start again. `down`: always from top to bottom, for the side of a split. */
+  | { flow: { t: string; d?: string }[]; title: string; loop?: string; down?: boolean }
+  /** Big numbers in a row, two to four. */
+  | { facts: { v: string; t: string }[] }
+  /** Text on one side, something to look at on the other. `flip` puts the text on the right. */
+  | { split: Block[]; beside: Block; flip?: boolean }
+  /** Two cards next to each other. */
+  | { versus: { t: string; list: string[]; bad?: boolean }[] }
+  /** The reader chooses, and gets the answer that fits. */
+  | { pick: { label: string; title: string; text: string }[]; ask: string }
+  /** A list to tick off. */
+  | { check: string[] }
+  /** Cards to turn over, plain text only: a belief and the truth, a mistake and the better way. */
+  | { cards: { front: string; back: string }[] }
+  /** Lines the reader sorts into two boxes, with the reason for each. */
+  | { guess: { t: string; yes: boolean; why: string }[]; title: string; yes: string; no: string }
+  | { code: string; name: string }
+  /** Something to try out: components/demos. `use` is passed on to it. */
+  | { demo: "board" | "levels" | "testers" | "planner" | "plinko" | "frames" | "race" | "snow" | "decide" | "answers" | "checker" | "wheel" | "codes" | "mask" | "login" | "adsfile" | "address" | "clock" | "round" | "tictactoe" | "latent"; title: string; text?: string; use?: Record<string, string | number | number[]> };
 
 export type Faq = { q: string; a: string };
+/** The questions beside the heading, before the reading begins. `right`: the place of the right option. `to`: the heading of the chapter that explains it. */
+export type Quiz = { q: string; options: string[]; right: number; why: string; to?: string }[];
 
 export type Guide = {
   slug: string;
@@ -32,7 +58,10 @@ export type Guide = {
   updated: string;
   blocks: Block[];
   faq: Faq[];
+  quiz?: Quiz;
   /** Guides with the same group are one guide in several languages. */
   group: string;
   clinko?: boolean;
+  /** Written in short/: about two minutes, all of it open. */
+  quick?: boolean;
 };

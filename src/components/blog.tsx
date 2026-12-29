@@ -1,0 +1,159 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { ArrowRight } from "lucide-react";
+import { BLOG, FEED, minutes, type Post, postPath, POSTS } from "@/data/blog";
+import { guidePath, GUIDES } from "@/data/guides";
+import { absolute, arrowApp, articleData, clinkoApp, JsonLd, pageMeta, questions, trail } from "@/lib/seo";
+import { ClinkoCard, More, Offer, Questions, Reading, Shelf, Start, type Step, Story } from "./article";
+
+const LIST = {
+  title: "AKgroupz Blog: How We Make Apps, Games and Websites",
+  description: "Stories from the makers of Clinko and Arrow Puzzle: how we build apps, games and websites, what went wrong, what we measured, and what we would do again.",
+  heading: "The blog: how we make things",
+  short: "What we build, what went wrong on the way, and what we learned from it. Written by the people who make Clinko, Arrow Puzzle and websites for other businesses.",
+};
+const HOME: Step = ["Blog", BLOG], pageUrl = absolute(BLOG);
+
+export const blogMeta = () => pageMeta({ title: LIST.title, description: LIST.description, path: BLOG, image: "blog", feed: FEED });
+
+export function postMeta(slug: string): Metadata {
+  const p = POSTS.find((o) => o.slug === slug);
+  return p ? pageMeta({ title: p.title, description: p.description, path: postPath(p), image: `blog/${p.slug}`, article: p, feed: FEED }) : {};
+}
+
+const day = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+function Facts({ post }: { post: Post }) {
+  return (
+    <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+      <span className="font-medium text-accent-2">{post.topic}</span>
+      <time dateTime={post.published}>{day(post.published)}</time>
+      <span>{minutes(post.blocks, post.faq)} min read</span>
+    </p>
+  );
+}
+
+export function BlogList() {
+  const [first, ...rest] = POSTS;
+  return (
+    <>
+      <JsonLd data={[{ "@type": "Blog", "@id": `${pageUrl}#blog`, name: LIST.title, description: LIST.description, url: pageUrl, blogPost: POSTS.map((p) => ({ "@id": `${pageUrl}/${p.slug}#post` })) }, trail([HOME])]} />
+      <Shelf trail={[HOME]} heading={LIST.heading} short={LIST.short}>
+        <article className="group relative mt-14 grid gap-7 lg:mt-20 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-14">
+          <Cover post={first} big />
+          <div>
+            <Facts post={first} />
+            <h2 className="mt-4 text-[clamp(1.7rem,3.2vw,2.6rem)] font-semibold leading-[1.12] tracking-[-0.03em] text-balance text-fg">
+              <Link href={postPath(first)} prefetch={false} className="transition-colors after:absolute after:inset-0 group-hover:text-accent-2">{first.heading}</Link>
+            </h2>
+            <p className="mt-4 text-lg leading-relaxed text-pretty">{first.short}</p>
+            <p aria-hidden className="mt-6 inline-flex items-center gap-2 font-medium text-fg">Read it <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" /></p>
+          </div>
+        </article>
+        <ul className="mt-16 grid gap-x-7 gap-y-14 border-t border-line pt-14 sm:grid-cols-2 lg:mt-20 lg:grid-cols-3 lg:pt-20">
+          {rest.map((p) => (
+            <li key={p.slug} className="group relative">
+              <Cover post={p} />
+              <div className="mt-5"><Facts post={p} /></div>
+              <h2 className="mt-3 text-xl font-semibold leading-snug tracking-[-0.015em] text-balance text-fg">
+                <Link href={postPath(p)} prefetch={false} className="transition-colors after:absolute after:inset-0 group-hover:text-accent-2">{p.heading}</Link>
+              </h2>
+              <p className="mt-2.5 line-clamp-3 leading-relaxed">{p.short}</p>
+            </li>
+          ))}
+        </ul>
+      </Shelf>
+    </>
+  );
+}
+
+/** Three guides for readers of a post, about the app it is about. */
+const GOES_WITH = { clinko: ["start", "leaderboard", "legit"], arrow: ["arrows", "a-start", "a-hard"], project: ["legit", "spin", "arrows"] };
+const guides = (p: Post) => GOES_WITH[p.end].map((group) => GUIDES.find((g) => g.lang === "en" && g.group === group)!).map((g) => ({ name: g.heading, text: g.short, path: guidePath(g) }));
+
+export function BlogPost({ slug }: { slug: string }) {
+  const p = POSTS.find((o) => o.slug === slug);
+  if (!p) notFound();
+  const steps: Step[] = [HOME, [p.heading, postPath(p)]], at = POSTS.indexOf(p);
+  // The same subject first, then the next ones in the list.
+  const next = [...POSTS.slice(at + 1), ...POSTS.slice(0, at)].sort((a, b) => Number(b.topic === p.topic) - Number(a.topic === p.topic)).slice(0, 3);
+  const about = { clinko: [{ "@id": clinkoApp["@id"] }], arrow: [{ "@id": arrowApp["@id"] }], project: undefined }[p.end];
+  return (
+    <>
+      <JsonLd data={[{ ...articleData({ title: p.heading, description: p.description, path: postPath(p), lang: "en", published: p.published, updated: p.updated, about, image: `blog/${p.slug}`, type: "BlogPosting" }), "@id": `${pageUrl}/${p.slug}#post`, isPartOf: { "@id": `${pageUrl}#blog` } }, ...(p.faq ? [questions(p.faq)] : []), trail(steps)]} />
+      <Reading trail={steps} heading={p.heading} short={p.short} dates={p} more={`${minutes(p.blocks, p.faq)} min read`} art={p.quiz ? <Start quiz={p.quiz} blocks={p.blocks} art={<Cover post={p} big />} /> : <Cover post={p} big />} after={<><More wide title="More from the blog" items={next.map((o) => ({ name: o.heading, text: o.short, path: postPath(o) }))} /><More wide title="From our guides" items={guides(p)} /></>}>
+        <Story blocks={p.blocks} />
+        {p.end === "clinko" ? <ClinkoCard from={`blog-${p.slug}`} /> : <Offer kind={p.end} />}
+        {p.faq && <Questions list={p.faq} wide />}
+      </Reading>
+    </>
+  );
+}
+
+/* The pictures of the posts. Each one shows what the post is about, drawn from its own numbers, as light as text. A post without an entry gets the plain cover with its name. */
+
+const BACK = {
+  violet: "bg-[radial-gradient(90%_130%_at_80%_15%,#4a1d9c_0%,#1e0d45_55%,#100722_100%)]",
+  blue: "bg-[radial-gradient(90%_130%_at_80%_15%,#1649b8_0%,#0b1f55_52%,#071130_100%)]",
+  board: "bg-[#0a1b48]", // the colour behind the drawings of the levels
+  night: "bg-[radial-gradient(90%_130%_at_80%_15%,#2a1d6b_0%,#130f2b_55%,#0a0914_100%)]",
+};
+const GOLD = "#fdb228", LILAC = "#cfa8ff";
+type Art = { back: keyof typeof BACK; art: ReactNode };
+
+/** 14 days across, 12 testers down: every dot is one tester on one day. */
+const testers = Array.from({ length: 12 * 14 }, (_, i) => { const x = i % 14, y = Math.floor(i / 14); return <circle key={i} cx={125 + x * 30} cy={52 + y * 23.4} r="7.5" fill={x === 13 ? GOLD : LILAC} opacity={x === 13 ? 1 : 0.2 + x * 0.05} />; });
+/** One arrow, seen at eight moments of its flight. */
+const flight = Array.from({ length: 8 }, (_, i) => { const t = i / 7, x = 95 + t * 420, y = 288 - 205 * Math.sin(t * 1.35), a = -56 + t * 46; return <path key={i} d="M34 0 6-20V-8H-30V8H6V20Z" transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(1.25)`} fill={i === 7 ? GOLD : "#7fb0ff"} opacity={i === 7 ? 1 : 0.1 + t * 0.42} />; });
+const bar = (y: number, w: number, color: string, label: string, value: string) => (
+  <>
+    <text x="70" y={y - 18} fill="#fff" opacity=".62" fontSize="19">{label}</text>
+    <rect x="70" y={y} width="500" height="46" rx="12" fill="#fff" opacity=".07" />
+    <rect x="70" y={y} width={w} height="46" rx="12" fill={color} />
+    <text x={w > 200 ? w + 54 : w + 88} y={y + 31} textAnchor={w > 200 ? "end" : "start"} fill={w > 200 ? "#100e1a" : "#fff"} fontSize="22" fontWeight="600">{value}</text>
+  </>
+);
+const word = (y: number, parts: [text: string, own: boolean][]) => <text x="320" y={y} textAnchor="middle" fontSize="92" fontWeight="600" letterSpacing="-3" fill="#fff">{parts.map(([t, own]) => <tspan key={t} fill={own ? GOLD : undefined} opacity={own ? 1 : 0.5}>{t}</tspan>)}</text>;
+
+/** A phone with its answer: let in or not. */
+const phone = (x: number, ok: boolean) => <g key={x} transform={`translate(${x} 56)`}><rect width="130" height="248" rx="26" fill={ok ? LILAC : GOLD} opacity=".1" /><rect x="1.5" y="1.5" width="127" height="245" rx="25" fill="none" stroke={ok ? LILAC : GOLD} strokeWidth="3" opacity=".7" /><circle cx="65" cy="104" r="34" fill={ok ? LILAC : GOLD} /><path d={ok ? "m50 105 11 11 20-23" : "m53 92 24 24m0-24-24 24"} fill="none" stroke="#100e1a" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" /><rect x="28" y="168" width="74" height="11" rx="5.5" fill="#fff" opacity=".75" /><rect x="40" y="190" width="50" height="9" rx="4.5" fill="#fff" opacity=".3" /></g>;
+/** The layers of an icon, lying one above the other. */
+const flat = (y: number) => `matrix(.866 .42 -.866 .42 320 ${y})`;
+const tiles: [x: number, y: number, color: string][] = [[62, 14, "#3b82f6"], [14, 62, "#43b649"], [62, 62, GOLD], [110, 62, "#8b5cf6"], [62, 110, "#ec4899"]];
+/** Lines of a file: company, account, kind. One of them is our own. */
+const rows = Array.from({ length: 9 }, (_, i) => { const own = i === 3, y = 38 + i * 32, a = 92 + ((i * 47) % 74), b = 112 + ((i * 61) % 96); return <g key={i} fill={own ? GOLD : LILAC} opacity={own ? 1 : 0.34 - Math.abs(i - 3) * 0.035}><rect x="92" y={y} width={a} height="14" rx="7" /><rect x={92 + a + 16} y={y} width={b} height="14" rx="7" /><rect x={92 + a + b + 32} y={y} width={own ? 62 : 84} height="14" rx="7" /></g>; });
+
+const COVERS: Record<string, Art> = {
+  "google-sign-in-fails-play-store-version": { back: "night", art: <>{phone(105, true)}{phone(255, true)}{phone(405, false)}</> },
+  "android-app-icon-cut-off-adaptive-icon": {
+    back: "violet",
+    art: (
+      <>
+        <rect width="164" height="164" rx="8" transform={flat(178)} fill="#6d35d8" />
+        <g transform={flat(112)}><rect width="164" height="164" rx="8" fill="#fff" opacity=".1" />{tiles.map(([x, y, c]) => <rect key={c} x={x} y={y} width="40" height="40" rx="8" fill={c} />)}</g>
+        <g transform={flat(46)}><rect width="164" height="164" rx="8" fill="#fff" opacity=".08" stroke="#fff" strokeOpacity=".35" strokeWidth="1.5" /><circle cx="82" cy="82" r="55" fill="none" stroke={GOLD} strokeWidth="4" strokeDasharray="10 8" /></g>
+      </>
+    ),
+  },
+  "app-ads-txt-explained": { back: "blue", art: rows },
+  "google-play-12-testers-14-days": { back: "night", art: testers },
+  "clinko-plinko-or-cliniko": { back: "violet", art: <>{word(118, [["C", true], ["linko", false]])}{word(212, [["P", true], ["linko", false]])}{word(306, [["Clin", false], ["i", true], ["ko", false]])}</> },
+  "how-we-made-100-arrow-puzzle-boards": { back: "board", art: [10, 43, 4].map((n, i) => <image key={n} href={`/arrow-puzzle/levels/level-${n}.svg`} x={18 + i * 206} y="50" width="192" height="260" />) },
+  "smooth-mobile-game-on-ordinary-phones": { back: "blue", art: flight },
+  "faster-product-page-on-phones": { back: "violet", art: <>{bar(104, 500, LILAC, "Before", "6.1 s")}{bar(226, 123, GOLD, "After", "1.5 s")}</> },
+  "questions-before-you-build-an-app": {
+    back: "night",
+    art: Array.from({ length: 9 }, (_, i) => { const x = 184 + (i % 3) * 96, y = 38 + Math.floor(i / 3) * 96, on = i === 3; return <g key={i}><rect x={x} y={y} width="80" height="80" rx="20" fill={on ? GOLD : "#fff"} opacity={on ? 1 : 0.09} /><text x={x + 40} y={y + 53} textAnchor="middle" fontSize="36" fontWeight="600" fill={on ? "#100e1a" : "#fff"} opacity={on ? 1 : 0.8}>{i + 1}</text></g>; }),
+  },
+};
+
+function Cover({ post, big }: { post: Post; big?: boolean }) {
+  const frame = "block aspect-video w-full overflow-hidden rounded-3xl";
+  if (post.slug === "clinko-christmas-theme")
+    // eslint-disable-next-line @next/next/no-img-element -- already made in the two sizes it is shown in
+    return <img src="/blog/christmas-640.webp" srcSet="/blog/christmas-640.webp 640w, /blog/christmas-1280.webp 1280w" sizes={big ? "(min-width: 768px) 704px, 92vw" : "(min-width: 1024px) 400px, (min-width: 640px) 46vw, 92vw"} width={1280} height={720} loading="lazy" decoding="async" alt="The Christmas background of the Clinko app: snow, a string of lights and a village at night" className={`${frame} object-cover`} />;
+  const c = COVERS[post.slug] ?? { back: "night", art: <text x="320" y="194" textAnchor="middle" fontSize="44" fontWeight="600" fill="#fff">{post.name}</text> };
+  return <svg aria-hidden viewBox="0 0 640 360" className={`${frame} font-sans ${BACK[c.back]}`}>{c.art}</svg>;
+}
