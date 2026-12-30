@@ -529,7 +529,7 @@ Completa un nivel y se abre el siguiente. Tras el décimo nivel de un mundo reci
 + Mira la solución: la [guía de niveles](/products/arrow-puzzle/levels) (en inglés) tiene un dibujo con el orden de los 100 tableros.
 Q ¿Puedo saltarme un nivel? :: No, pero todos tienen solución, y están en nuestra web.
 Q ¿Puedo volver a un mundo anterior? :: Sí, cuando quieras, y cada nivel completado da flechas doradas otra vez.
-Q ¿Habrá más mundos? :: Empezamos con 100 niveles. Habrá más cuando mucha gente haya llegado al castillo.
+Q ¿Habrá más mundos? :: Empezamos con 100 niveles. Habrá más cuando mucha gente haya llegado al castillo. Puedes probar ya el [último nivel](@a-levels).
 
 @ a-hard arrow-puzzle-niveles-dificiles
 T Niveles difíciles de Arrow Puzzle: resolver un tablero lleno
@@ -557,6 +557,111 @@ De 41 flechas, al principio solo una puede salir. Después el tablero se abre po
 Q ¿Hay algún nivel sin solución? :: No. Todos los tableros están comprobados, y una flecha que sale solo facilita las cosas.
 Q ¿Sirven estos consejos en otros juegos de flechas? :: Sí, en todos los que tienen la misma regla. Más en [siete trucos para juegos de flechas](@arrows).
 Q ¿Cuál es el nivel más difícil? :: El más grande tiene 79 flechas. A muchos les cuestan más los de una sola flecha libre, como el 49 o el 68.
+
+@ quiz-legit apps-de-preguntas-para-ganar-dinero 2026-12-30
+T Apps de preguntas para ganar dinero: ¿reales o falsas?
+H Apps de preguntas para ganar dinero: cuáles son reales y cuáles no
+S Hay de las dos. Una real es gratis, vive de los anuncios y dice su mínimo desde el principio. Una falsa cobra una entrada o mueve la meta cuando te acercas.
+D ¿Las apps de preguntas y respuestas para ganar dinero son reales? Quién paga las recompensas, qué significa una entrada, seis señales y una prueba de un día.
+? ¿Quién paga las recompensas en una app de preguntas gratis y real? | Los jugadores que pierden | *Las empresas que se anuncian :: Por eso suele haber un vídeo antes del premio. > 1
+? Un quiz cobra una pequeña entrada. ¿Qué es entonces? | Un quiz como los demás | *Un juego con apuestas :: Ahí puedes perder aunque sepas mucho. > 2
+? ¿Cuándo conviene canjear por primera vez? | Cuando haya mucho reunido | *En cuanto se pueda la recompensa más pequeña :: Poco y pronto muestra si funciona. > 4
+# De dónde salen las recompensas
+Una app de preguntas gratis te muestra vídeos y banners. Las empresas pagan por ellos, y una parte va a las recompensas. Por eso son pequeñas. Si una app promete un sueldo por cinco preguntas, ese dinero tiene que salir de algún sitio, y casi siempre sale de gente como tú.
+# Quiz gratis o quiz con entrada
+| | Quiz gratis | Quiz con entrada
+| Lo que pagas | Nada, nunca | Algo antes de cada ronda
+| De dónde salen los premios | De los anuncios | De las entradas de quienes pierden
+| Lo que puedes perder | Un poco de tiempo | Tu dinero
+| La ley | Normalmente sin problema | Limitado o prohibido en muchos sitios
+!! Una tasa es una tasa, aunque la app la llame "reembolsable", "depósito" o "bono que se devuelve". Déjala.
+# Seis señales en las que fijarte
+g ¿Qué indica? | Real | Falsa
+y El mínimo para una recompensa está escrito antes de empezar :: Quien no tiene nada que ocultar lo dice pronto.
+n El saldo crece rápido dos días y luego casi nada :: Quieren que te quedes porque "ya casi llegas".
+y Una respuesta equivocada no te quita nada :: En un quiz gratis solo puedes reunir, nunca deber algo.
+n Tienes que invitar a cinco personas antes de canjear :: Entonces el precio son tus amigos.
+y La empresa tiene nombre, un correo que responde y una política de privacidad :: Sabes a quién preguntar si algo sale mal.
+n La app llega como archivo desde un grupo de chat :: No la ha revisado nadie.
+# La prueba que lo muestra en un día
++ Juega tres rondas y apunta lo que te dieron.
++ Busca la recompensa más pequeña y calcula cuántos días necesitas.
++ Canjea en cuanto se pueda, por pequeña que sea.
++ ¿Aparece una tasa o ha subido el mínimo? Borra la app y cuéntalo en una reseña.
+# ¿Y el quiz de nuestra app?
+[Clinko](@clinko) también tiene un quiz, así que ponnos la misma prueba. Una ronda son cinco preguntas de veinte segundos y cuesta {play} diamantes, que te da la ruleta gratis. Fallar no te quita nada. Todo sobre él: [el Quiz de Clinko](@quiz). Para cualquier otra app hay [diez comprobaciones rápidas](@legit).
+Q ¿Qué app de preguntas es real? :: No damos nombres, porque una app puede cambiar sus reglas de un día para otro. Guíate por las seis señales y por las reseñas más nuevas, no por la lista de un vídeo.
+Q ¿Por qué recibo menos después de unos días? :: Muchas apps son generosas al principio para que te quedes. En una de verdad, las reglas siguen diciendo lo mismo que el primer día.
+Q ¿Puede una app de preguntas leer mis SMS? :: No tiene motivo. Ahí llegan los códigos de tu banco. Di que no, y si no funciona sin ello, bórrala.
+Q ¿Se puede vivir de las apps de preguntas? :: No. Son un pasatiempo con un pequeño extra. Quien promete más quiere algo de ti.
+
+@ withdraw juegos-para-ganar-dinero-y-retirar-al-instante 2026-12-30
+T Juegos para ganar dinero y retirar al instante: la verdad
+H Juegos para ganar dinero y retirarlo al instante: qué hay detrás
+S "Al instante" suele estar en el anuncio y no en las reglas. Las apps serias revisan antes cada solicitud, y eso lleva días. Lo que cuenta es un mínimo y un plazo por escrito.
+D Apps y juegos con retiro inmediato o diario: por qué las serias necesitan unos días, qué cuatro promesas son una trampa y qué mirar antes de empezar.
+? ¿Por qué una app seria necesita tiempo? | Espera que lo olvides | *Comprueba que no haya trampas :: Sin control, se lo llevarían todo los robots. > 1
+? "Al instante, solo paga la tasa de gestión." ¿Qué es eso? | Un servicio rápido | *La trampa misma :: Después de una tasa viene la siguiente. > 2
+? ¿Qué miras antes de instalar? | El número de descargas | *El mínimo y el plazo :: Los dos tienen que estar escritos en algún sitio. > 3
+# Por qué tarda unos días
++ Envías la solicitud y la cantidad sale de tu saldo.
++ La app la revisa: una persona, una cuenta, ningún robot, ningún truco con el teléfono.
++ Se pide la recompensa y se envía.
++ Recibes un aviso.
+Cada paso puede llevar un día o más, y algunos días nadie trabaja. Además, las empresas de publicidad pagan a la app semanas después. Por eso una o dos semanas es normal y no una mala señal.
+# Cuándo "al instante" es una trampa
+= "Al instante, solo pagas la gestión" :: La tasa es todo el negocio. Detrás solo viene la siguiente tasa.
+= "Al instante desde el nivel 50" :: El nivel crece contigo. Justo antes del 50 los pasos se vuelven diminutos.
+= "Retiro diario, una cantidad fija cada día" :: Los anuncios no dan una cantidad fija, así que nadie puede prometerla.
+= "Al instante para miembros VIP" :: Pagarías por recibir lo que ya es tuyo.
+# Cuatro cosas que mirar antes
+| Qué | Buena señal | Cuidado
+| Mínimo | Está escrito y se puede alcanzar | Solo lo ves cuando ya estás cerca
+| Plazo | "Hasta tantos días" | "Al instante", o nada
+| Tasa | Ninguna | Cualquiera, por pequeña que sea
+| Saldo antiguo | Se queda, o hay una fecha | Desaparece sin aviso
+# Para que nada lo retrase
+X El nombre y los datos están escritos exactamente bien
+X Una sola cuenta, en un solo teléfono
+X La VPN está apagada
+X La primera solicitud es pequeña
+X Tengo una captura de la solicitud con la fecha
+# Cuánto tarda en nuestra app
+En [Clinko](@clinko) una solicitud suele tardar de {daysFrom} a {daysTo} días hábiles, en algunos casos hasta {daysMax}. No es al instante, y por eso lo decimos antes de empezar. La tarjeta más pequeña es ahora de {card} monedas, no hay tasas, y lo disponible depende de tu país. Los pasos están aquí: [cómo canjear](@redeem).
+Q ¿Hay apps con retiro inmediato de verdad? :: Algunas envían tarjetas regalo pequeñas en minutos cuando ya conocen la cuenta. La primera solicitud se revisa casi en todas partes. Cree a las reglas escritas, no al anuncio.
+Q Mi solicitud lleva una semana pendiente. ¿Es una estafa? :: No necesariamente. Cuenta los días hábiles y compáralos con el plazo de las reglas. Si ya pasó, escribe a soporte y di qué día la enviaste.
+Q ¿Tengo que pagar un impuesto para recibir mi saldo? :: Nunca a la app y nunca por adelantado. Esa frase es uno de los trucos más viejos que hay.
+Q ¿Y si la app pide un código de mis SMS? :: Para ahí. Nadie necesita un código para enviarte algo. Más sobre esto: [real o falsa](@legit).
+
+@ a-levels arrow-puzzle-cuantos-niveles 2026-12-30
+T ¿Cuántos niveles tiene Arrow Puzzle? Juega aquí el último
+H ¿Cuántos niveles tiene Arrow Puzzle y cuál es el último?
+S Nuestro Arrow Puzzle tiene 100 niveles en diez mundos. El último es el nivel 100, el castillo, con 71 flechas. Puedes jugarlo aquí mismo, en esta página.
+? ¿Cuántos niveles hay? | 50 | *100 | No se acaban nunca :: Diez mundos con diez niveles cada uno. > 1
+? ¿Cuántas flechas están libres al empezar el último nivel? | Ninguna | *Tres | Veinte :: Encuéntralas, y las demás se abren paso a paso. > 2
+? ¿Qué tablero tiene más flechas? | El último | *El nivel 95, el escudo :: El castillo no es el tablero más lleno. > 3
+# Cien, y de qué juego hablamos
+Hay varios juegos que se llaman Arrow Puzzle o algo parecido, y algunos tienen muchos más tableros. Esta página trata del nuestro: Arrow Puzzle de AKgroupz para Android. Tiene 100 tableros, cada uno es un dibujo hecho de flechas, y termina en el nivel 100.
+# Juega aquí el último nivel
+Este es el tablero real del nivel 100, el castillo: 71 flechas, y tres pueden salir al principio. Aquí no pierdes corazones, así que prueba todo el tiempo que quieras.
+% board 100 | Nivel 100, el castillo
+# Los récords de los cien
+| Récord | Nivel | Cuántos
+| Menos flechas | 1, la gota | 7
+| Más flechas | 95, el escudo | 79
+| El camino más largo hasta vaciarlo | 97, la torre | 33 rondas
+| Una sola flecha libre al empezar | 49, 56, 57, 62, 65, 68, 75 | 7 niveles
+| Todos los tableros juntos | 1 a 100 | {allArrows} flechas
+# Cómo llegar al último nivel
++ Completa un nivel tras otro. El siguiente se abre cuando terminas el anterior.
++ ¿Atascado? Usa una pista. Hay tres en cada nivel.
++ ¿Sigues atascado? La [guía de niveles](/products/arrow-puzzle/levels) (en inglés) tiene la solución de los 100 tableros en dibujos.
+# ¿Y después del nivel 100?
+Recibes la insignia del último mundo y {landGift} flechas doradas. Después vuelve a los niveles donde te falta una estrella: [estrellas y rangos](@a-stars). Cada nivel que repites también da flechas doradas. Habrá más tableros cuando mucha gente haya llegado al castillo.
+Q ¿Existe el nivel 101? :: Todavía no. De momento el final es el nivel 100.
+Q ¿Puedo saltar al último nivel en el juego? :: No, allí los niveles se abren uno tras otro. En esta página puedes jugarlo ya.
+Q ¿El nivel 100 es el más difícil? :: Para muchos no. Los tableros con una sola flecha libre, como el nivel 49, parecen más difíciles. Ayuda para ellos: [niveles difíciles](@a-hard).
+Q ¿Cuánto se tarda en los 100? :: Todavía no tenemos un número medido, porque el juego sigue en pruebas. Los primeros tableros llevan más o menos un minuto, los grandes bastante más.
 `;
 
 /** The six general guides. In English and Hindi there are long versions of them. */
@@ -604,7 +709,7 @@ Q ¿Con qué juegos puedo ganar algo? :: Con ruletas, rasca y gana, preguntas, r
 Q ¿Hay juegos para ganar dinero real y retirarlo? :: Algunas apps gratis dejan cambiar los puntos por vales u otras recompensas a partir de un mínimo. Mira cuáles antes de empezar. Si un juego pide un depósito para poder retirar, déjalo.
 Q ¿Qué juego da premios sin invertir? :: Cualquier app de recompensas seria: son gratis y viven de los anuncios. Si pide un depósito, no es una de ellas.
 Q ¿Cuánto se puede ganar jugando? :: Poco, y depende del país, de los anuncios disponibles y del tiempo. Desconfía de quien te diga una cantidad por día.
-Q ¿Hay juegos que pagan al instante? :: Las monedas llegan al momento. Canjearlas tarda más en casi todas las apps, porque antes se revisa que no haya trampas.
+Q ¿Hay juegos que pagan al instante? :: Las monedas llegan al momento. Canjearlas tarda más en casi todas las apps, porque antes se revisa que no haya trampas. La verdad sobre el [retiro al instante](@withdraw).
 
 @ no-investment apps-para-ganar-dinero-sin-invertir
 T Apps para ganar dinero sin invertir: qué funciona en 2027
@@ -672,7 +777,7 @@ D Cómo saber en cinco minutos si una app para ganar dinero es fiable: diez comp
 # Y nuestra app, ¿qué?
 [Clinko](@clinko) es nuestra, así que no nos creas: compruébalo. Está en Google Play, la empresa se llama AKgroupz, no se puede pagar nada y la cuenta se borra desde la app. Haz con ella la misma prueba de arriba.
 Q ¿Esta app es real? :: Mira primero tres cosas: no cuesta nada, viene de una tienda oficial y quien la hizo tiene nombre y correo. Si falta una, déjala.
-Q ¿Las apps de preguntas para ganar dinero son reales o falsas? :: Hay de las dos. Una real es gratis, muestra anuncios y dice desde el principio cuál es el mínimo. Una falsa pide una tasa o sube el mínimo justo antes de que llegues.
+Q ¿Las apps de preguntas para ganar dinero son reales o falsas? :: Hay de las dos. Una real es gratis, muestra anuncios y dice desde el principio cuál es el mínimo. Una falsa pide una tasa o sube el mínimo justo antes de que llegues. Seis señales: [apps de preguntas](@quiz-legit).
 Q ¿Una app en Google Play es siempre segura? :: No, pero es mucho más segura que un archivo de un chat. Haz también las demás comprobaciones.
 Q ¿Por qué hay tantos anuncios en apps serias? :: Porque pagan las recompensas. Muchos anuncios molestan, pero no son una estafa.
 Q ¿Puedo recuperar mi dinero? :: A veces, si actúas rápido. Tu banco es el primer lugar. Quien te promete recuperarlo por una tasa es la siguiente trampa.

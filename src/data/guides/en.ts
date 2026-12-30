@@ -238,7 +238,7 @@ export const EN: Guide[] = [
       { q: "Can I play and earn without watching ads?", a: "Hardly. The ads are what pays for the rewards. An app that gives rewards with neither ads nor payments has to get its money from somewhere else, so ask from where." },
       { q: "Do these games work offline?", a: "Mostly not. Results and coins are kept on the server so that nobody can cheat, and the ads need a connection too." },
       { q: "Are play-and-earn games legal?", a: "Gambling laws are usually about games in which you pay or stake something to win. A free app without any payment is a different thing, but rules vary by country. This is general information, not legal advice." },
-      { q: "Are there games that give rewards instantly?", a: "Coins are added at once. Turning them into a reward takes longer almost everywhere, because apps check for cheating first. The rules of the app should name the time." },
+      { q: "Are there games that give rewards instantly?", a: "Coins are added at once. Turning them into a reward takes longer almost everywhere, because apps check for cheating first. The rules of the app should name the time. What is behind the promise: [instant withdrawal](/guides/instant-withdrawal-earning-apps)." },
       { q: "Can people under 18 use these apps?", a: "Most are for adults only, and so is Clinko. Check the age in the store and in the terms." },
     ],
   },
@@ -362,7 +362,7 @@ export const EN: Guide[] = [
     ],
     faq: [
       { q: "How do I know if an earning app is real?", a: "It is free, it comes from an official store, you can find the company behind it, and its rules on redeeming are written down and don't change when you get close." },
-      { q: "Are quiz and earn apps real or fake?", a: "Both exist. A genuine one is free, shows ads and says from the start how much you need to redeem. A fake one asks for a fee, or raises the minimum just before you reach it." },
+      { q: "Are quiz and earn apps real or fake?", a: "Both exist. A genuine one is free, shows ads and says from the start how much you need to redeem. A fake one asks for a fee, or raises the minimum just before you reach it. Six signs to look at: [quiz and earn apps](/guides/quiz-and-earn-app-real-or-fake)." },
       { q: "Is a pay to earn app real or fake?", a: "If you have to pay before you can earn, treat it as fake. A genuine rewards app lives from adverts and costs you nothing, so there is no reason for a fee, a plan or a deposit." },
       { q: "Are make money apps safe?", a: "The ones from an official store that ask for no payment and no strange permissions are usually harmless. The danger starts with a file from a chat, a fee, or a request for your SMS or contacts." },
       { q: "Is an app safe because it is on Google Play?", a: "Safer, not automatically genuine. Google checks apps, but you should still look at the developer, the permissions and the newest reviews." },

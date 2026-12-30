@@ -125,7 +125,24 @@ const tiles: [x: number, y: number, color: string][] = [[62, 14, "#3b82f6"], [14
 /** Lines of a file: company, account, kind. One of them is our own. */
 const rows = Array.from({ length: 9 }, (_, i) => { const own = i === 3, y = 38 + i * 32, a = 92 + ((i * 47) % 74), b = 112 + ((i * 61) % 96); return <g key={i} fill={own ? GOLD : LILAC} opacity={own ? 1 : 0.34 - Math.abs(i - 3) * 0.035}><rect x="92" y={y} width={a} height="14" rx="7" /><rect x={92 + a + 16} y={y} width={b} height="14" rx="7" /><rect x={92 + a + b + 32} y={y} width={own ? 62 : 84} height="14" rx="7" /></g>; });
 
+/** Many squares in front of one closed door. The gold one is ours. */
+const queue = Array.from({ length: 40 }, (_, i) => { const x = i % 8, y = Math.floor(i / 8), own = i === 22; return <rect key={i} x={64 + x * 40} y={86 + y * 40} width="28" height="28" rx="7" fill={own ? GOLD : "#fff"} opacity={own ? 1 : 0.06 + x * 0.045} />; });
+/** The way of a message, which ends at the second station, and the answer nobody read. */
+const way = (
+  <>
+    {["Server", "Expo", "Firebase", "Phone"].map((name, i) => { const x = 98 + i * 148; return <g key={name}>{i > 0 && <rect x={x - 100} y="226" width="52" height="8" rx="4" fill={i === 1 ? LILAC : "#fff"} opacity={i === 1 ? 0.8 : 0.12} />}<circle cx={x} cy="230" r="42" fill={i === 0 ? LILAC : i === 1 ? GOLD : "#fff"} opacity={i > 1 ? 0.1 : 1} />{i < 2 && <path d={i ? "m-14-14 28 28m0-28-28 28" : "m-16 1 12 12 20-24"} transform={`translate(${x} 230)`} fill="none" stroke="#100e1a" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />}<text x={x} y="306" textAnchor="middle" fontSize="21" fontWeight="500" fill="#fff" opacity={i > 1 ? 0.45 : 0.9}>{name}</text></g>; })}
+    <path d="M94 62h304a22 22 0 0 1 22 22v44a22 22 0 0 1-22 22H266l-20 22-20-22H94a22 22 0 0 1-22-22V84a22 22 0 0 1 22-22Z" fill="#0b0716" opacity=".75" />
+    <text x="98" y="115" fontSize="26" fontWeight="600" fill="#fff">200 OK, <tspan fill={GOLD}>status: error</tspan></text>
+  </>
+);
+/** Eight languages in a ring, each one tied to all the others. */
+const RING = ["en", "hi", "es", "pt", "fr", "de", "ar", "id"].map((l, i) => { const a = (i / 8) * 2 * Math.PI - Math.PI / 2; return { l, x: Math.round(320 + 212 * Math.cos(a)), y: Math.round(180 + 126 * Math.sin(a)) }; });
+const ring = <>{RING.flatMap((a, i) => RING.slice(i + 1).map((b) => <path key={a.l + b.l} d={`M${a.x} ${a.y} ${b.x} ${b.y}`} stroke={LILAC} strokeWidth="1.5" opacity=".28" />))}{RING.map(({ l, x, y }, i) => <g key={l}><circle cx={x} cy={y} r="31" fill={i === 0 ? GOLD : LILAC} /><text x={x} y={y + 8} textAnchor="middle" fontSize="24" fontWeight="600" fill="#100e1a">{l}</text></g>)}</>;
+
 const COVERS: Record<string, Art> = {
+  "expo-push-notifications-not-received": { back: "violet", art: way },
+  "maven-central-429-too-many-requests": { back: "blue", art: <>{queue}<rect x="424" y="86" width="152" height="188" rx="28" fill={GOLD} /><text x="500" y="196" textAnchor="middle" fontSize="54" fontWeight="600" letterSpacing="-1" fill="#100e1a">429</text></> },
+  "hreflang-tags-explained": { back: "night", art: ring },
   "google-sign-in-fails-play-store-version": { back: "night", art: <>{phone(105, true)}{phone(255, true)}{phone(405, false)}</> },
   "android-app-icon-cut-off-adaptive-icon": {
     back: "violet",

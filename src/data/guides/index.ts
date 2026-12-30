@@ -14,7 +14,7 @@ import { read, same } from "./short/parse";
 import { GENERAL_PT, SHORT_PT } from "./short/pt";
 import { type Guide, type Lang, LANGS } from "./types";
 
-/* Every language has the same 26 guides. English and Hindi have longer ones for the general questions (en.ts, hi.ts), everything else is in short/.
+/* Every language has the same 29 guides. English and Hindi have longer ones for the general questions (en.ts, hi.ts), everything else is in short/.
    same() stops the build when a translation has lost a line. */
 const known = (list: Guide[]) => Object.fromEntries(list.map((g) => [g.group, g.slug]));
 const SHORT = read("en", SHORT_EN, known(EN));

@@ -1,5 +1,6 @@
 import type { Block, Faq, Quiz } from "./guides/types";
 import { DAY_2026_12_29 } from "./posts/2026-12-29";
+import { DAY_2026_12_30 } from "./posts/2026-12-30";
 
 /* The blog: news and stories about how we make things. A guide answers a question people search for and stays (data/guides); a post tells what we did and what we learned.
    Rules as for the guides: only what really happened, numbers only when we measured them, never that Clinko pays money for coins, nothing about users or income.
@@ -30,6 +31,7 @@ export type Post = {
 const day = { published: "2026-12-28", updated: "2026-12-28" };
 
 export const POSTS: Post[] = [
+  ...DAY_2026_12_30,
   ...DAY_2026_12_29,
   {
     slug: "google-play-12-testers-14-days",

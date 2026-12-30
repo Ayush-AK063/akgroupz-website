@@ -529,7 +529,7 @@ Selesaikan satu level dan level berikutnya terbuka. Setelah level kesepuluh sebu
 + Lihat solusinya: [panduan level](/products/arrow-puzzle/levels) (dalam bahasa Inggris) menampilkan urutan 100 papan dalam gambar.
 Q Bisakah melewati satu level? :: Tidak, tetapi setiap level punya solusi, dan semuanya ada di situs kami.
 Q Bisakah kembali ke dunia sebelumnya? :: Bisa kapan saja, dan setiap level yang selesai memberi panah emas lagi.
-Q Apakah akan ada dunia lain? :: Kami mulai dengan 100 level. Berikutnya datang setelah banyak yang mencapai istana.
+Q Apakah akan ada dunia lain? :: Kami mulai dengan 100 level. Berikutnya datang setelah banyak yang mencapai istana. [Level terakhir](@a-levels) sudah bisa dicoba.
 
 @ a-hard arrow-puzzle-level-sulit
 T Level Sulit Arrow Puzzle: Cara Memecahkan Papan Penuh
@@ -557,6 +557,111 @@ Dari 41 panah, hanya satu yang bisa keluar di awal. Setelah itu papan terbuka se
 Q Adakah level tanpa solusi? :: Tidak. Setiap papan sudah diperiksa, dan panah yang keluar hanya membuatnya lebih mudah.
 Q Apakah tips ini berlaku di game panah lain? :: Ya, di semua yang aturannya sama. Baca juga [tujuh tips game panah](@arrows).
 Q Level mana yang paling sulit? :: Yang terbesar punya 79 panah. Banyak yang merasa lebih sulit kalau hanya satu yang bebas, seperti 49 atau 68.
+
+@ quiz-legit aplikasi-kuis-penghasil-uang 2026-12-30
+T Aplikasi Kuis Penghasil Uang: Asli atau Penipuan?
+H Aplikasi kuis penghasil uang: mana yang asli, mana yang palsu?
+S Dua-duanya ada. Yang asli gratis, hidup dari iklan, dan menyebut batas minimumnya sejak awal. Yang palsu meminta biaya masuk atau menggeser garis finis saat Anda hampir sampai.
+D Apakah aplikasi kuis penghasil uang terbukti asli? Siapa yang membayar hadiahnya, apa arti biaya masuk, enam tanda, dan tes satu hari yang menunjukkan kebenarannya.
+? Siapa yang membayar hadiah di aplikasi kuis gratis yang asli? | Pemain yang kalah | *Perusahaan yang beriklan di sana :: Karena itu sering ada video sebelum hadiah. > 1
+? Sebuah kuis meminta biaya masuk kecil. Apa itu? | Kuis biasa | *Permainan bertaruh :: Di sana Anda bisa kalah walau tahu banyak. > 2
+? Kapan sebaiknya menukar untuk pertama kali? | Kalau sudah terkumpul banyak | *Begitu hadiah terkecil bisa ditukar :: Kecil dan cepat menunjukkan apakah aplikasinya jalan. > 4
+# Dari mana hadiahnya
+Aplikasi kuis gratis menampilkan video dan banner. Perusahaan membayar untuk itu, dan sebagian menjadi hadiah. Karena itu hadiahnya kecil. Kalau sebuah aplikasi menjanjikan gaji untuk lima soal, uangnya harus datang dari suatu tempat, dan biasanya dari orang seperti Anda.
+# Kuis gratis atau kuis berbayar
+| | Kuis gratis | Kuis dengan biaya masuk
+| Yang Anda bayar | Tidak pernah ada | Sesuatu sebelum setiap ronde
+| Asal hadiah | Iklan | Biaya dari yang kalah
+| Yang bisa hilang | Sedikit waktu | Uang Anda
+| Hukum | Biasanya tidak masalah | Dibatasi atau dilarang di banyak tempat
+!! Biaya tetap biaya, walau disebut "bisa dikembalikan", "deposit", atau "bonus yang akan kembali". Tinggalkan saja.
+# Enam tanda yang perlu dilihat
+g Ini menunjukkan apa? | Asli | Palsu
+y Batas minimum hadiah tertulis sebelum Anda mulai :: Yang tidak menyembunyikan apa-apa bilang sejak awal.
+n Saldo naik cepat dua hari, lalu hampir berhenti :: Supaya Anda bertahan karena merasa "sebentar lagi".
+y Jawaban salah tidak mengurangi apa pun :: Di kuis gratis Anda hanya mengumpulkan, tidak pernah berutang.
+n Harus mengajak lima orang dulu baru bisa menukar :: Berarti harganya adalah teman Anda.
+y Perusahaannya punya nama, alamat yang membalas, dan kebijakan privasi :: Anda tahu harus bertanya kepada siapa kalau ada masalah.
+n Aplikasinya datang sebagai file dari grup chat :: Tidak ada yang memeriksanya.
+# Tes yang menunjukkannya dalam sehari
++ Mainkan tiga ronde dan catat apa yang Anda dapat.
++ Lihat hadiah terkecil dan hitung berapa hari yang Anda butuhkan.
++ Tukar begitu bisa, sekecil apa pun.
++ Muncul biaya atau batas minimumnya naik? Hapus aplikasinya dan tulis itu di ulasan.
+# Bagaimana dengan kuis di aplikasi kami?
+[Clinko](@clinko) juga punya kuis, jadi uji kami dengan cara yang sama. Satu ronde berisi lima soal dengan dua puluh detik per soal dan biayanya {play} berlian, yang Anda dapat dari roda putar gratis. Jawaban salah tidak mengurangi apa pun. Selengkapnya: [Kuis di Clinko](@quiz). Untuk aplikasi lain ada [sepuluh cara cek cepat](@legit).
+Q Aplikasi kuis mana yang asli? :: Kami tidak menyebut nama, karena aplikasi bisa mengubah aturannya dalam semalam. Pakai enam tanda di atas dan ulasan terbaru, bukan daftar dari sebuah video.
+Q Mengapa setelah beberapa hari saya dapat lebih sedikit? :: Banyak aplikasi murah hati di awal supaya Anda bertahan. Di aplikasi yang asli, aturannya tetap sama seperti hari pertama.
+Q Bolehkah aplikasi kuis membaca SMS saya? :: Tidak ada alasannya. Kode OTP bank masuk ke sana. Tolak, dan kalau aplikasinya tidak mau jalan tanpa itu, hapus.
+Q Bisakah hidup dari aplikasi kuis? :: Tidak. Ini hiburan dengan sedikit tambahan. Yang menjanjikan lebih menginginkan sesuatu dari Anda.
+
+@ withdraw aplikasi-penghasil-uang-langsung-cair 2026-12-30
+T Aplikasi Penghasil Uang Langsung Cair: Benar atau Jebakan?
+H Aplikasi "langsung cair": apa yang sebenarnya ada di baliknya
+S "Langsung cair" biasanya ada di iklan, bukan di aturan. Aplikasi yang serius memeriksa permintaan dulu, dan itu butuh beberapa hari. Yang penting batas minimum dan waktu yang tertulis.
+D Aplikasi yang langsung cair atau cair setiap hari: mengapa yang serius butuh beberapa hari, empat janji yang ternyata jebakan, dan apa yang dicek sebelum mulai.
+? Mengapa aplikasi yang asli butuh waktu? | Berharap Anda lupa | *Memeriksa kecurangan :: Tanpa pemeriksaan, robot akan mengambil semuanya. > 1
+? "Langsung cair, cukup bayar biaya proses." Apa itu? | Layanan cepat | *Jebakannya sendiri :: Setelah biaya itu datang biaya berikutnya. > 2
+? Apa yang Anda cek sebelum memasang? | Jumlah unduhan | *Batas minimum dan waktunya :: Keduanya harus tertulis di suatu tempat. > 3
+# Mengapa butuh beberapa hari
++ Anda mengirim permintaan dan jumlahnya keluar dari saldo.
++ Aplikasi memeriksanya: satu orang, satu akun, bukan robot, ponselnya tidak diakali.
++ Hadiah dipesan dan dikirim.
++ Anda mendapat pesan.
+Setiap langkah bisa makan satu hari atau lebih, dan di hari libur tidak ada yang bekerja. Perusahaan iklan pun baru membayar aplikasi berminggu-minggu kemudian. Jadi satu atau dua minggu itu wajar dan bukan tanda buruk.
+# Kapan "langsung cair" itu jebakan
+= "Langsung cair, cukup bayar biaya proses" :: Biaya itulah seluruh bisnisnya. Sesudahnya hanya ada biaya berikutnya.
+= "Langsung cair mulai level 50" :: Levelnya ikut menjauh. Menjelang 50, langkahnya jadi sangat kecil.
+= "Cair setiap hari dengan jumlah tetap" :: Iklan tidak menghasilkan jumlah tetap, jadi tidak ada yang bisa menjanjikannya.
+= "Langsung cair untuk anggota VIP" :: Anda membayar untuk mendapat apa yang sudah menjadi milik Anda.
+# Empat hal yang dicek lebih dulu
+| Apa | Tanda baik | Hati-hati
+| Batas minimum | Tertulis dan bisa dicapai | Baru terlihat saat Anda hampir sampai
+| Waktu | "Paling lama sekian hari" | "Langsung", atau tidak ditulis
+| Biaya | Tidak ada | Berapa pun, sekecil apa pun
+| Saldo lama | Tetap ada, atau tanggalnya disebut | Hilang tanpa kabar
+# Supaya tidak ada yang tersendat
+X Nama dan data ditulis persis benar
+X Hanya satu akun, di satu ponsel
+X VPN sudah dimatikan
+X Permintaan pertama yang kecil dulu
+X Tangkapan layar permintaan dengan tanggalnya sudah disimpan
+# Berapa lama di aplikasi kami
+Di [Clinko](@clinko) sebuah permintaan biasanya butuh {daysFrom} sampai {daysTo} hari kerja, dalam beberapa kasus sampai {daysMax}. Itu tidak langsung, dan karena itu kami mengatakannya sebelum Anda mulai. Kartu terkecil saat ini {card} koin, tidak ada biaya, dan pilihannya bergantung pada negara Anda. Langkahnya ada di sini: [cara menukar](@redeem).
+Q Adakah aplikasi yang benar-benar langsung cair? :: Ada yang mengirim gift card kecil dalam hitungan menit kalau akunnya sudah dikenal. Permintaan pertama hampir selalu diperiksa. Percayalah pada aturan tertulis, bukan iklannya.
+Q Permintaan saya tertunda seminggu. Apakah itu penipuan? :: Belum tentu. Hitung hari kerjanya dan bandingkan dengan waktu di aturan. Kalau sudah lewat, tulis ke bantuan dan sebutkan tanggal permintaannya.
+Q Haruskah saya membayar pajak agar saldo cair? :: Tidak pernah kepada aplikasinya dan tidak pernah di muka. Kalimat itu salah satu tipuan tertua.
+Q Bagaimana kalau aplikasinya meminta kode OTP? :: Berhenti di situ. Tidak ada yang butuh OTP untuk mengirim sesuatu kepada Anda. Selengkapnya: [asli atau penipuan](@legit).
+
+@ a-levels arrow-puzzle-berapa-level 2026-12-30
+T Ada Berapa Level di Arrow Puzzle? Mainkan yang Terakhir di Sini
+H Ada berapa level di Arrow Puzzle, dan yang terakhir seperti apa?
+S Arrow Puzzle kami punya 100 level di sepuluh dunia. Yang terakhir level 100, istana, dengan 71 panah. Anda bisa memainkannya langsung di halaman ini.
+? Ada berapa level? | 50 | *100 | Tidak ada habisnya :: Sepuluh dunia, masing-masing sepuluh level. > 1
+? Berapa panah yang bebas di awal level terakhir? | Tidak ada | *Tiga | Dua puluh :: Temukan, dan sisanya terbuka selangkah demi selangkah. > 2
+? Papan mana yang panahnya paling banyak? | Yang terakhir | *Level 95, perisai :: Istana bukan papan yang paling penuh. > 3
+# Seratus, dan game mana yang kami maksud
+Ada beberapa game bernama Arrow Puzzle atau yang mirip, dan sebagian punya jauh lebih banyak papan. Halaman ini tentang game kami: Arrow Puzzle dari AKgroupz untuk Android. Ada 100 papan, masing-masing gambar dari panah, dan berakhir di level 100.
+# Mainkan level terakhir di sini
+Ini papan asli level 100, istana: 71 panah, dan tiga di antaranya bisa keluar di awal. Di sini tidak ada hati yang berkurang, jadi cobalah selama yang Anda mau.
+% board 100 | Level 100, istana
+# Rekor di antara yang seratus
+| Rekor | Level | Berapa
+| Panah paling sedikit | 1, tetesan air | 7
+| Panah paling banyak | 95, perisai | 79
+| Jalan terpanjang sampai papan kosong | 97, benteng catur | 33 putaran
+| Hanya satu panah bebas di awal | 49, 56, 57, 62, 65, 68, 75 | 7 level
+| Semua papan digabung | 1 sampai 100 | {allArrows} panah
+# Cara sampai ke level terakhir
++ Selesaikan level satu demi satu. Yang berikutnya terbuka setelah yang sebelumnya selesai.
++ Buntu? Pakai petunjuk. Ada tiga di setiap level.
++ Masih buntu? [Panduan level](/products/arrow-puzzle/levels) (dalam bahasa Inggris) punya solusi 100 papan dalam gambar.
+# Setelah level 100?
+Anda mendapat lencana dunia terakhir dan {landGift} panah emas. Sesudah itu, kembalilah ke level yang bintangnya belum lengkap: [bintang dan rank](@a-stars). Level yang diulang juga memberi panah emas. Papan baru datang setelah banyak yang mencapai istana.
+Q Apakah ada level 101? :: Belum ada. Untuk saat ini level 100 adalah yang terakhir.
+Q Bisakah langsung ke level terakhir di dalam game? :: Tidak, di sana level terbuka satu demi satu. Di halaman ini Anda bisa memainkannya sekarang juga.
+Q Apakah level 100 yang tersulit? :: Bagi banyak orang tidak. Papan dengan satu panah bebas, seperti level 49, terasa lebih sulit. Bantuannya di sini: [level sulit](@a-hard).
+Q Berapa lama untuk menyelesaikan 100 level? :: Kami belum punya angka terukur karena gamenya masih diuji. Papan pertama sekitar satu menit, yang besar jauh lebih lama.
 `;
 
 export const GENERAL_ID = `
@@ -603,7 +708,7 @@ Q Game apa saja yang bisa memberi sesuatu? :: Roda putar, kartu gosok, kuis, tek
 Q Adakah game penghasil uang tanpa deposit? :: Ada, aplikasi hadiah gratis tidak meminta deposit. Sebagian menukar poin dengan voucher atau hadiah lain setelah batas minimum. Lihat dulu hadiahnya sebelum mulai. Kalau sebuah game meminta deposit sebelum penarikan, tinggalkan.
 Q Game apa yang memberi hadiah tanpa deposit? :: Semua aplikasi hadiah yang serius: gratis dan hidup dari iklan. Kalau meminta deposit, itu bukan salah satunya.
 Q Berapa yang bisa didapat dari bermain? :: Sedikit, dan bergantung pada negara, iklan, dan waktu. Curigai siapa pun yang menyebut jumlah per hari.
-Q Adakah game yang langsung membayar? :: Koin langsung masuk. Penukaran hampir di mana-mana lebih lama, karena diperiksa dulu apakah ada kecurangan.
+Q Adakah game yang langsung membayar? :: Koin langsung masuk. Penukaran hampir di mana-mana lebih lama, karena diperiksa dulu apakah ada kecurangan. Kenyataan soal [langsung cair](@withdraw).
 
 @ no-investment aplikasi-penghasil-uang-tanpa-modal
 T Aplikasi Penghasil Uang Tanpa Modal: Mana yang Nyata
@@ -671,7 +776,7 @@ Apakah meminta uang, kode OTP, atau berbagi layar? Kalau ya, itu palsu, sebagus 
 # Bagaimana dengan aplikasi kami?
 [Clinko](@clinko) milik kami, jadi jangan percaya begitu saja, periksalah. Ada di Google Play, perusahaannya bernama AKgroupz, tidak ada yang bisa dibayar, dan akun bisa dihapus di dalam aplikasi. Uji dengan tes yang sama.
 Q Apakah aplikasi ini asli? :: Lihat dulu tiga hal: tidak ada biaya, berasal dari toko resmi, dan pembuatnya punya nama dan alamat email. Kalau salah satunya tidak ada, tinggalkan.
-Q Apakah aplikasi kuis penghasil uang asli atau penipuan? :: Dua-duanya ada. Yang asli gratis, menampilkan iklan, dan menyebut batas minimumnya sejak awal. Yang palsu meminta biaya atau menaikkan batasnya tepat sebelum Anda sampai.
+Q Apakah aplikasi kuis penghasil uang asli atau penipuan? :: Dua-duanya ada. Yang asli gratis, menampilkan iklan, dan menyebut batas minimumnya sejak awal. Yang palsu meminta biaya atau menaikkan batasnya tepat sebelum Anda sampai. Enam tandanya: [aplikasi kuis](@quiz-legit).
 Q Apakah aplikasi di Google Play selalu aman? :: Tidak, tetapi jauh lebih aman daripada file dari chat. Lakukan juga pemeriksaan lainnya.
 Q Mengapa aplikasi yang serius banyak iklannya? :: Karena iklan yang membiayai hadiahnya. Mengganggu, tetapi bukan penipuan.
 Q Bisakah uang saya kembali? :: Kadang bisa kalau bertindak cepat. Mulai dari bank Anda. Yang menawarkan mengembalikannya dengan biaya adalah jebakan berikutnya.

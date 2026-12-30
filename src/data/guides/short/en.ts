@@ -530,7 +530,7 @@ Clear a level and the next one opens. After the tenth level of a land you get it
 + Look at the solution: the [level guide](/products/arrow-puzzle/levels) (in English) has a drawing with the order for all 100 boards.
 Q Can I skip a level? :: No, but every level can be solved, and the solutions are on our website.
 Q Can I go back to an earlier land? :: Yes, at any time, and every cleared level brings golden arrows again.
-Q Will there be more lands? :: We begin with 100 levels. More will come when many people have reached the castle.
+Q Will there be more lands? :: We begin with 100 levels. More will come when many people have reached the castle. You can try the [last level](@a-levels) already.
 
 @ a-hard arrow-puzzle-hard-levels
 T Arrow Puzzle Hard Levels: How to Solve a Full Board
@@ -558,4 +558,109 @@ Of 41 arrows only one can leave at first. After that the board opens bit by bit,
 Q Is there a level that can't be solved? :: No. Every board has been checked, and an arrow that leaves can only make things easier.
 Q Do these tips work for other arrow games too? :: Yes, for all with the same rule. More in [seven tricks for arrow puzzles](@arrows).
 Q Which is the hardest level? :: The biggest has 79 arrows. Many find the ones with a single free arrow harder, such as 49 or 68.
+
+@ quiz-legit quiz-and-earn-app-real-or-fake 2026-12-30
+T Quiz and Earn App: Real or Fake? How to Tell in Two Minutes
+H Quiz and earn apps: which ones are real, and which are fake?
+S There are both. A real one is free, lives from ads and names its minimum from the start. A fake one wants an entry fee, or moves the finish line when you get close.
+D Is a quiz and earn app real or fake? Who pays for the rewards, what an entry fee means, six signs to look at, and a test that shows you the truth in a day.
+? Who pays for the rewards in a genuine free quiz app? | The players who lose | *Companies that show ads there :: That is why a video often plays before a prize. > 1
+? A quiz wants a small entry fee. What is it then? | A quiz like any other | *A game for stakes :: You can lose there even when you know a lot. > 2
+? When should you redeem for the first time? | When a lot has come together | *As soon as the smallest reward is possible :: Small and early shows whether it works. > 4
+# Where the rewards come from
+A free quiz app shows you videos and banners. Companies pay for them, and a part of that goes into the rewards. So the rewards are small. If an app promises a wage for five questions, that money has to come from somewhere, and mostly it comes from people like you.
+# Free quiz or quiz with an entry fee
+| | Free quiz | Quiz with an entry fee
+| What you pay | Nothing, ever | Something before each round
+| Where prizes come from | Ads | The fees of those who lose
+| What you can lose | A little time | Your money
+| The law | Usually no problem | Restricted or forbidden in many places
+!! A fee stays a fee, even if the app calls it "refundable", "a deposit" or "a bonus you get back". Leave it.
+# Six signs to look at
+g What does it speak for? | Real | Fake
+y The minimum for a reward is written down before you begin :: Whoever has nothing to hide says it early.
+n The balance grows fast for two days, then hardly at all :: You are supposed to stay because you are "nearly there".
+y A wrong answer takes nothing away from you :: In a free quiz you can only collect, never owe something.
+n You have to invite five people before you can redeem :: Then your friends are the price.
+y The company has a name, an address that answers and a privacy policy :: You know whom to ask when something goes wrong.
+n The app comes as a file from a chat group :: Nobody has checked it.
+# The test that shows it in a day
++ Play three rounds and write down what you got for them.
++ Look up the smallest reward and work out how many days you need for it.
++ Redeem as soon as it is possible, however small it is.
++ A fee appears, or the minimum has moved? Delete the app and say so in a review.
+# And the quiz in our own app?
+[Clinko](@clinko) has a quiz too, so test us in the same way. A round has five questions with twenty seconds each and costs {play} diamonds, which the free wheel gives you. A wrong answer takes nothing away. All about it: [the quiz in Clinko](@quiz). For apps of every kind there are [ten quick checks](@legit).
+Q Which quiz and earn app is real? :: We don't name winners, because an app can change its rules overnight. Go by the six signs and by the newest reviews, not by a list in a video.
+Q Why do I get less after a few days? :: Many apps are generous at the beginning so that you stay. In a genuine one the rules on the page still say the same as on the first day.
+Q Is a quiz app allowed to read my SMS? :: It has no reason to. One-time codes from your bank arrive there. Say no, and if the app won't work without it, remove it.
+Q Can I make a living from quiz apps? :: No. They are a pastime with a small extra. Whoever promises more wants something from you.
+
+@ withdraw instant-withdrawal-earning-apps 2026-12-30
+T Instant Withdrawal Earning Apps: What Is True, What Is a Trap
+H "Instant withdrawal" in earning apps: what is really behind it
+S "Instant" mostly stands in the advert and not in the rules. Serious apps look at requests first, and that takes days. What counts is a written minimum and a written time.
+D Earning apps with instant or daily withdrawal: why serious ones need a few days, which four promises are a trap, and what to look up before you start.
+? Why does a genuine app need time for a request? | It hopes that you forget it | *It checks for cheating :: Without a check, robots would take everything. > 1
+? "Instant, just pay the processing fee." What is that? | Quick service | *The trap itself :: After the fee comes the next fee. > 2
+? What do you look up before you install? | The number of downloads | *The minimum and the time :: Both have to be written down somewhere. > 3
+# Why it takes a few days
++ You send a request, and the amount leaves your balance.
++ The app looks at it: one person, one account, no robot, no tricks with the phone.
++ The reward is ordered and sent.
++ You get a message.
+Each of these steps can take a day or more, and nobody works on some of those days. The advertising companies, too, pay the app only weeks later. So a week or two is normal and not a bad sign.
+# When "instant" is a trap
+= "Instant, you only pay the processing fee" :: The fee is the whole business. Nothing comes after it but the next fee.
+= "Instant from level 50" :: The level grows with you. Shortly before 50 the steps become tiny.
+= "Daily withdrawal, a fixed sum every day" :: Ads don't bring a fixed sum, so nobody can promise you one.
+= "Instant for VIP members" :: You would be paying to get what is already yours.
+# Four things to look up first
+| What | A good sign | Be careful
+| Minimum | Written down, and you can get there | You only see it when you are close
+| Time | "Up to so many days" | "Instant", or nothing at all
+| Fee | None | Any fee, however small
+| Old balance | It stays, or a date is named | It disappears without a word
+# So that nothing holds it up
+X Name and details are spelled exactly right
+X One account only, on one phone
+X VPN is switched off
+X The first request is a small one
+X A picture of the request with the date is saved
+# How long it takes in our own app
+In [Clinko](@clinko) a request usually takes {daysFrom} to {daysTo} business days, in some cases up to {daysMax}. That is not instant, and that is why we say it before you begin. The smallest card is {card} coins at the moment, there is no fee, and what is open depends on your country. The steps are here: [how redeeming works](@redeem).
+Q Are there apps with a real instant withdrawal? :: Some send small gift cards within minutes once they know an account. The first request is checked nearly everywhere. Believe the written rules, not the advert.
+Q My request has been pending for a week. Is it a scam? :: Not necessarily. Count business days and compare them with the time in the rules. If that is over, write to support and name the day of the request.
+Q Do I have to pay tax to get my balance? :: Never to the app and never in advance. That sentence is one of the oldest tricks there is.
+Q What if the app wants a code from my SMS? :: Stop. Nobody needs a one-time code to send you something. More about it: [real or fake](@legit).
+
+@ a-levels arrow-puzzle-how-many-levels 2026-12-30
+T How Many Levels Are in Arrow Puzzle? Play the Last One Here
+H How many levels does Arrow Puzzle have, and what is the last one?
+S Our Arrow Puzzle has 100 levels in ten lands. The last one is level 100, the castle, with 71 arrows. You can play it right here on this page.
+? How many levels are there? | 50 | *100 | They never end :: Ten lands with ten levels each. > 1
+? How many arrows are free at the start of the last level? | None | *Three | Twenty :: Find them, and the rest follows step by step. > 2
+? Which board has the most arrows? | The last one | *Level 95, the shield :: The castle isn't the fullest board. > 3
+# One hundred, and which game we mean
+Several games are called Arrow Puzzle or something close to it, and some have many more boards. This page is about ours: Arrow Puzzle by AKgroupz for Android. It has 100 boards, each one a picture made of arrows, and ends with level 100.
+# Play the last level here
+This is the real board of level 100, the castle: 71 arrows, and three of them can leave at the start. Here you have no hearts to lose, so try as long as you like.
+% board 100 | Level 100, the castle
+# The records among the hundred
+| Record | Level | How many
+| Fewest arrows | 1, the drop | 7
+| Most arrows | 95, the shield | 79
+| Longest way to an empty board | 97, the rook | 33 rounds
+| Only one free arrow at the start | 49, 56, 57, 62, 65, 68, 75 | 7 levels
+| All boards together | 1 to 100 | {allArrows} arrows
+# How to get to the last level
++ Clear one level after the other. The next one opens when the one before it is done.
++ Stuck? Take a hint. There are three in every level.
++ Still stuck? The [level guide](/products/arrow-puzzle/levels) has the solution for all 100 boards as a drawing.
+# And after level 100?
+You get the badge of the last land and {landGift} golden arrows. After that, go back to the levels where a star is missing: [stars and ranks](@a-stars). Every level you clear again brings golden arrows too. More boards will come when many people have reached the castle.
+Q Is there a level 101? :: Not yet. Level 100 is the end at the moment.
+Q Can I skip to the last level in the game? :: No, there the levels open one after the other. Here on this page you can play it right away.
+Q Is level 100 the hardest one? :: For many it isn't. Boards with a single free arrow, such as level 49, feel harder. Help for them: [hard levels](@a-hard).
+Q How long do you need for all 100? :: We have no measured number yet, because the game is still in testing. The first boards take about a minute, the big ones a good deal longer.
 `;

@@ -529,7 +529,7 @@ Complete uma fase e a próxima se abre. Depois da décima fase de um mundo você
 + Veja a solução: o [guia de fases](/products/arrow-puzzle/levels) (em inglês) tem um desenho com a ordem dos 100 tabuleiros.
 Q Posso pular uma fase? :: Não, mas toda fase tem solução, e elas estão no nosso site.
 Q Posso voltar a um mundo anterior? :: Sim, quando quiser, e cada fase completa dá setas douradas de novo.
-Q Haverá mais mundos? :: Começamos com 100 fases. Haverá mais quando muita gente tiver chegado ao castelo.
+Q Haverá mais mundos? :: Começamos com 100 fases. Haverá mais quando muita gente tiver chegado ao castelo. Você já pode testar a [última fase](@a-levels).
 
 @ a-hard arrow-puzzle-fases-dificeis
 T Fases difíceis do Arrow Puzzle: resolver um tabuleiro cheio
@@ -557,6 +557,111 @@ De 41 setas, só uma pode sair no começo. Depois o tabuleiro se abre aos poucos
 Q Existe fase sem solução? :: Não. Todo tabuleiro foi verificado, e uma seta que sai só facilita.
 Q Essas dicas servem para outros jogos de setas? :: Sim, para todos com a mesma regra. Mais em [sete dicas para jogos de setas](@arrows).
 Q Qual é a fase mais difícil? :: A maior tem 79 setas. Muitos acham mais difíceis as que têm uma única seta livre, como a 49 ou a 68.
+
+@ quiz-legit app-de-quiz-para-ganhar-dinheiro 2026-12-30
+T App de quiz para ganhar dinheiro: é verdade ou golpe?
+H App de quiz para ganhar dinheiro: quais são verdadeiros e quais não
+S Existem os dois. O verdadeiro é grátis, vive de anúncios e diz o mínimo desde o começo. O falso cobra uma entrada ou muda a meta quando você chega perto.
+D App de perguntas e respostas para ganhar dinheiro é confiável? Quem paga as recompensas, o que significa uma entrada, seis sinais e um teste de um dia.
+? Quem paga as recompensas em um app de quiz grátis de verdade? | Os jogadores que perdem | *As empresas que anunciam :: Por isso costuma passar um vídeo antes do prêmio. > 1
+? Um quiz cobra uma pequena entrada. O que é isso? | Um quiz como os outros | *Um jogo com aposta :: Ali você pode perder mesmo sabendo muito. > 2
+? Quando fazer o primeiro resgate? | Quando juntar bastante | *Assim que a menor recompensa for possível :: Pouco e cedo mostra se funciona. > 4
+# De onde vêm as recompensas
+Um app de quiz grátis mostra vídeos e banners. As empresas pagam por eles, e uma parte vai para as recompensas. Por isso elas são pequenas. Se um app promete um salário por cinco perguntas, esse dinheiro tem de sair de algum lugar, e quase sempre sai de gente como você.
+# Quiz grátis ou quiz com entrada
+| | Quiz grátis | Quiz com entrada
+| O que você paga | Nada, nunca | Algo antes de cada rodada
+| De onde vêm os prêmios | Dos anúncios | Das entradas de quem perde
+| O que você pode perder | Um pouco de tempo | O seu dinheiro
+| A lei | Em geral sem problema | Restrito ou proibido em muitos lugares
+!! Taxa é taxa, mesmo que o app a chame de "reembolsável", "depósito" ou "bônus que volta". Deixe para lá.
+# Seis sinais para observar
+g O que isso indica? | Verdadeiro | Falso
+y O mínimo para uma recompensa está escrito antes de começar :: Quem não tem nada a esconder diz logo.
+n O saldo cresce rápido por dois dias e depois quase nada :: Querem que você fique porque "falta pouco".
+y Uma resposta errada não tira nada de você :: Em um quiz grátis você só junta, nunca fica devendo.
+n Você precisa convidar cinco pessoas antes de resgatar :: Então o preço são os seus amigos.
+y A empresa tem nome, um e-mail que responde e uma política de privacidade :: Você sabe a quem perguntar se algo der errado.
+n O app chega como arquivo de um grupo de conversa :: Ninguém verificou.
+# O teste que mostra em um dia
++ Jogue três rodadas e anote o que recebeu.
++ Procure a menor recompensa e calcule quantos dias você precisa.
++ Resgate assim que der, por menor que seja.
++ Apareceu uma taxa ou o mínimo subiu? Apague o app e conte isso em uma avaliação.
+# E o quiz do nosso app?
+O [Clinko](@clinko) também tem um quiz, então faça o mesmo teste com a gente. Uma rodada tem cinco perguntas de vinte segundos e custa {play} diamantes, que a roleta grátis dá. Errar não tira nada. Tudo sobre ele: [o Quiz do Clinko](@quiz). Para qualquer outro app há [dez verificações rápidas](@legit).
+Q Qual app de quiz é verdadeiro? :: Não damos nomes, porque um app pode mudar as regras de um dia para o outro. Olhe os seis sinais e as avaliações mais novas, não a lista de um vídeo.
+Q Por que recebo menos depois de alguns dias? :: Muitos apps são generosos no começo para você ficar. Em um de verdade, as regras continuam dizendo o mesmo do primeiro dia.
+Q Um app de quiz pode ler os meus SMS? :: Não tem motivo. É ali que chegam os códigos do banco. Diga não, e se ele não funcionar sem isso, remova.
+Q Dá para viver de apps de quiz? :: Não. É um passatempo com um pequeno extra. Quem promete mais quer algo de você.
+
+@ withdraw app-que-paga-na-hora 2026-12-30
+T App que paga na hora: o que é verdade e o que é armadilha
+H App que paga na hora: o que está por trás dessa promessa
+S "Na hora" costuma estar no anúncio e não nas regras. Apps sérios olham cada pedido antes, e isso leva dias. O que conta é um mínimo e um prazo por escrito.
+D Apps e jogos com saque na hora ou todo dia: por que os sérios precisam de alguns dias, quais quatro promessas são armadilha e o que olhar antes de começar.
+? Por que um app sério precisa de tempo? | Espera que você esqueça | *Verifica se não há trapaça :: Sem controle, os robôs levariam tudo. > 1
+? "Na hora, é só pagar a taxa de processamento." O que é isso? | Um serviço rápido | *A própria armadilha :: Depois de uma taxa vem a próxima. > 2
+? O que você olha antes de instalar? | O número de downloads | *O mínimo e o prazo :: Os dois têm de estar escritos em algum lugar. > 3
+# Por que leva alguns dias
++ Você envia o pedido e a quantia sai do saldo.
++ O app confere: uma pessoa, uma conta, nenhum robô, nenhum truque com o telefone.
++ A recompensa é encomendada e enviada.
++ Você recebe um aviso.
+Cada passo pode levar um dia ou mais, e em alguns dias ninguém trabalha. As empresas de anúncios também só pagam ao app semanas depois. Por isso uma ou duas semanas é normal, e não um mau sinal.
+# Quando "na hora" é armadilha
+= "Na hora, você só paga o processamento" :: A taxa é o negócio inteiro. Depois dela só vem a próxima taxa.
+= "Na hora a partir do nível 50" :: O nível cresce com você. Perto do 50 os passos ficam minúsculos.
+= "Saque diário, um valor fixo todo dia" :: Anúncios não rendem um valor fixo, então ninguém pode prometer um.
+= "Na hora para membros VIP" :: Você pagaria para receber o que já é seu.
+# Quatro coisas para olhar antes
+| O quê | Bom sinal | Cuidado
+| Mínimo | Está escrito e dá para alcançar | Você só vê quando chega perto
+| Prazo | "Até tantos dias" | "Na hora", ou nada
+| Taxa | Nenhuma | Qualquer uma, por menor que seja
+| Saldo antigo | Fica, ou há uma data | Some sem aviso
+# Para nada atrasar
+X Nome e dados estão escritos exatamente certos
+X Uma conta só, em um telefone só
+X A VPN está desligada
+X O primeiro pedido é pequeno
+X Guardei uma imagem do pedido com a data
+# Quanto tempo leva no nosso app
+No [Clinko](@clinko) um pedido leva em geral de {daysFrom} a {daysTo} dias úteis, em alguns casos até {daysMax}. Não é na hora, e por isso dizemos antes de você começar. O menor cartão é de {card} moedas no momento, não há taxa, e o que existe depende do seu país. Os passos estão aqui: [como resgatar](@redeem).
+Q Existe app que paga na hora de verdade? :: Alguns enviam cartões-presente pequenos em minutos quando já conhecem a conta. O primeiro pedido é verificado quase em todo lugar. Acredite nas regras escritas, não no anúncio.
+Q Meu pedido está pendente há uma semana. É golpe? :: Não necessariamente. Conte os dias úteis e compare com o prazo das regras. Se já passou, escreva ao suporte e diga o dia do pedido.
+Q Preciso pagar imposto para receber o saldo? :: Nunca ao app e nunca adiantado. Essa frase é um dos truques mais antigos que existem.
+Q E se o app pedir um código dos meus SMS? :: Pare aí. Ninguém precisa de um código para te enviar algo. Mais sobre isso: [verdadeiro ou golpe](@legit).
+
+@ a-levels arrow-puzzle-quantas-fases 2026-12-30
+T Quantas fases tem o Arrow Puzzle? Jogue a última aqui
+H Quantas fases tem o Arrow Puzzle, e qual é a última?
+S O nosso Arrow Puzzle tem 100 fases em dez mundos. A última é a fase 100, o castelo, com 71 setas. Você pode jogá-la aqui mesmo, nesta página.
+? Quantas fases existem? | 50 | *100 | Não acabam nunca :: Dez mundos com dez fases cada. > 1
+? Quantas setas estão livres no começo da última fase? | Nenhuma | *Três | Vinte :: Encontre-as, e o resto se abre passo a passo. > 2
+? Qual tabuleiro tem mais setas? | O último | *A fase 95, o escudo :: O castelo não é o tabuleiro mais cheio. > 3
+# Cem, e de qual jogo falamos
+Vários jogos se chamam Arrow Puzzle ou algo parecido, e alguns têm muito mais tabuleiros. Esta página é sobre o nosso: Arrow Puzzle da AKgroupz para Android. Ele tem 100 tabuleiros, cada um é um desenho feito de setas, e termina na fase 100.
+# Jogue a última fase aqui
+Este é o tabuleiro real da fase 100, o castelo: 71 setas, e três podem sair no começo. Aqui você não perde corações, então tente o tempo que quiser.
+% board 100 | Fase 100, o castelo
+# Os recordes entre as cem
+| Recorde | Fase | Quantos
+| Menos setas | 1, a gota | 7
+| Mais setas | 95, o escudo | 79
+| Caminho mais longo até esvaziar | 97, a torre | 33 rodadas
+| Só uma seta livre no começo | 49, 56, 57, 62, 65, 68, 75 | 7 fases
+| Todos os tabuleiros juntos | 1 a 100 | {allArrows} setas
+# Como chegar à última fase
++ Complete uma fase depois da outra. A próxima se abre quando a anterior termina.
++ Travou? Use uma dica. São três em cada fase.
++ Continua travado? O [guia de fases](/products/arrow-puzzle/levels) (em inglês) tem a solução dos 100 tabuleiros em desenhos.
+# E depois da fase 100?
+Você recebe o emblema do último mundo e {landGift} setas douradas. Depois volte às fases onde falta uma estrela: [estrelas e níveis](@a-stars). Cada fase repetida também dá setas douradas. Haverá mais tabuleiros quando muita gente tiver chegado ao castelo.
+Q Existe a fase 101? :: Ainda não. Por enquanto a fase 100 é o fim.
+Q Posso pular para a última fase no jogo? :: Não, lá as fases se abrem uma depois da outra. Nesta página você já pode jogá-la.
+Q A fase 100 é a mais difícil? :: Para muitos, não. Tabuleiros com uma única seta livre, como a fase 49, parecem mais difíceis. Ajuda para eles: [fases difíceis](@a-hard).
+Q Quanto tempo leva para as 100? :: Ainda não temos um número medido, porque o jogo está em testes. Os primeiros tabuleiros levam mais ou menos um minuto, os grandes bem mais.
 `;
 
 export const GENERAL_PT = `
@@ -603,7 +708,7 @@ Q Com quais jogos dá para ganhar alguma coisa? :: Roletas, raspadinhas, pergunt
 Q Existe jogo para ganhar dinheiro sem depositar nada? :: Sim, os apps de recompensas grátis não pedem depósito. Alguns trocam os pontos por vales ou outras recompensas a partir de um mínimo. Veja quais antes de começar. Se um jogo pede depósito antes do saque, saia.
 Q Qual jogo dá prêmios sem investir? :: Qualquer app de recompensas sério: são grátis e vivem de anúncios. Se pede depósito, não é um deles.
 Q Quanto dá para ganhar jogando? :: Pouco, e depende do país, dos anúncios e do tempo. Desconfie de quem diz um valor por dia.
-Q Existe jogo que paga na hora? :: As moedas caem na hora. Resgatar demora mais em quase todos os apps, porque antes se verifica se não houve trapaça.
+Q Existe jogo que paga na hora? :: As moedas caem na hora. Resgatar demora mais em quase todos os apps, porque antes se verifica se não houve trapaça. A verdade sobre [app que paga na hora](@withdraw).
 
 @ no-investment app-para-ganhar-dinheiro-sem-investir
 T App para ganhar dinheiro sem investir: o que funciona em 2027

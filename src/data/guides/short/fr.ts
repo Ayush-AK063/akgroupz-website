@@ -529,7 +529,7 @@ Réussissez un niveau et le suivant s'ouvre. Après le dixième niveau d'un mond
 + Regardez la solution : le [guide des niveaux](/products/arrow-puzzle/levels) (en anglais) montre l'ordre des 100 plateaux en dessin.
 Q Peut-on sauter un niveau ? :: Non, mais chacun a une solution, et elles sont sur notre site.
 Q Peut-on revenir dans un monde précédent ? :: Oui, à tout moment, et chaque niveau réussi rapporte à nouveau des flèches dorées.
-Q Y aura-t-il d'autres mondes ? :: Nous commençons avec 100 niveaux. D'autres viendront quand beaucoup auront atteint le château.
+Q Y aura-t-il d'autres mondes ? :: Nous commençons avec 100 niveaux. D'autres viendront quand beaucoup auront atteint le château. Vous pouvez déjà essayer le [dernier niveau](@a-levels).
 
 @ a-hard arrow-puzzle-niveaux-difficiles
 T Niveaux difficiles d'Arrow Puzzle : vider un plateau plein
@@ -557,6 +557,111 @@ Sur 41 flèches, une seule peut partir au début. Ensuite, le plateau s'ouvre pe
 Q Y a-t-il un niveau sans solution ? :: Non. Chaque plateau a été vérifié, et une flèche qui part ne peut que faciliter les choses.
 Q Ces conseils valent-ils pour d'autres jeux de flèches ? :: Oui, pour tous ceux qui ont la même règle. À lire aussi : [sept astuces pour jeux de flèches](@arrows).
 Q Quel est le niveau le plus difficile ? :: Le plus grand a 79 flèches. Beaucoup trouvent plus durs ceux où une seule est libre, comme le 49 ou le 68.
+
+@ quiz-legit quiz-pour-gagner-de-l-argent 2026-12-30
+T Quiz pour gagner de l'argent : vraie appli ou arnaque ?
+H Les quiz pour gagner de l'argent : lesquels sont vrais, lesquels non ?
+S Il y a les deux. Un vrai quiz est gratuit, vit de la publicité et annonce son minimum dès le début. Un faux demande un droit d'entrée ou recule la ligne d'arrivée.
+D Une appli de quiz pour gagner de l'argent est-elle fiable ? Qui paie les récompenses, ce que veut dire un droit d'entrée, six signes et un test d'une journée.
+? Qui paie les récompenses dans un vrai quiz gratuit ? | Les joueurs qui perdent | *Les entreprises qui font de la publicité :: C'est pourquoi une vidéo passe souvent avant le gain. > 1
+? Un quiz demande un petit droit d'entrée. Qu'est-ce alors ? | Un quiz comme les autres | *Un jeu avec mise :: On peut y perdre même en sachant beaucoup. > 2
+? Quand échanger pour la première fois ? | Quand on a beaucoup récolté | *Dès que la plus petite récompense est possible :: Peu et tôt montre si cela marche. > 4
+# D'où viennent les récompenses
+Une appli de quiz gratuite vous montre des vidéos et des bannières. Des entreprises paient pour cela, et une partie va aux récompenses. Elles sont donc petites. Si une appli promet un salaire pour cinq questions, cet argent doit bien venir de quelque part, et le plus souvent de gens comme vous.
+# Quiz gratuit ou quiz payant
+| | Quiz gratuit | Quiz avec droit d'entrée
+| Ce que vous payez | Rien, jamais | Quelque chose avant chaque partie
+| D'où viennent les gains | De la publicité | Des mises de ceux qui perdent
+| Ce que vous pouvez perdre | Un peu de temps | Votre argent
+| La loi | En général sans problème | Limité ou interdit en bien des endroits
+!! Des frais restent des frais, même si l'appli les appelle « remboursables », « dépôt » ou « bonus rendu ». Laissez-la.
+# Six signes à regarder
+g Qu'est-ce que cela indique ? | Vrai | Faux
+y Le minimum pour une récompense est écrit avant de commencer :: Qui n'a rien à cacher le dit tôt.
+n Le solde grandit vite pendant deux jours, puis presque plus :: On veut que vous restiez parce que vous y êtes « presque ».
+y Une mauvaise réponse ne vous enlève rien :: Dans un quiz gratuit, on récolte, on ne doit jamais rien.
+n Il faut inviter cinq personnes avant de pouvoir échanger :: Le prix, ce sont alors vos amis.
+y L'entreprise a un nom, une adresse qui répond et une politique de confidentialité :: Vous savez à qui parler en cas de problème.
+n L'appli arrive sous forme de fichier depuis un groupe :: Personne ne l'a vérifiée.
+# Le test qui le montre en une journée
++ Jouez trois parties et notez ce que vous avez reçu.
++ Cherchez la plus petite récompense et calculez le nombre de jours qu'il vous faut.
++ Échangez dès que possible, même si c'est peu.
++ Des frais apparaissent ou le minimum a bougé ? Supprimez l'appli et dites-le dans un avis.
+# Et le quiz de notre appli ?
+[Clinko](@clinko) a aussi un quiz, alors faites-nous passer le même test. Une partie compte cinq questions de vingt secondes et coûte {play} diamants, que la roue gratuite vous donne. Une erreur ne vous enlève rien. Tout est ici : [le Quiz de Clinko](@quiz). Pour toutes les autres applis, il y a [dix vérifications rapides](@legit).
+Q Quelle appli de quiz est vraie ? :: Nous ne donnons pas de noms, car une appli peut changer ses règles du jour au lendemain. Fiez-vous aux six signes et aux avis les plus récents, pas à la liste d'une vidéo.
+Q Pourquoi est-ce que je reçois moins après quelques jours ? :: Beaucoup d'applis sont généreuses au début pour que vous restiez. Dans une vraie, les règles disent toujours la même chose qu'au premier jour.
+Q Une appli de quiz peut-elle lire mes SMS ? :: Elle n'a aucune raison de le faire. Les codes de votre banque y arrivent. Refusez, et si elle ne marche pas sans cela, supprimez-la.
+Q Peut-on vivre des applis de quiz ? :: Non. C'est un passe-temps avec un petit plus. Qui promet davantage attend quelque chose de vous.
+
+@ withdraw jeux-argent-retrait-immediat 2026-12-30
+T Jeux pour gagner de l'argent avec retrait immédiat : vrai ?
+H « Retrait immédiat » : ce qu'il y a vraiment derrière cette promesse
+S « Immédiat » figure surtout dans la publicité, pas dans les règles. Une appli sérieuse regarde d'abord chaque demande, et cela prend des jours. Cherchez un minimum et un délai écrits.
+D Applis et jeux avec retrait immédiat ou quotidien : pourquoi les sérieux ont besoin de quelques jours, quatre promesses qui sont un piège, et quoi vérifier avant.
+? Pourquoi une appli sérieuse a-t-elle besoin de temps ? | Elle espère que vous oublierez | *Elle vérifie qu'il n'y a pas de triche :: Sans contrôle, les robots prendraient tout. > 1
+? « Immédiat, il suffit de payer les frais de dossier. » Qu'est-ce que c'est ? | Un service rapide | *Le piège lui-même :: Après les premiers frais viennent les suivants. > 2
+? Que regardez-vous avant d'installer ? | Le nombre de téléchargements | *Le minimum et le délai :: Les deux doivent être écrits quelque part. > 3
+# Pourquoi cela prend quelques jours
++ Vous envoyez la demande et le montant quitte votre solde.
++ L'appli la regarde : une personne, un compte, pas de robot, pas de téléphone trafiqué.
++ La récompense est commandée et envoyée.
++ Vous recevez un message.
+Chaque étape peut prendre un jour ou plus, et certains jours personne ne travaille. Les régies publicitaires ne paient l'appli que des semaines plus tard. Une ou deux semaines, c'est donc normal et pas un mauvais signe.
+# Quand « immédiat » est un piège
+= « Immédiat, vous payez seulement les frais » :: Les frais sont tout le commerce. Ensuite ne viennent que d'autres frais.
+= « Immédiat à partir du niveau 50 » :: Le niveau grandit avec vous. Juste avant 50, les pas deviennent minuscules.
+= « Retrait quotidien, une somme fixe chaque jour » :: La publicité ne rapporte pas une somme fixe, personne ne peut donc la promettre.
+= « Immédiat pour les membres VIP » :: Vous paieriez pour recevoir ce qui est déjà à vous.
+# Quatre choses à vérifier avant
+| Quoi | Bon signe | Attention
+| Minimum | Il est écrit, et on peut l'atteindre | On ne le voit qu'en approchant
+| Délai | « Jusqu'à tant de jours » | « Immédiat », ou rien du tout
+| Frais | Aucuns | Tous, même petits
+| Ancien solde | Il reste, ou une date est donnée | Il disparaît sans un mot
+# Pour que rien ne bloque
+X Le nom et les données sont écrits sans faute
+X Un seul compte, sur un seul téléphone
+X Le VPN est coupé
+X La première demande est petite
+X J'ai gardé une image de la demande avec la date
+# Combien de temps dans notre appli
+Dans [Clinko](@clinko), une demande prend en général {daysFrom} à {daysTo} jours ouvrés, dans certains cas jusqu'à {daysMax}. Ce n'est pas immédiat, et c'est pourquoi nous le disons avant que vous commenciez. La plus petite carte est à {card} pièces en ce moment, il n'y a pas de frais, et le choix dépend de votre pays. Les étapes sont ici : [comment échanger](@redeem).
+Q Existe-t-il des applis avec un vrai retrait immédiat ? :: Certaines envoient de petites cartes cadeaux en quelques minutes quand elles connaissent le compte. La première demande est vérifiée presque partout. Croyez les règles écrites, pas la publicité.
+Q Ma demande attend depuis une semaine. Est-ce une arnaque ? :: Pas forcément. Comptez les jours ouvrés et comparez avec le délai des règles. S'il est dépassé, écrivez à l'assistance en donnant la date de la demande.
+Q Dois-je payer une taxe pour recevoir mon solde ? :: Jamais à l'appli et jamais d'avance. Cette phrase est l'une des plus vieilles ruses qui soient.
+Q Et si l'appli veut un code reçu par SMS ? :: Arrêtez là. Personne n'a besoin d'un code pour vous envoyer quelque chose. Plus de détails : [vraie ou arnaque](@legit).
+
+@ a-levels arrow-puzzle-combien-de-niveaux 2026-12-30
+T Combien de niveaux dans Arrow Puzzle ? Jouez le dernier ici
+H Combien de niveaux compte Arrow Puzzle, et quel est le dernier ?
+S Notre Arrow Puzzle compte 100 niveaux dans dix mondes. Le dernier est le niveau 100, le château, avec 71 flèches. Vous pouvez y jouer ici, sur cette page.
+? Combien y a-t-il de niveaux ? | 50 | *100 | Ils ne finissent jamais :: Dix mondes de dix niveaux chacun. > 1
+? Combien de flèches sont libres au début du dernier niveau ? | Aucune | *Trois | Vingt :: Trouvez-les, et le reste s'ouvre pas à pas. > 2
+? Quel plateau a le plus de flèches ? | Le dernier | *Le niveau 95, le bouclier :: Le château n'est pas le plateau le plus rempli. > 3
+# Cent, et de quel jeu il s'agit
+Plusieurs jeux s'appellent Arrow Puzzle ou presque, et certains ont bien plus de plateaux. Cette page parle du nôtre : Arrow Puzzle d'AKgroupz pour Android. Il a 100 plateaux, chacun est une image faite de flèches, et il se termine au niveau 100.
+# Jouez le dernier niveau ici
+Voici le vrai plateau du niveau 100, le château : 71 flèches, dont trois peuvent partir au début. Ici, pas de cœurs à perdre, essayez donc aussi longtemps que vous voulez.
+% board 100 | Niveau 100, le château
+# Les records parmi les cent
+| Record | Niveau | Combien
+| Le moins de flèches | 1, la goutte | 7
+| Le plus de flèches | 95, le bouclier | 79
+| Le plus long chemin jusqu'au plateau vide | 97, la tour | 33 tours
+| Une seule flèche libre au départ | 49, 56, 57, 62, 65, 68, 75 | 7 niveaux
+| Tous les plateaux ensemble | 1 à 100 | {allArrows} flèches
+# Comment arriver au dernier niveau
++ Réussissez un niveau après l'autre. Le suivant s'ouvre quand le précédent est fini.
++ Bloqué ? Prenez un indice. Il y en a trois par niveau.
++ Toujours bloqué ? Le [guide des niveaux](/products/arrow-puzzle/levels) (en anglais) montre la solution des 100 plateaux en dessin.
+# Et après le niveau 100 ?
+Vous recevez le badge du dernier monde et {landGift} flèches dorées. Retournez ensuite aux niveaux où il manque une étoile : [étoiles et rangs](@a-stars). Chaque niveau refait rapporte aussi des flèches dorées. D'autres plateaux viendront quand beaucoup auront atteint le château.
+Q Y a-t-il un niveau 101 ? :: Pas encore. Pour l'instant, le niveau 100 est la fin.
+Q Peut-on aller directement au dernier niveau dans le jeu ? :: Non, là-bas les niveaux s'ouvrent l'un après l'autre. Sur cette page, vous pouvez y jouer tout de suite.
+Q Le niveau 100 est-il le plus difficile ? :: Pour beaucoup, non. Les plateaux avec une seule flèche libre, comme le niveau 49, paraissent plus durs. De l'aide ici : [les niveaux difficiles](@a-hard).
+Q Combien de temps faut-il pour les 100 ? :: Nous n'avons pas encore de chiffre mesuré, car le jeu est en test. Les premiers plateaux prennent environ une minute, les grands nettement plus.
 `;
 
 export const GENERAL_FR = `
@@ -603,7 +708,7 @@ Q Avec quels jeux peut-on gagner quelque chose ? :: Roues, cartes à gratter, qu
 Q Y a-t-il des jeux pour gagner de l'argent sans dépôt ? :: Oui, les applis à récompenses gratuites ne demandent aucun dépôt. Certaines échangent les points contre des bons ou d'autres récompenses à partir d'un minimum. Regardez lesquelles avant de commencer. Si un jeu demande un dépôt pour pouvoir retirer, laissez-le.
 Q Quel jeu donne des gains sans investir ? :: Toute appli à récompenses sérieuse : elles sont gratuites et vivent de la publicité. Si l'une demande un dépôt, elle n'en fait pas partie.
 Q Combien peut-on gagner en jouant ? :: Peu, et cela dépend du pays, des publicités et du temps. Méfiez-vous de qui annonce une somme par jour.
-Q Y a-t-il des jeux qui paient tout de suite ? :: Les pièces arrivent aussitôt. L'échange prend plus de temps presque partout, car on vérifie d'abord qu'il n'y a pas eu de triche.
+Q Y a-t-il des jeux qui paient tout de suite ? :: Les pièces arrivent aussitôt. L'échange prend plus de temps presque partout, car on vérifie d'abord qu'il n'y a pas eu de triche. La vérité sur le [retrait immédiat](@withdraw).
 
 @ no-investment applications-pour-gagner-de-l-argent-sans-investir
 T Gagner de l'argent sans investir : les applis qui marchent

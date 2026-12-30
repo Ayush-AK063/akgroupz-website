@@ -12,5 +12,5 @@ export const NUM: Record<string, number> = {
   // Redeeming
   card: 2000, daysFrom: 7, daysTo: 14, daysMax: 30,
   // Arrow Puzzle
-  xpLevel: 20, xpArrow: 2, xpStar: 10, landGift: 10, board3d: 20,
+  xpLevel: 20, xpArrow: 2, xpStar: 10, landGift: 10, board3d: 20, allArrows: 4536,
 };

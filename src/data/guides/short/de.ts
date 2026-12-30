@@ -529,7 +529,7 @@ Schaff ein Level, und das nächste öffnet sich. Nach dem zehnten Level einer We
 + Schau dir die Lösung an: Der [Level-Ratgeber](/products/arrow-puzzle/levels) (auf Englisch) zeigt für alle 100 Felder die Reihenfolge als Zeichnung.
 Q Kann ich ein Level überspringen? :: Nein, aber jedes ist lösbar, und die Lösungen stehen auf unserer Website.
 Q Kann ich in eine frühere Welt zurück? :: Ja, jederzeit, und jedes geschaffte Level bringt wieder goldene Pfeile.
-Q Kommen noch mehr Welten? :: Wir beginnen mit 100 Leveln. Mehr gibt es, wenn viele das Schloss erreicht haben.
+Q Kommen noch mehr Welten? :: Wir beginnen mit 100 Leveln. Mehr gibt es, wenn viele das Schloss erreicht haben. Das [letzte Level](@a-levels) kannst du schon ausprobieren.
 
 @ a-hard arrow-puzzle-schwere-level
 T Schwere Level in Arrow Puzzle: ein volles Feld lösen
@@ -557,6 +557,111 @@ Von 41 Pfeilen kann am Anfang nur einer gehen. Danach öffnet sich das Feld Stü
 Q Gibt es ein Level ohne Lösung? :: Nein. Jedes Feld ist geprüft, und ein Pfeil, der geht, macht es nur leichter.
 Q Helfen die Tipps auch in anderen Pfeilspielen? :: Ja, in allen mit derselben Regel. Mehr in [sieben Tipps für Pfeil-Puzzles](@arrows).
 Q Welches Level ist das schwerste? :: Das größte hat 79 Pfeile. Viele finden die mit einem einzigen freien Pfeil schwerer, etwa 49 oder 68.
+
+@ quiz-legit quiz-app-geld-verdienen 2026-12-30
+T Mit Quiz-Apps Geld verdienen: echt oder Betrug?
+H Mit Quiz-Apps Geld verdienen: Welche sind echt, welche nicht?
+S Es gibt beides. Eine echte ist kostenlos, lebt von Werbung und nennt ihr Minimum von Anfang an. Eine falsche will Eintritt oder verschiebt das Ziel, wenn du nah dran bist.
+D Sind Quiz-Apps zum Geldverdienen seriös? Wer die Prämien bezahlt, was ein Eintritt bedeutet, sechs Zeichen und ein Test, der es an einem Tag zeigt.
+? Wer bezahlt die Prämien in einer echten kostenlosen Quiz-App? | Die Spieler, die verlieren | *Firmen, die dort werben :: Darum läuft vor dem Gewinn oft ein Video. > 1
+? Ein Quiz will einen kleinen Eintritt. Was ist es dann? | Ein Quiz wie jedes andere | *Ein Spiel um Einsatz :: Da kannst du verlieren, auch wenn du viel weißt. > 2
+? Wann löst du am besten zum ersten Mal ein? | Wenn viel zusammengekommen ist | *Sobald die kleinste Prämie möglich ist :: Klein und früh zeigt, ob es klappt. > 4
+# Woher die Prämien kommen
+Eine kostenlose Quiz-App zeigt dir Videos und Banner. Firmen bezahlen dafür, und ein Teil davon geht in die Prämien. Darum sind sie klein. Verspricht eine App einen Lohn für fünf Fragen, muss dieses Geld irgendwoher kommen, und meistens kommt es von Leuten wie dir.
+# Kostenloses Quiz oder Quiz mit Eintritt
+| | Kostenloses Quiz | Quiz mit Eintritt
+| Was du zahlst | Nichts, nie | Etwas vor jeder Runde
+| Woher die Gewinne kommen | Aus der Werbung | Aus dem Einsatz derer, die verlieren
+| Was du verlieren kannst | Etwas Zeit | Dein Geld
+| Das Gesetz | Meist kein Problem | Vielerorts beschränkt oder verboten
+!! Eine Gebühr bleibt eine Gebühr, auch wenn sie "erstattbar", "Einzahlung" oder "Bonus, den du zurückbekommst" heißt. Lass es.
+# Sechs Zeichen, auf die du achtest
+g Wofür spricht das? | Echt | Falsch
+y Das Minimum für eine Prämie steht da, bevor du anfängst :: Wer nichts zu verbergen hat, sagt es früh.
+n Das Guthaben wächst zwei Tage schnell und dann kaum noch :: Du sollst bleiben, weil du "fast da" bist.
+y Eine falsche Antwort nimmt dir nichts weg :: Im kostenlosen Quiz kannst du nur sammeln, nie etwas schulden.
+n Du musst fünf Leute einladen, bevor du einlösen darfst :: Dann sind deine Freunde der Preis.
+y Die Firma hat einen Namen, eine Adresse, die antwortet, und eine Datenschutzerklärung :: Du weißt, wen du fragen kannst, wenn etwas schiefgeht.
+n Die App kommt als Datei aus einer Chatgruppe :: Die hat niemand geprüft.
+# Der Test, der es an einem Tag zeigt
++ Spiel drei Runden und schreib auf, was du dafür bekommen hast.
++ Such die kleinste Prämie und rechne aus, wie viele Tage du dafür brauchst.
++ Lös ein, sobald es geht, egal wie klein.
++ Eine Gebühr taucht auf, oder das Minimum ist gestiegen? Lösch die App und schreib es in eine Bewertung.
+# Und das Quiz in unserer App?
+[Clinko](@clinko) hat auch ein Quiz, also teste uns genauso. Eine Runde hat fünf Fragen mit je zwanzig Sekunden und kostet {play} Diamanten, die dir das kostenlose Glücksrad gibt. Eine falsche Antwort nimmt dir nichts weg. Alles dazu: [das Quiz in Clinko](@quiz). Für alle anderen Apps gibt es [zehn schnelle Checks](@legit).
+Q Welche Quiz-App ist echt? :: Wir nennen keine Namen, weil eine App ihre Regeln über Nacht ändern kann. Geh nach den sechs Zeichen und den neuesten Bewertungen, nicht nach der Liste in einem Video.
+Q Warum bekomme ich nach ein paar Tagen weniger? :: Viele Apps sind am Anfang großzügig, damit du bleibst. In einer echten steht in den Regeln noch dasselbe wie am ersten Tag.
+Q Darf eine Quiz-App meine SMS lesen? :: Dafür gibt es keinen Grund. Dort kommen die Codes deiner Bank an. Sag nein, und wenn sie ohne das nicht läuft, lösch sie.
+Q Kann man von Quiz-Apps leben? :: Nein. Sie sind ein Zeitvertreib mit einem kleinen Extra. Wer mehr verspricht, will etwas von dir.
+
+@ withdraw geld-verdienen-app-sofort-auszahlung 2026-12-30
+T Geld-verdienen-App mit Sofort-Auszahlung: Was stimmt daran?
+H "Sofort-Auszahlung" in Apps: was wirklich dahintersteckt
+S "Sofort" steht meist in der Werbung und nicht in den Regeln. Seriöse Apps schauen sich Anträge erst an, und das dauert Tage. Was zählt, sind Minimum und Dauer schwarz auf weiß.
+D Apps mit sofortiger oder täglicher Auszahlung: warum seriöse ein paar Tage brauchen, welche vier Versprechen eine Falle sind und was du vorher nachschaust.
+? Warum braucht eine echte App Zeit für einen Antrag? | Sie hofft, dass du ihn vergisst | *Sie prüft auf Betrug :: Ohne Prüfung würden Roboter alles abräumen. > 1
+? "Sofort, zahl nur die Bearbeitungsgebühr." Was ist das? | Schneller Service | *Die Falle selbst :: Nach der Gebühr kommt die nächste. > 2
+? Was schaust du vor dem Installieren nach? | Die Zahl der Downloads | *Das Minimum und die Dauer :: Beides muss irgendwo stehen. > 3
+# Warum es ein paar Tage dauert
++ Du schickst einen Antrag, und der Betrag geht vom Guthaben ab.
++ Die App schaut ihn an: ein Mensch, ein Konto, kein Roboter, kein manipuliertes Handy.
++ Die Prämie wird bestellt und verschickt.
++ Du bekommst eine Nachricht.
+Jeder Schritt kann einen Tag oder länger dauern, und an manchen Tagen arbeitet niemand. Auch die Werbefirmen bezahlen die App erst Wochen später. Ein bis zwei Wochen sind also normal und kein schlechtes Zeichen.
+# Wann "sofort" eine Falle ist
+= "Sofort, du zahlst nur die Bearbeitung" :: Die Gebühr ist das ganze Geschäft. Danach kommt nur die nächste.
+= "Sofort ab Level 50" :: Das Level wächst mit dir. Kurz vor 50 werden die Schritte winzig.
+= "Tägliche Auszahlung, jeden Tag ein fester Betrag" :: Werbung bringt keinen festen Betrag, also kann ihn auch niemand versprechen.
+= "Sofort für VIP-Mitglieder" :: Du würdest zahlen, um zu bekommen, was dir schon gehört.
+# Vier Dinge, die du vorher nachschaust
+| Was | Gutes Zeichen | Vorsicht
+| Minimum | Es steht da, und du kannst es erreichen | Du siehst es erst, wenn du nah dran bist
+| Dauer | "Bis zu so vielen Tagen" | "Sofort", oder gar nichts
+| Gebühr | Keine | Jede, auch eine kleine
+| Altes Guthaben | Es bleibt, oder ein Datum ist genannt | Es verschwindet ohne ein Wort
+# Damit nichts hängen bleibt
+X Name und Daten sind genau richtig geschrieben
+X Nur ein Konto, auf einem Handy
+X Das VPN ist aus
+X Der erste Antrag ist ein kleiner
+X Ein Bild vom Antrag mit Datum ist gespeichert
+# Wie lange es in unserer App dauert
+In [Clinko](@clinko) dauert ein Antrag meist {daysFrom} bis {daysTo} Werktage, in einzelnen Fällen bis zu {daysMax}. Das ist nicht sofort, und darum sagen wir es, bevor du anfängst. Die kleinste Karte hat im Moment {card} Münzen, eine Gebühr gibt es nicht, und was offen ist, hängt von deinem Land ab. Die Schritte stehen hier: [so löst du ein](@redeem).
+Q Gibt es Apps mit echter Sofort-Auszahlung? :: Manche schicken kleine Geschenkkarten in Minuten, wenn sie ein Konto schon kennen. Der erste Antrag wird fast überall geprüft. Glaub den Regeln, nicht der Werbung.
+Q Mein Antrag hängt seit einer Woche. Ist das Betrug? :: Nicht unbedingt. Zähl die Werktage und vergleich sie mit der Dauer in den Regeln. Ist sie vorbei, schreib dem Support und nenn den Tag des Antrags.
+Q Muss ich Steuern zahlen, um mein Guthaben zu bekommen? :: Nie an die App und nie im Voraus. Dieser Satz ist einer der ältesten Tricks überhaupt.
+Q Was, wenn die App einen Code aus meinen SMS will? :: Hör auf. Niemand braucht einen Code, um dir etwas zu schicken. Mehr dazu: [seriös oder Betrug](@legit).
+
+@ a-levels arrow-puzzle-wie-viele-level 2026-12-30
+T Wie viele Level hat Arrow Puzzle? Spiel das letzte gleich hier
+H Wie viele Level hat Arrow Puzzle, und welches ist das letzte?
+S Unser Arrow Puzzle hat 100 Level in zehn Welten. Das letzte ist Level 100, das Schloss, mit 71 Pfeilen. Du kannst es gleich hier auf dieser Seite spielen.
+? Wie viele Level gibt es? | 50 | *100 | Sie hören nie auf :: Zehn Welten mit je zehn Leveln. > 1
+? Wie viele Pfeile sind am Anfang des letzten Levels frei? | Keiner | *Drei | Zwanzig :: Finde sie, und der Rest öffnet sich Schritt für Schritt. > 2
+? Welches Feld hat die meisten Pfeile? | Das letzte | *Level 95, der Schild :: Das Schloss ist nicht das vollste Feld. > 3
+# Hundert, und welches Spiel wir meinen
+Mehrere Spiele heißen Arrow Puzzle oder so ähnlich, und manche haben viel mehr Felder. Auf dieser Seite geht es um unseres: Arrow Puzzle von AKgroupz für Android. Es hat 100 Felder, jedes ist ein Bild aus Pfeilen, und endet mit Level 100.
+# Spiel das letzte Level hier
+Das ist das echte Feld von Level 100, dem Schloss: 71 Pfeile, und drei davon können am Anfang gehen. Hier verlierst du keine Herzen, also probier, so lange du willst.
+% board 100 | Level 100, das Schloss
+# Die Rekorde unter den hundert
+| Rekord | Level | Wie viele
+| Wenigste Pfeile | 1, der Tropfen | 7
+| Meiste Pfeile | 95, der Schild | 79
+| Längster Weg bis zum leeren Feld | 97, der Turm | 33 Runden
+| Nur ein freier Pfeil am Anfang | 49, 56, 57, 62, 65, 68, 75 | 7 Level
+| Alle Felder zusammen | 1 bis 100 | {allArrows} Pfeile
+# So kommst du zum letzten Level
++ Schaff ein Level nach dem anderen. Das nächste öffnet sich, wenn das vorige fertig ist.
++ Hängst du fest? Nimm einen Hinweis. In jedem Level gibt es drei.
++ Immer noch? Der [Level-Ratgeber](/products/arrow-puzzle/levels) (auf Englisch) hat die Lösung für alle 100 Felder als Zeichnung.
+# Und nach Level 100?
+Du bekommst das Abzeichen der letzten Welt und {landGift} goldene Pfeile. Danach geh zurück zu den Leveln, wo noch ein Stern fehlt: [Sterne und Ränge](@a-stars). Jedes Level, das du noch einmal schaffst, bringt auch goldene Pfeile. Neue Felder kommen, wenn viele das Schloss erreicht haben.
+Q Gibt es ein Level 101? :: Noch nicht. Im Moment ist bei Level 100 Schluss.
+Q Kann ich im Spiel zum letzten Level springen? :: Nein, dort öffnen sich die Level eins nach dem anderen. Auf dieser Seite kannst du es sofort spielen.
+Q Ist Level 100 das schwerste? :: Für viele nicht. Felder mit nur einem freien Pfeil, etwa Level 49, fühlen sich schwerer an. Hilfe dafür: [schwere Level](@a-hard).
+Q Wie lange braucht man für alle 100? :: Eine gemessene Zahl haben wir noch nicht, weil das Spiel gerade getestet wird. Die ersten Felder dauern etwa eine Minute, die großen deutlich länger.
 `;
 
 export const GENERAL_DE = `
@@ -603,7 +708,7 @@ Q Mit welchen Spielen kann ich etwas verdienen? :: Mit Glücksrädern, Rubbellos
 Q Gibt es Spiele zum Geldverdienen ohne Einzahlung? :: Ja, kostenlose Prämien-Apps wollen keine Einzahlung. Manche tauschen Punkte ab einem Minimum gegen Gutscheine oder andere Prämien. Schau vorher nach, gegen welche. Verlangt ein Spiel vor der Auszahlung eine Einzahlung, lass es.
 Q Welches Spiel gibt Prämien ohne Einsatz? :: Jede seriöse Prämien-App: Sie sind kostenlos und leben von Werbung. Will eine eine Einzahlung, gehört sie nicht dazu.
 Q Wie viel kann man mit Spielen verdienen? :: Wenig, und es hängt von Land, Werbung und Zeit ab. Misstraue jedem, der einen Betrag pro Tag nennt.
-Q Gibt es Spiele, die sofort auszahlen? :: Münzen kommen sofort. Das Einlösen dauert fast überall länger, weil vorher geprüft wird, ob alles fair war.
+Q Gibt es Spiele, die sofort auszahlen? :: Münzen kommen sofort. Das Einlösen dauert fast überall länger, weil vorher geprüft wird, ob alles fair war. Was an der [Sofort-Auszahlung](@withdraw) stimmt.
 
 @ no-investment apps-geld-verdienen-ohne-einsatz
 T Apps zum Geldverdienen ohne Einsatz: was 2027 klappt
@@ -671,7 +776,7 @@ Will sie Geld, einen Code aus einer SMS oder deinen Bildschirm sehen? Dann ist s
 # Und unsere App?
 [Clinko](@clinko) gehört uns, also glaub uns nicht, sondern prüf es nach. Sie ist bei Google Play, die Firma heißt AKgroupz, man kann nichts bezahlen, und das Konto lässt sich in der App löschen. Mach mit ihr denselben Test.
 Q Ist diese App echt? :: Prüf zuerst drei Dinge: Sie kostet nichts, sie kommt aus einem offiziellen Store, und wer sie gemacht hat, hat einen Namen und eine E-Mail-Adresse. Fehlt eins davon, lass sie.
-Q Sind Quiz-Apps zum Geldverdienen echt oder Betrug? :: Es gibt beides. Eine echte ist kostenlos, zeigt Werbung und nennt ihr Minimum von Anfang an. Eine falsche verlangt eine Gebühr oder erhöht das Minimum, kurz bevor du es erreichst.
+Q Sind Quiz-Apps zum Geldverdienen echt oder Betrug? :: Es gibt beides. Eine echte ist kostenlos, zeigt Werbung und nennt ihr Minimum von Anfang an. Eine falsche verlangt eine Gebühr oder erhöht das Minimum, kurz bevor du es erreichst. Sechs Zeichen: [Quiz-Apps im Check](@quiz-legit).
 Q Ist eine App bei Google Play immer sicher? :: Nein, aber viel sicherer als eine Datei aus einem Chat. Mach auch die anderen Checks.
 Q Warum haben seriöse Apps so viel Werbung? :: Weil sie die Prämien bezahlt. Das nervt, ist aber kein Betrug.
 Q Bekomme ich mein Geld zurück? :: Manchmal, wenn du schnell bist. Deine Bank ist die erste Adresse. Wer es gegen eine Gebühr zurückholen will, ist die nächste Falle.

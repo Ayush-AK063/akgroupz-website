@@ -16,7 +16,7 @@ The source of **[www.akgroupz.in](https://www.akgroupz.in)**: the home of AKgrou
 - [A product page that loads four times faster on phones](https://www.akgroupz.in/blog/faster-product-page-on-phones)
 - [A smooth mobile game on ordinary phones](https://www.akgroupz.in/blog/smooth-mobile-game-on-ordinary-phones)
 
-**[The guides](https://www.akgroupz.in/guides)** answer questions about rewards apps and arrow puzzles, the same 26 in eight languages: [English](https://www.akgroupz.in/guides), [हिन्दी](https://www.akgroupz.in/hi/guides), [Español](https://www.akgroupz.in/es/guides), [Português](https://www.akgroupz.in/pt/guides), [Français](https://www.akgroupz.in/fr/guides), [Deutsch](https://www.akgroupz.in/de/guides), [العربية](https://www.akgroupz.in/ar/guides), [Bahasa Indonesia](https://www.akgroupz.in/id/guides).
+**[The guides](https://www.akgroupz.in/guides)** answer questions about rewards apps and arrow puzzles, the same 29 in eight languages: [English](https://www.akgroupz.in/guides), [हिन्दी](https://www.akgroupz.in/hi/guides), [Español](https://www.akgroupz.in/es/guides), [Português](https://www.akgroupz.in/pt/guides), [Français](https://www.akgroupz.in/fr/guides), [Deutsch](https://www.akgroupz.in/de/guides), [العربية](https://www.akgroupz.in/ar/guides), [Bahasa Indonesia](https://www.akgroupz.in/id/guides).
 
 ## How it is made
 

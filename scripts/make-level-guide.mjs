@@ -8,7 +8,7 @@ const STEP = [[0, -1], [1, 0], [0, 1], [-1, 0]];
 const COLOURS = ["#ffc52f", "#3fb2ff", "#ff6f8f", "#54d98c", "#b48cff", "#ff9a4d"];
 const CELL = 30, EDGE = 26, dir = "public/arrow-puzzle/levels";
 mkdirSync(dir, { recursive: true });
-const PLAYED = [1, 2, 49], boards = {};
+const PLAYED = [1, 2, 49, 100], boards = {};
 
 const facts = LEVELS.map((_, i) => {
   const n = i + 1, { name, w, h, own, arrows } = makeLevel(n), left = new Set(arrows.keys()), order = [];

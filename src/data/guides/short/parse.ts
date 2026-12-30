@@ -3,7 +3,7 @@ import { NUM } from "./numbers";
 
 /* Reads the short guides. Every language is one text with one line for each thing, in the same order as in English, so a translation never touches the build of a page:
 
-   @group slug           a new guide
+   @group slug day       a new guide; without a day it is from 2026-12-29
    T, H, S               title in search results, heading, the answer in short (up to 160 signs)
    D                     description in search results, only where it should say something else than S
    ? q | *right | wrong :: why > 2      a question beside the heading, explained in chapter 2
@@ -25,14 +25,14 @@ const front = (lang: Lang) => (lang === "en" ? "" : `/${lang}`);
 /** `known`: the guides of this language that are written elsewhere, group → slug. */
 export function read(lang: Lang, text: string, known: Record<string, string> = {}): Guide[] {
   const slugs: Record<string, string> = { ...known };
-  for (const m of text.matchAll(/^@ (\S+) (\S+)$/gm)) slugs[m[1]] = m[2];
+  for (const m of text.matchAll(/^@ (\S+) (\S+)/gm)) slugs[m[1]] = m[2];
   const fail = (why: string): never => { throw new Error(`Guides (${lang}): ${why}`); };
   const link = (to: string) => (to === "clinko" ? (lang === "en" ? "/products/clinko" : `/${lang}/clinko`) : slugs[to] ? `${front(lang)}/guides/${slugs[to]}` : fail(`no guide "${to}"`));
   const tidy = (t: string) => {
     const s = t.trim().replace(/\{(\w+)\}/g, (_, n: string) => (NUM[n] === undefined ? fail(`no number "${n}"`) : NUM[n].toLocaleString(lang === "hi" ? "en-IN" : lang === "ar" ? "en" : lang))).replace(/\]\(@([\w-]+)\)/g, (_, to: string) => `](${link(to)})`);
     return lang === "fr" ? s.replace(/'/g, "’").replace(/ (?=[:;?!»])/g, "\u00a0").replace(/« /g, "«\u00a0") : s; // French puts a space before these signs, and it must not end a line
   };
-  const cells = (t: string) => t.split(" | ").map(tidy);
+  const cells = (t: string) => ` ${t}`.split(" | ").map(tidy); // the space keeps an empty first cell
   const two = (t: string): [string, string] => { const i = t.indexOf(" :: "); return i < 0 ? fail(`":: " is missing in "${t}"`) : [tidy(t.slice(0, i)), tidy(t.slice(i + 4))]; };
 
   const list: Guide[] = [];
@@ -47,9 +47,9 @@ export function read(lang: Lang, text: string, known: Record<string, string> = {
     const [, mark, rest] = MARK.exec(line) ?? [line, "", line], b = blocks.at(-1), on = last === mark;
     if (mark === "@") {
       close();
-      const [group, slug] = rest.split(" ");
+      const [group, slug, day = "2026-12-29"] = rest.split(" ");
       blocks = []; faq = []; quiz = [];
-      g = { slug, group, lang, title: "", heading: "", description: "", short: "", published: "2026-12-29", updated: "2026-12-29", blocks, faq, clinko: !/^a(-|rrows)/.test(group), quick: true };
+      g = { slug, group, lang, title: "", heading: "", description: "", short: "", published: day, updated: day, blocks, faq, clinko: !/^a(-|rrows)/.test(group), quick: true };
       list.push(g);
     } else if (mark === "D") g.description = tidy(rest);
     else if (mark === "T") g.title = tidy(rest);
