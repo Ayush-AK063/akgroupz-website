@@ -3,7 +3,7 @@ import { NUM } from "./numbers";
 
 /* Reads the short guides. Every language is one text with one line for each thing, in the same order as in English, so a translation never touches the build of a page:
 
-   @group slug day       a new guide; without a day it is from 2026-12-29
+   @ group slug day      a new guide; without a day it is from 2026-12-29. With "long" behind the day its chapters open one by one instead of all at once
    T, H, S               title in search results, heading, the answer in short (up to 160 signs)
    D                     description in search results, only where it should say something else than S
    ? q | *right | wrong :: why > 2      a question beside the heading, explained in chapter 2
@@ -47,9 +47,9 @@ export function read(lang: Lang, text: string, known: Record<string, string> = {
     const [, mark, rest] = MARK.exec(line) ?? [line, "", line], b = blocks.at(-1), on = last === mark;
     if (mark === "@") {
       close();
-      const [group, slug, day = "2026-12-29"] = rest.split(" ");
+      const [group, slug, day = "2026-12-29", long] = rest.split(" ");
       blocks = []; faq = []; quiz = [];
-      g = { slug, group, lang, title: "", heading: "", description: "", short: "", published: day, updated: day, blocks, faq, clinko: !/^a(-|rrows)/.test(group), quick: true };
+      g = { slug, group, lang, title: "", heading: "", description: "", short: "", published: day, updated: day, blocks, faq, clinko: !/^a(-|rrows)/.test(group), quick: long !== "long" };
       list.push(g);
     } else if (mark === "D") g.description = tidy(rest);
     else if (mark === "T") g.title = tidy(rest);

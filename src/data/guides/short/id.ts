@@ -662,6 +662,191 @@ Q Apakah ada level 101? :: Belum ada. Untuk saat ini level 100 adalah yang terak
 Q Bisakah langsung ke level terakhir di dalam game? :: Tidak, di sana level terbuka satu demi satu. Di halaman ini Anda bisa memainkannya sekarang juga.
 Q Apakah level 100 yang tersulit? :: Bagi banyak orang tidak. Papan dengan satu panah bebas, seperti level 49, terasa lebih sulit. Bantuannya di sini: [level sulit](@a-hard).
 Q Berapa lama untuk menyelesaikan 100 level? :: Kami belum punya angka terukur karena gamenya masih diuji. Papan pertama sekitar satu menit, yang besar jauh lebih lama.
+
+@ promise aplikasi-penghasil-uang-100-ribu-per-hari 2026-12-31 long
+T Aplikasi Penghasil Uang 100 Ribu per Hari: Asli? Hitung
+H "Dapat 100 ribu per hari" dari aplikasi: apa mungkin benar?
+S Aplikasi gratis hidup dari iklan, dan satu video hanya memberi mereka beberapa puluh rupiah. Jadi setiap janji per hari adalah jumlah video yang bisa dihitung.
+D Aplikasi penghasil uang 100 ribu per hari, benarkah? Berapa bayaran satu video, berapa jam yang dibutuhkan, dari mana jumlah besar datang, dan kalkulatornya.
+? Aplikasi menjanjikan 100 ribu per hari untuk menonton video. Apa yang dicek dulu? | Bintang di toko aplikasi | *Berapa video yang dibutuhkan :: Dengan harga di Indonesia, lebih dari 2.000 video setiap hari. > 1
+? Berapa pemasukan aplikasi dari satu video yang ditonton penuh? | Sekitar seribu rupiah | *Di Indonesia sekitar 46 rupiah :: Paling tergantung pada negaranya. > 3
+? Dari mana jumlah yang lebih besar benar-benar bisa datang? | *Dari pekerjaan yang dibutuhkan orang | Dari banyak aplikasi sekaligus :: Tidak ada aplikasi yang menambah jam dalam sehari. > 4
+? Pembayaran kecil pertama langsung masuk. Apa buktinya? | Aplikasinya asli | *Hampir tidak ada :: Itu iklan paling murah, dan setelahnya datang permintaan deposit. > 6
+# Uji janjinya
+Pilih jumlah yang ada di iklan dan bayaran pengiklan di negara Anda. Kalkulator ini murah hati: dianggap aplikasinya memberikan semuanya kepada Anda dan tidak menyimpan apa pun.
+% promise | Apa sehari bisa sepanjang itu? | Harganya rata-rata kasar untuk video penuh di dalam game. Setiap video dihitung 30 detik, tanpa jeda.
+# Cara menghitungnya
++ Pengiklan membayar satu harga untuk seribu video yang ditonton sampai habis.
++ Bagi seribu, dan Anda dapat harga satu video.
++ Sebagian dibutuhkan aplikasi untuk server, pekerja, dan pajak.
++ Sisanya bisa menjadi koin atau poin untuk pemain.
+Di Indonesia, dengan sekitar Rp46.000 untuk seribu video, satu video memberi 46 rupiah. Untuk 100 ribu dibutuhkan 2.174 video masing-masing 30 detik, yaitu 18 jam. Itu pun kalau aplikasinya tidak menyimpan serupiah pun.
+# Harga seribu video di tiap negara
+| Negara | Untuk 1.000 video | Untuk satu video
+| Amerika Serikat | $30 | 3 sen dolar
+| Inggris | $22 | 2,2 sen dolar
+| Jerman | $14 | 1,4 sen dolar
+| Prancis | $10 | 1 sen dolar
+| Meksiko | $3,40 | 0,34 sen dolar
+| Brasil | $3,10 | 0,31 sen dolar
+Ini [rata-rata hasil pengukuran](https://www.appadrevenue.com/guides/mobile-ad-ecpm-by-country) di game Android dari April sampai Juni 2024, dibulatkan. Untuk Indonesia daftar itu hanya punya perkiraan, sekitar $2,50. Yang dihitung adalah negara tempat ponselnya berada, jadi tidak ada orang di Indonesia yang dibayar dengan harga Amerika. Dan itu yang diterima aplikasi, bukan yang sampai ke Anda.
+# Dari mana jumlah yang lebih besar bisa datang
+| Yang Anda lakukan | Siapa yang membayar | Yang bisa diharapkan
+| Menonton video, main game singkat | Pengiklan | Jumlah paling kecil, kapan saja
+| Mengisi survei | Perusahaan yang butuh pendapat | Lebih banyak per menit, tapi hanya kalau surveinya cocok: [kenapa survei terputus](@surveys)
+| Mencoba aplikasi atau layanan | Pembuat aplikasi itu | Sekali per penawaran, sering dengan syarat
+| Menjual sesuatu, mengerjakan pesanan | Pelanggan | Uang nyata untuk kerja nyata, dan tidak ada aplikasi yang mengerjakannya untuk Anda
+Makin ke bawah, makin besar hasilnya dan makin banyak yang diminta dari Anda. Iklan yang menjanjikan jumlah di baris terakhir untuk usaha di baris pertama tidak berkata benar.
+# Mungkin atau mustahil?
+g Enam kalimat dari iklan | Mungkin | Mustahil
+y "Hadiah kecil setelah beberapa minggu bermain" :: Sedikit demi sedikit terkumpul. Begitulah cara kerja aplikasi yang asli.
+n "100 ribu setiap hari, dijamin" :: Tidak ada yang bisa menjamin, karena tidak ada yang tahu berapa iklan besok.
+n "Tonton 10 video, dapat 50 ribu" :: Itu berarti 5 juta untuk seribu video. Tidak ada pengiklan yang membayar segitu.
+y "Untuk video yang sama, di Amerika lebih besar daripada di Indonesia" :: Pengiklan membayar menurut negara. Itu benar, walau terasa tidak adil.
+n "Setor 50 ribu hari ini, tarik 100 ribu besok" :: Uangnya datang dari orang yang masuk setelah Anda, sampai tidak ada lagi yang masuk.
+y "Satu survei bisa memberi lebih banyak daripada satu jam video" :: Sering begitu. Perusahaan membayar lebih untuk sepuluh menit jawaban jujur.
+# Cara iklan seperti ini menjebak Anda
+= Gambar saldo yang sangat besar :: Dibuat dalam satu menit. Angka tidak ada biayanya selama tidak ada yang bisa menariknya.
+= Wajah terkenal merekomendasikan aplikasinya :: Sekarang komputer bisa meniru suara dan wajah. Lihat halaman asli orang itu.
+= "Sisa 50 tempat" :: Aplikasi tidak punya tempat duduk. Anda dibuat terburu-buru supaya tidak menghitung.
+= "20 ribu pertama saya langsung cair" :: Bisa jadi benar. Gunanya supaya Anda percaya sebelum mereka meminta deposit.
+# Yang bisa Anda harapkan sebagai gantinya
+Aplikasi yang jujur tidak menyebut jumlah per hari, karena memang tidak bisa tahu. Itu tergantung negara Anda, iklan hari itu, dan waktu Anda. Yang bisa disebut adalah batas minimum hadiah, berapa lama permintaan diproses, dan apa yang tersedia di negara Anda.
+Anggap saja tambahan kecil untuk menit-menit yang memang kosong, dan tentukan dulu berapa menit yang Anda berikan. Di [Clinko](@clinko), aplikasi kami sendiri, Anda juga tidak akan menemukan janji per hari. Yang tertulis adalah [cara menukar koin](@redeem).
+# Sebelum percaya sebuah angka
+X Ada jumlah per hari di iklannya? Saya hitung dulu
+X Saya tahu siapa yang membayar
+X Tidak ada yang meminta uang saya di awal
+X Batas minimum hadiahnya tertulis
+X Saya sudah membaca ulasan terbaru, bukan hanya yang terbaik
+X Saya tetap suka aplikasinya walau hari ini tidak dapat apa-apa
+Versi lengkap untuk aplikasi apa pun: [asli atau palsu?](@legit)
+Q Aplikasi apa yang benar-benar memberi 100 ribu per hari? :: Tidak ada, kalau isinya hanya video atau game singkat. Jumlah seperti itu butuh pekerjaan yang dibayar orang: berjualan, desain, mengantar barang, mengajar.
+Q Berapa yang diterima aplikasi untuk satu video? :: Di Indonesia sekitar 46 rupiah, di Amerika sekitar 3 sen dolar, kalau ditonton sampai habis. Yang sampai ke pemain hanya sebagian.
+Q Bagaimana kalau pakai beberapa ponsel? :: Tidak bisa. Satu ponsel tidak mungkin memutar lebih dari 2.880 video berdurasi 30 detik dalam 24 jam, dan hampir semua aplikasi memblokir orang dengan banyak akun.
+Q Jadi aplikasi dengan bonus harian itu palsu? :: Tidak. Bonus harian berupa beberapa poin itu biasa. Uang dalam jumlah tetap untuk semua orang, setiap hari, itu tidak biasa.
+Q Apa aplikasi "50 ribu per hari" berbeda? :: Hitungannya sama dengan setengah jumlah video. Dengan harga di Indonesia tetap sekitar 9 jam menonton.
+Q Saya sudah telanjur menyetor deposit. Bagaimana? :: Jangan bayar apa pun lagi, apa pun yang mereka tulis. Hubungi bank dulu, lalu laporkan. Langkahnya ada di [asli atau palsu](@legit).
+
+@ no-invites aplikasi-penghasil-uang-tanpa-undang-teman 2026-12-31 long
+T Aplikasi Penghasil Uang Tanpa Undang Teman: Apa yang Bisa?
+H Aplikasi hadiah tanpa mengundang teman: apa yang bisa dilakukan sendiri
+S Di aplikasi yang asli Anda tidak wajib mengundang siapa pun. Teman bisa memberi tambahan. Kalau teman menjadi syarat untuk hadiah Anda sendiri, tinggalkan.
+D Aplikasi apa yang membayar tanpa undang teman? Beda bonus dan syarat, lima cara yang bisa dilakukan sendiri, dan kenapa "ajak lima teman dulu" tidak bisa untuk semua.
+? Aplikasi memberi poin untuk setiap teman. Apa itu? | *Bonus, dan itu wajar | Penipuan :: Anda tidak rugi apa-apa kalau tidak melakukannya. > 2
+? "Undang lima teman untuk membuka saldo Anda." Apa itu? | Bantuan kecil | *Syarat yang tidak pernah diberitahukan :: Aplikasi asli menyebut syaratnya di hari pertama. > 2
+? Setiap orang harus membawa lima orang baru. Sampai kapan bisa berjalan? | Selamanya | *Hanya beberapa putaran :: Di putaran 15 dibutuhkan lebih banyak orang daripada penduduk bumi. > 3
+? Kapan Anda bisa tahu apakah aplikasi mewajibkan undangan? | Setelah beberapa minggu | *Sebelum mulai :: Halaman penukaran menunjukkannya, begitu juga ulasannya. > 5
+# Kenapa setiap aplikasi menginginkan teman Anda
+Aplikasi perlu ditemukan orang. Iklan untuk itu butuh biaya, dan tidak ada yang tahu apakah yang datang akan bertahan. Teman yang datang karena Anda sering bertahan lebih lama, dan bagi aplikasi biayanya hanya bonus kecil. Ini pertukaran biasa. Toko, bank, dan operator seluler juga melakukannya.
+Jadi halaman "Undang teman" bukan tanda buruk. Yang penting adalah apa yang terjadi pada orang yang tidak pernah membukanya.
+# Tambahan atau syarat: di situlah bedanya
+| | Tambahan | Syarat
+| Yang tertulis | "Bonus untuk setiap teman" | "Undang 5 teman untuk membuka saldo"
+| Kapan Anda tahu | Di hari pertama | Saat mau menukar
+| Tanpa teman Anda kehilangan | Tidak ada | Semua yang sudah dikumpulkan
+| Yang sebaiknya dilakukan | Pakai atau biarkan | Tinggalkan aplikasinya
+!! Bentuk yang paling sering: saldonya ada, tombolnya hijau, dan baru saat itu muncul jendela yang bilang kurang satu teman. Setelah temannya datang, kurang satu lagi.
+# Bagaimana kalau semua orang harus mengundang?
+Biarkan setiap orang membawa beberapa orang baru dan hitung putarannya. Anda akan melihat kenapa aturan seperti ini tidak pernah bisa berjalan untuk semua.
+% chain | Sampai sejauh mana? | Dihitung dengan sekitar 8,2 miliar orang. Kenyataannya jauh lebih cepat berhenti, karena teman-teman Anda mengenal teman yang sama.
+Dengan lima orang per kepala, sekitar 80 persen dari semua orang ada di putaran terakhir dan menunggu orang lain yang tidak pernah datang. Itu bukan nasib buruk, memang begitu aturannya.
+# Lima cara yang bisa dilakukan sendiri
+| Cara | Yang Anda lakukan | Perlu diketahui
+| Game dengan video | Main ronde singkat dan kumpulkan poin | Selalu ada, jumlahnya kecil: [berapa hasil satu video](@promise)
+| Bonus harian dan tugas | Buka aplikasi dan kerjakan tugas hari ini | Paling ringan, dan yang dihitung hari, bukan teman
+| Survei | Berikan pendapat Anda | Lebih banyak per menit, tapi tidak semua cocok: [kenapa](@surveys)
+| Kuis | Tahu jawabannya dan cepat | Hanya yang tanpa biaya masuk: [cara mengenalinya](@quiz-legit)
+| Cashback | Membeli yang memang mau dibeli | Hanya untuk barang yang benar-benar dibutuhkan
+Dua di antaranya sekaligus sudah cukup. Dengan lima aplikasi, tidak ada satu pun yang mencapai batas minimum.
+# Cara mengetahuinya sebelum mulai
++ Cari kata "undang" dan "referral" di ulasan toko aplikasi.
++ Baca yang terbaru dulu. Aturan seperti ini sering muncul belakangan.
++ Setelah memasang, buka halaman penukaran sebelum bermain. Di sana seharusnya hanya ada jumlah poin, tidak ada yang lain.
++ Cari di aturannya kata "teman aktif", "tim", dan "buka saldo".
++ Tukar hadiah terkecil secepat mungkin. Setelah itu Anda tahu pasti.
+# Tambahan atau jebakan?
+g Enam kalimat yang mungkin Anda temui | Tambahan | Jebakan
+y "Bonus untuk setiap teman yang bermain" :: Dengan teman Anda dapat lebih, tapi Anda tidak membutuhkannya.
+n "Saldo Anda siap. Undang 3 teman untuk mencairkannya" :: Itu sudah saldo Anda. Tidak perlu ada yang membukanya.
+y "Bagikan kode Anda kalau mau" :: Kalau tidak, tidak terjadi apa-apa.
+n "Dengan VIP tidak perlu teman" :: Berarti Anda membayar untuk mendapatkan yang sudah Anda kumpulkan.
+n "Kurang satu teman lagi", berhari-hari :: Angka itu dibuat supaya tetap dekat, bukan supaya jadi nol.
+y "Teman yang diundang harus pemain sungguhan" :: Bagus. Orang yang mengundang dirinya sendiri jadi tidak bisa masuk.
+# Kalau tetap ingin mengundang seseorang
+- Hanya orang yang suka game singkat. Yang lain memasangnya sekali demi Anda dan tidak pernah membukanya lagi.
+- Katakan dengan jujur apa ini: tambahan kecil yang dibayar oleh iklan.
+- Jangan di bawah video orang asing dan jangan di grup dengan topik lain.
+- Jangan pernah membuat akun kedua untuk diri sendiri. Aplikasi akan tahu dan bisa memblokir semuanya.
+- Jangan anak-anak. Kebanyakan aplikasi ini hanya untuk orang dewasa.
+# Bagaimana dengan aplikasi kami?
+Di [Clinko](@clinko) tidak ada yang harus mengundang siapa pun. Roda, game, kuis, tugas, bonus harian, dan papan peringkat semuanya bisa sendiri, dan untuk [menukar](@redeem) Anda butuh koin, bukan teman. Kalau Anda mengundang orang yang benar-benar bermain, Anda dapat {friend} koin: [cara kerja kodenya](@invite).
+Q Aplikasi apa yang membayar tanpa mengundang siapa pun? :: Setiap aplikasi hadiah yang asli. Lihat halaman penukarannya: kalau di sana hanya ada jumlah poin, Anda bisa mencapainya sendiri.
+Q Kenapa aplikasi saya tiba-tiba meminta undangan? :: Mungkin aturannya disembunyikan sejak awal, mungkin baru. Dalam dua kasus itu, tukar yang bisa ditukar dan tinggalkan sisanya.
+Q Apakah "undang teman" itu skema piramida? :: Bonus untuk rekomendasi bukan. Itu menjadi piramida kalau orang membayar untuk masuk dan uangnya mengalir ke orang di atasnya. Di Indonesia dan banyak negara lain itu dilarang.
+Q Bolehkah saya mengundang diri sendiri dengan ponsel kedua? :: Tidak. Ponsel, jaringan, dan akun bisa dibandingkan, dan hampir semua aturan melarangnya.
+Q Apa saya harus memberikan kontak saya ke aplikasi? :: Tidak. Cukup kode atau tautan yang Anda kirim sendiri. Tolak kalau aplikasinya meminta buku alamat Anda.
+
+@ surveys survei-berbayar-kenapa-didiskualifikasi 2026-12-31 long
+T Survei Berbayar: Kenapa Didiskualifikasi dan Apa Solusinya
+H Dikeluarkan di tengah survei: kenapa terjadi dan apa yang membantu
+S Survei mencari orang tertentu dan hanya butuh beberapa. Kalau Anda tidak cocok atau terlambat, surveinya berakhir. Menyebalkan, tapi jarang merupakan tipuan.
+D Kenapa aplikasi survei mendiskualifikasi Anda setelah beberapa pertanyaan, arti "kuota penuh", cara menyelesaikan lebih banyak survei, dan ciri yang asli.
+? Survei menolak Anda setelah tiga pertanyaan. Apa alasan yang biasa? | Jawabannya salah | *Yang dicari orang lain :: Tidak ada pendapat yang salah, hanya pesanan untuk kelompok tertentu. > 2
+? Apa arti "kuota penuh"? | *Sudah cukup orang seperti Anda yang menjawab | Memori ponsel Anda penuh :: Anda cocok, tetapi terlambat. > 3
+? Apa ada gunanya mengaku sebagai orang lain? | Ya, jadi lebih banyak survei cocok | *Tidak, itu ketahuan :: Pertanyaan yang sama muncul lagi dan jawabannya tidak sama. > 5
+? Pertanyaan mana yang tidak pantas ada di survei? | Usia Anda | Kira-kira penghasilan Anda | *Nomor kartu bank Anda :: Tidak ada yang membutuhkannya untuk sebuah pendapat. > 6
+# Siapa yang membayar pendapat Anda
++ Sebuah perusahaan ingin tahu sesuatu, misalnya botol mana dari dua botol yang akan diambil orang dari rak.
++ Mereka memesan jawaban: 500 orang berusia 25 sampai 45 tahun yang menyetir mobil.
++ Lembaga riset mencari orang-orang ini dan meneruskan surveinya ke aplikasi.
++ Anda menjawab. Lembaga itu melihat apakah jawabannya lengkap dan masuk akal.
++ Aplikasi dibayar untuk setiap set jawaban yang baik, dan sebagian sampai ke Anda.
+Jadi tidak ada yang membayar waktu Anda. Yang dibayar adalah jawaban lengkap dari orang yang tepat. Satu kalimat ini menjelaskan hampir semua yang menyebalkan dari survei.
+# Jadilah satu dari seratus
+% sieve | 100 orang, satu survei, 8 tempat | 
+# Arti pesan-pesannya
+| Pesan | Artinya | Yang bisa Anda lakukan
+| "Anda tidak memenuhi syarat", "screened out" | Yang dicari orang lain | Tidak ada. Ambil yang berikutnya
+| "Kuota penuh", "quota full" | Sudah cukup orang seperti Anda yang menjawab | Lain kali mulai lebih awal
+| "Tidak lolos pemeriksaan kualitas" | Terlalu cepat, atau jawabannya tidak cocok satu sama lain | Baca dengan tenang dan jawab jujur
+| "Sudah tidak tersedia" | Surveinya sudah ditutup | Ambil yang berikutnya
+| Halaman putih | Koneksi, VPN, atau pemblokir iklan | Matikan keduanya dan coba sekali lagi
+Beberapa aplikasi memberi sedikit poin kalau Anda dikeluarkan, kebanyakan tidak memberi apa-apa. Itu tertulis di aturannya. Google mengatakannya terus terang tentang aplikasi surveinya sendiri: untuk pertanyaan yang hanya mengecek apakah Anda cocok, [mungkin tidak ada bayaran](https://support.google.com/opinionrewards/answer/7378183?hl=id).
+# Bagaimana jawaban asal-asalan ketahuan
+= Anda terlalu cepat :: Waktu di setiap halaman diukur. Yang tidak membaca selesai dalam seperempatnya.
+= Anda selalu memilih kolom yang sama :: Dua puluh kali berturut-turut "setuju" terlihat seperti jempol, bukan pendapat.
+= "Pilih biru di sini" :: Pertanyaan yang hanya mengecek apakah Anda membaca. Biru satu-satunya jawaban yang benar.
+= Usia Anda berubah :: Hal yang sama ditanyakan dua kali, berjauhan dan dengan kata lain.
+# Yang benar-benar membantu
+X Profil saya lengkap, benar, dan sama di mana-mana
+X Saya mulai tidak lama setelah surveinya muncul
+X Saya punya sepuluh menit yang tenang dan koneksi stabil
+X VPN dan pemblokir iklan dimatikan
+X Saya membaca setiap pertanyaan, termasuk yang membosankan
+X Terlalu panjang untuk hasil yang kecil? Saya tinggalkan di awal, bukan di tengah
+!! Jangan mengaku sebagai orang lain supaya bisa masuk. Nanti jawabannya tidak cocok, lalu surveinya hilang dan kadang akunnya juga.
+# Pertanyaan biasa atau peringatan?
+g Apa Anda akan menjawab ini? | Biasa | Berhenti
+y Berapa usia Anda dan di daerah mana Anda tinggal? :: Begitulah mereka tahu apakah Anda cocok.
+y Kira-kira berapa penghasilan rumah tangga Anda? :: Umum, dalam rentang. "Tidak ingin menjawab" adalah jawaban yang lengkap.
+n Berapa nomor kartu bank Anda? :: Jangan pernah. Tidak ada yang membutuhkannya untuk sebuah pendapat.
+n Bayar biaya kecil untuk membuka survei yang lebih baik :: Anda dibayar untuk jawaban, bukan membayar untuk pertanyaan.
+n Masukkan kode yang baru saja Anda terima lewat SMS :: Kode itu membuka salah satu akun Anda. Bukan milik orang lain.
+y Apa Anda punya mobil, kucing, atau mesin cuci? :: Terdengar aneh, tapi hanya untuk membagi orang ke dalam kelompok.
+# Yang Anda berikan sebagai gantinya
+Survei tidak memakan uang, tapi ada harganya: Anda bercerita tentang diri Anda kepada orang asing. Lembaga riset biasanya melihat kelompok, bukan orang per orang, tapi tidak ada aplikasi yang bisa melihat apa yang terjadi pada setiap jawaban. Jadi tentukan sendiri batas Anda.
+- **Boleh dikatakan:** usia, daerah, kebiasaan, apa yang Anda suka dan tidak.
+- **Pilihan Anda:** penghasilan, kesehatan, politik, agama.
+- **Jangan pernah:** kata sandi, PIN, kode OTP, nomor kartu, foto KTP.
+# Survei di aplikasi kami sendiri
+Di [Clinko](@clinko) surveinya datang dari perusahaan mitra. Kalau salah satunya menolak Anda, kami tidak bisa melihat alasannya, dan kami juga tidak tahu sebelumnya berapa yang cocok untuk Anda pada hari tertentu. Koin ditambahkan saat mitra melaporkan survei yang selesai kepada kami. Jawaban karangan melanggar [aturan](@rules). Dan kalau Anda tidak suka survei, lewati saja: gamenya tetap jalan tanpa survei.
+Q Kenapa saya didiskualifikasi dari semua survei? :: Biasanya karena kelompok Anda tidak sedang dicari hari ini. Lengkapi profil, datang lagi di jam lain, dan coba juga aplikasi dari perusahaan lain.
+Q Apa saya dapat sesuatu dari survei yang mengeluarkan saya? :: Di beberapa aplikasi sedikit poin, di kebanyakan tidak ada. Ada di aturannya. Kalau terjadi setelah 15 menit, tulis ke dukungan perusahaan surveinya dengan tangkapan layar.
+Q Aplikasi survei itu asli atau palsu? :: Dua-duanya ada. Yang asli gratis, menyebut batas minimumnya, dan tidak pernah meminta kartu. [Sepuluh pengecekan](@legit) berlaku juga di sini.
+Q Kapan poinnya masuk? :: Sering dalam hitungan menit, kadang beberapa hari. Perusahaannya bisa memeriksa jawaban dulu dan menolak yang asal-asalan belakangan.
+Q Kenapa survei yang saya terima sedikit sekali? :: Tergantung negara, usia, dan apa yang sedang dipesan. Di tempat yang sedikit perusahaannya bertanya, surveinya memang lebih sedikit.
+Q Bolehkah mengisi survei yang sama dua kali? :: Tidak, lewat aplikasi lain pun tidak. Itu ketahuan, dan biasanya keduanya tidak dihitung.
 `;
 
 export const GENERAL_ID = `

@@ -139,7 +139,27 @@ const way = (
 const RING = ["en", "hi", "es", "pt", "fr", "de", "ar", "id"].map((l, i) => { const a = (i / 8) * 2 * Math.PI - Math.PI / 2; return { l, x: Math.round(320 + 212 * Math.cos(a)), y: Math.round(180 + 126 * Math.sin(a)) }; });
 const ring = <>{RING.flatMap((a, i) => RING.slice(i + 1).map((b) => <path key={a.l + b.l} d={`M${a.x} ${a.y} ${b.x} ${b.y}`} stroke={LILAC} strokeWidth="1.5" opacity=".28" />))}{RING.map(({ l, x, y }, i) => <g key={l}><circle cx={x} cy={y} r="31" fill={i === 0 ? GOLD : LILAC} /><text x={x} y={y + 8} textAnchor="middle" fontSize="24" fontWeight="600" fill="#100e1a">{l}</text></g>)}</>;
 
+/** A city map from above: roads lead to every house but one, and that one is gone. */
+const houses = Array.from({ length: 24 }, (_, i) => { const x = i % 6, y = Math.floor(i / 6), lost = i === 15; return <g key={i} transform={`translate(${88 + x * 82} ${44 + y * 76})`}>{!lost && <path d={`M27 54V65H${x < 5 ? 109 : 27}`} fill="none" stroke={LILAC} strokeWidth="3" opacity=".3" />}<rect width="54" height="54" rx="13" fill={lost ? "none" : LILAC} stroke={lost ? GOLD : "none"} strokeWidth="4" strokeDasharray="9 7" opacity={lost ? 1 : 0.3 + ((i * 7) % 5) * 0.11} />{lost && <path d="m17 17 20 20m0-20-20 20" stroke={GOLD} strokeWidth="6" strokeLinecap="round" />}</g>; });
+/** Two ways to a phone: through the air, and as a parcel through the store. */
+const ways = (
+  <>
+    <rect x="452" y="54" width="126" height="252" rx="27" fill={LILAC} opacity=".12" /><rect x="453.5" y="55.5" width="123" height="249" rx="25.5" fill="none" stroke={LILAC} strokeWidth="3" />
+    <path d="M150 118C240 28 350 34 436 104" fill="none" stroke={LILAC} strokeWidth="5" strokeLinecap="round" strokeDasharray="2 15" /><path d="m436 104-26-3m26 3-9-25" stroke={LILAC} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="m70 128 82-36-24 78-22-27Z" fill={LILAC} />
+    <path d="M176 258h250" stroke={GOLD} strokeWidth="5" strokeLinecap="round" opacity=".55" /><rect x="282" y="232" width="52" height="52" rx="12" fill="#1d1536" stroke={GOLD} strokeWidth="4" /><path d="m296 258 9 9 16-18" fill="none" stroke={GOLD} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    <g transform="translate(68 212)"><rect width="92" height="92" rx="16" fill={GOLD} /><path d="M0 34h92M46 0v34" stroke="#100e1a" strokeWidth="5" opacity=".55" /></g>
+    <rect x="474" y="92" width="82" height="58" rx="14" fill={LILAC} /><rect x="474" y="164" width="82" height="58" rx="14" fill={LILAC} opacity=".45" /><rect x="474" y="236" width="82" height="42" rx="14" fill={GOLD} />
+  </>
+);
+/** Ranges of addresses, each one with its country, and the one we were looking for. */
+const RANGES: [w: number, code: string][] = [[92, "KZ"], [150, "US"], [70, "FI"], [104, "CH"], [84, "GB"], [118, "IN"], [128, "US"], [150, "CA"], [80, "FR"], [96, "DE"], [142, "BR"], [90, "ID"]];
+const ranges = <>{[0, 1, 2].map((r) => { let x = r * -34 + 34; return RANGES.slice(r * 4, r * 4 + 4).map(([w, c], i) => { const at = x, own = c === "IN"; x += w * 1.32 + 10; return <g key={r + c + i} transform={`translate(${at + r * 20} ${66 + r * 82})`}><rect width={w * 1.32} height="64" rx="17" fill={own ? GOLD : LILAC} opacity={own ? 1 : 0.16 + ((i + r) % 3) * 0.08} /><text x={w * 0.66} y="42" textAnchor="middle" fontSize="27" fontWeight="600" fill={own ? "#100e1a" : "#fff"} opacity={own ? 1 : 0.75}>{c}</text></g>; }); })}</>;
+
 const COVERS: Record<string, Art> = {
+  "expo-release-build-r8-argument-cannot-be-cast": { back: "night", art: houses },
+  "expo-ota-update-or-new-build": { back: "violet", art: ways },
+  "country-from-ip-address-postgres": { back: "blue", art: ranges },
   "expo-push-notifications-not-received": { back: "violet", art: way },
   "maven-central-429-too-many-requests": { back: "blue", art: <>{queue}<rect x="424" y="86" width="152" height="188" rx="28" fill={GOLD} /><text x="500" y="196" textAnchor="middle" fontSize="54" fontWeight="600" letterSpacing="-1" fill="#100e1a">429</text></> },
   "hreflang-tags-explained": { back: "night", art: ring },

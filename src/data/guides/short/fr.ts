@@ -662,6 +662,191 @@ Q Y a-t-il un niveau 101 ? :: Pas encore. Pour l'instant, le niveau 100 est la f
 Q Peut-on aller directement au dernier niveau dans le jeu ? :: Non, là-bas les niveaux s'ouvrent l'un après l'autre. Sur cette page, vous pouvez y jouer tout de suite.
 Q Le niveau 100 est-il le plus difficile ? :: Pour beaucoup, non. Les plateaux avec une seule flèche libre, comme le niveau 49, paraissent plus durs. De l'aide ici : [les niveaux difficiles](@a-hard).
 Q Combien de temps faut-il pour les 100 ? :: Nous n'avons pas encore de chiffre mesuré, car le jeu est en test. Les premiers plateaux prennent environ une minute, les grands nettement plus.
+
+@ promise application-gagner-50-euros-par-jour 2026-12-31 long
+T Gagner 50 € par jour avec une appli ? Faites le calcul
+H « Gagnez 50 € par jour » avec une appli : est-ce que ça peut être vrai ?
+S Les applis gratuites vivent de la publicité, et une vidéo leur rapporte quelques centimes au plus. Chaque promesse par jour est donc un nombre de vidéos.
+D Une application pour gagner 50 € par jour, c'est possible ? Ce que rapporte vraiment une vidéo, combien d'heures il faudrait, et un calculateur pour vérifier.
+? Une appli promet 50 € par jour pour regarder des vidéos. Que vérifier d'abord ? | Les étoiles sur le store | *Combien de vidéos cela ferait :: Aux prix français, plus de 5 000 par jour. > 1
+? Que rapporte une vidéo regardée en entier à l'appli ? | Environ un euro | *Quelques centimes au plus, souvent bien moins :: Cela dépend surtout du pays. > 3
+? D'où peut vraiment venir une somme plus grande ? | *D'un travail dont quelqu'un a besoin | De plusieurs applis à la fois :: Aucune appli n'ajoute d'heures à votre journée. > 4
+? Un premier petit paiement est arrivé tout de suite. Qu'est-ce que cela prouve ? | Que l'appli est sérieuse | *Très peu :: C'est la publicité la moins chère qui soit, et le dépôt vient après. > 6
+# Mettez la promesse à l'épreuve
+Choisissez la somme de la publicité et ce que paient les annonceurs dans votre pays. Le calculateur est généreux : il fait comme si l'appli vous donnait tout et ne gardait rien.
+% promise | Une journée peut-elle être aussi longue ? | Les prix sont des moyennes approximatives pour des vidéos complètes dans les jeux. Chaque vidéo compte pour 30 secondes, sans pause.
+# Comment se fait le calcul
++ Les annonceurs paient un prix pour mille vidéos regardées jusqu'au bout.
++ Divisez-le par mille et vous avez le prix d'une vidéo.
++ L'appli a besoin d'une partie pour les serveurs, les personnes et les impôts.
++ Ce qui reste peut devenir des pièces ou des points pour les joueurs.
+En France, avec environ 9 € pour mille vidéos, une vidéo rapporte 0,9 centime. Pour 50 €, il faut 5 556 vidéos de 30 secondes, soit 46 heures. Une journée en compte 24. Et encore, seulement si l'appli ne gardait rien.
+# Ce que rapportent mille vidéos, pays par pays
+| Pays | Pour 1 000 vidéos | Pour une vidéo
+| États-Unis | 30 $ | 3 cents
+| Royaume-Uni | 22 $ | 2,2 cents
+| Allemagne | 14 $ | 1,4 cent
+| France | 10 $ | 1 cent
+| Mexique | 3,40 $ | 0,34 cent
+| Brésil | 3,10 $ | 0,31 cent
+Ce sont des [moyennes mesurées](https://www.appadrevenue.com/guides/mobile-ad-ecpm-by-country) dans des jeux Android, d'avril à juin 2024, arrondies et en dollars. C'est le pays où se trouve le téléphone qui compte : personne n'est payé aux prix américains en France. Et c'est ce que reçoit l'appli, pas ce qui arrive chez vous.
+# D'où peut venir une somme plus grande
+| Ce que vous faites | Qui paie | À quoi s'attendre
+| Regarder des vidéos, jouer à de petits jeux | Les annonceurs | Les plus petites sommes, à toute heure
+| Répondre à des sondages | Des entreprises qui veulent des avis | Plus par minute, mais seulement si un sondage vous correspond : [pourquoi ils s'arrêtent](@surveys)
+| Essayer une appli ou un service | L'éditeur de cette appli | Une fois par offre, souvent avec des conditions
+| Vendre quelque chose, faire un travail | Un client | De l'argent réel pour un travail réel, et aucune appli ne le fait à votre place
+Plus on descend dans la liste, plus cela rapporte et plus cela demande. Une publicité qui promet la somme de la dernière ligne pour l'effort de la première ne dit pas la vérité.
+# Possible ou impossible ?
+g Six phrases de publicité | Possible | Impossible
+y « Une petite récompense après quelques semaines de jeu » :: Les petites sommes s'ajoutent. C'est ainsi que marchent les vraies applis.
+n « 50 € chaque jour, garantis » :: Personne ne peut le garantir, car personne ne sait combien de publicités il y aura demain.
+n « Regardez 10 vidéos et recevez 10 € » :: Cela ferait 1 000 € pour mille vidéos. Aucun annonceur ne paie cela.
+y « Plus aux États-Unis qu'en France pour les mêmes vidéos » :: Les annonceurs paient selon le pays. C'est vrai, même si cela semble injuste.
+n « Mettez 10 € aujourd'hui, retirez 20 € demain » :: L'argent vient alors de ceux qui entrent après vous, jusqu'à ce que plus personne ne vienne.
+y « Un sondage peut rapporter plus qu'une heure de vidéos » :: Souvent, oui. Une entreprise paie plus pour dix minutes de réponses sincères.
+# Comment ces publicités vous attrapent
+= L'image d'un solde énorme :: Faite en une minute. Un chiffre ne coûte rien tant que personne ne peut le retirer.
+= Un visage célèbre recommande l'appli :: Un ordinateur sait aujourd'hui imiter les voix et les visages. Regardez la vraie page de cette personne.
+= « Plus que 50 places » :: Une appli n'a pas de places. On vous presse pour que vous ne fassiez pas le calcul.
+= « J'ai reçu mes 5 premiers euros tout de suite » :: C'est peut-être même vrai. Cela sert à gagner votre confiance avant de demander un dépôt.
+# Ce que vous pouvez attendre à la place
+Une appli honnête n'annonce pas de somme par jour, parce qu'elle ne peut pas la connaître. Cela dépend de votre pays, des publicités du jour et de votre temps. Ce qu'elle peut dire, c'est le minimum pour une récompense, le délai d'une demande et ce qui existe dans votre pays.
+Prenez cela comme un petit extra pour des minutes qui seraient vides de toute façon, et décidez avant combien de minutes ce sera. Dans [Clinko](@clinko), notre propre appli, vous ne trouverez pas non plus de promesse par jour. Ce qui est écrit, c'est [comment se passe l'échange](@redeem).
+# Avant de croire un chiffre
+X La publicité annonce une somme par jour ? Alors je fais d'abord le calcul
+X Je sais qui paie
+X Personne ne me demande d'argent d'avance
+X Le minimum pour une récompense est écrit
+X J'ai lu les avis les plus récents, et pas seulement les meilleurs
+X L'appli me plairait même si elle ne m'apportait rien aujourd'hui
+La version longue pour toutes les applis : [vraie ou fausse ?](@legit)
+Q Quelle appli donne vraiment 50 € par jour ? :: Aucune qui ne montre que des vidéos ou de petits jeux. Une telle somme demande un travail que quelqu'un paie : vendre, dessiner, livrer, enseigner.
+Q Combien une appli reçoit-elle pour une vidéo ? :: D'un quart de cent dans beaucoup de pays à environ 3 cents aux États-Unis, si la vidéo est vue en entier. Une partie seulement va au joueur.
+Q Et avec plusieurs téléphones ? :: Non. Un téléphone ne peut pas montrer plus de 2 880 vidéos de 30 secondes en 24 heures, et presque toutes les applis bloquent ceux qui ont plusieurs comptes.
+Q Une appli avec un bonus quotidien est-elle donc fausse ? :: Non. Un bonus quotidien de quelques points est normal. Une somme d'argent fixe pour tout le monde, chaque jour, ne l'est pas.
+Q Les applis « 20 € par jour » sont-elles différentes ? :: C'est le même calcul avec moins de vidéos. Aux prix français, il faudrait encore plus de 18 heures.
+Q J'ai déjà payé un dépôt. Que faire ? :: Ne payez plus rien, quoi qu'on vous écrive. Appelez d'abord votre banque, puis signalez-le. Les étapes sont dans [vraie ou fausse](@legit).
+
+@ no-invites applis-qui-paient-sans-parrainage 2026-12-31 long
+T Applis qui paient sans parrainage : ce qui marche tout seul
+H Applis à récompenses sans inviter d'amis : ce qui marche tout seul
+S Dans une vraie appli, vous n'avez personne à inviter. Des amis peuvent apporter un extra. S'ils deviennent la condition de votre propre récompense, partez.
+D Quelles applis paient sans parrainage ? Distinguer un bonus d'une condition, cinq façons qui marchent seul, et pourquoi « amenez cinq amis » ne peut pas marcher.
+? Une appli donne des points pour chaque ami. Qu'est-ce que c'est ? | *Un bonus, et c'est très bien | Une arnaque :: Vous ne perdez rien si vous ne le faites pas. > 2
+? « Invitez cinq amis pour débloquer votre solde. » Qu'est-ce que c'est ? | Un petit service | *Une condition dont personne n'a parlé :: Les vraies applis disent leurs conditions dès le premier jour. > 2
+? Chacun doit amener cinq personnes. Combien de temps cela peut-il durer ? | Toujours | *Quelques tours seulement :: Au tour 15, il faudrait plus de monde qu'il n'y en a sur Terre. > 3
+? Quand peut-on savoir si une appli exige des invitations ? | Après quelques semaines | *Avant de commencer :: La page d'échange le montre, et les avis aussi. > 5
+# Pourquoi toutes les applis veulent vos amis
+Une appli doit être trouvée. Les publicités pour cela coûtent cher, et personne ne sait si ceux qui viennent vont rester. Un ami qui vient grâce à vous reste souvent plus longtemps et ne coûte à l'appli qu'un petit bonus. C'est un échange ordinaire. Les magasins, les banques et les opérateurs font pareil.
+Une page « Invitez vos amis » ne dit donc rien de mauvais sur une appli. Ce qui compte, c'est ce qui arrive à ceux qui ne l'ouvrent jamais.
+# Extra ou condition : toute la différence est là
+| | Un extra | Une condition
+| Ce qui est écrit | « Un bonus pour chaque ami » | « Invitez 5 amis pour débloquer votre solde »
+| Quand vous l'apprenez | Le premier jour | Au moment de l'échange
+| Sans amis, vous perdez | Rien | Tout ce que vous avez récolté
+| Que faire | S'en servir ou non | Quitter l'appli
+!! La version la plus courante : le solde est là, le bouton est vert, et c'est alors qu'une fenêtre dit qu'il manque un ami. Quand l'ami est venu, il en manque un autre.
+# Et si tout le monde devait inviter ?
+Faites amener quelques personnes à chacun et comptez les tours. Vous verrez pourquoi une telle règle ne peut jamais marcher pour tous.
+% chain | Jusqu'où cela va-t-il ? | Calculé avec environ 8,2 milliards de personnes. En vrai, cela s'arrête bien plus tôt, car les amis connaissent les mêmes amis.
+Avec cinq chacun, environ 80 pour cent des gens se trouvent dans le dernier tour et attendent d'autres personnes qui ne viennent jamais. Ce n'est pas de la malchance, c'est dans la règle.
+# Cinq façons qui marchent tout seul
+| Façon | Ce que vous faites | Bon à savoir
+| Jeux avec vidéos | Jouer de petites parties et récolter des points | Toujours là, petites sommes : [ce que rapporte une vidéo](@promise)
+| Bonus quotidien et missions | Ouvrir l'appli et faire ce que le jour demande | Le moins d'effort, et on compte les jours, pas les amis
+| Sondages | Donner votre avis | Plus par minute, mais tous ne vous correspondent pas : [pourquoi](@surveys)
+| Quiz | Savoir quelque chose et être rapide | Seulement ceux sans droit d'entrée : [comment les reconnaître](@quiz-legit)
+| Cashback | Acheter ce que vous achèteriez de toute façon | Seulement pour ce dont vous avez vraiment besoin
+Deux à la fois suffisent. Avec cinq applis, on n'atteint le minimum dans aucune.
+# Comment le savoir avant de commencer
++ Cherchez « inviter » et « parrainage » dans les avis du store.
++ Lisez d'abord les plus récents. Une telle règle apparaît souvent plus tard.
++ Après l'installation, allez à la page d'échange avant de jouer. Elle doit indiquer un nombre de points et rien d'autre.
++ Cherchez dans les règles « amis actifs », « équipe » et « débloquer ».
++ Échangez la plus petite récompense dès que possible. Après, vous le saurez vraiment.
+# Extra ou piège ?
+g Six phrases que vous pouvez rencontrer | Extra | Piège
+y « Un bonus pour chaque ami qui joue » :: Avec des amis on reçoit plus, mais on n'en a pas besoin.
+n « Votre solde est prêt. Invitez 3 amis pour le libérer » :: C'est déjà votre solde. Personne n'a à le libérer.
+y « Partagez votre code si vous voulez » :: Si vous ne le faites pas, il ne se passe rien.
+n « Avec le VIP, plus besoin d'amis » :: Vous paieriez alors pour recevoir ce que vous avez déjà récolté.
+n « Il ne manque qu'un ami », depuis des jours :: Ce chiffre est fait pour rester proche, jamais pour arriver à zéro.
+y « Les amis invités doivent être de vrais joueurs » :: Bon signe. Cela écarte ceux qui s'invitent eux-mêmes.
+# Si vous voulez quand même inviter quelqu'un
+- Seulement des gens qui aiment les petits jeux. Les autres l'installent une fois pour vous et ne l'ouvrent plus.
+- Dites franchement ce que c'est : un petit extra, payé par la publicité.
+- Pas sous les vidéos d'inconnus ni dans des groupes sur un autre sujet.
+- Jamais un deuxième compte à vous. Les applis le remarquent et peuvent tous les bloquer.
+- Pas d'enfants. La plupart de ces applis sont réservées aux adultes.
+# Et dans notre appli ?
+Dans [Clinko](@clinko), personne n'a à inviter qui que ce soit. La roue, les jeux, le quiz, les missions, le bonus quotidien et le classement marchent tout seuls, et pour [échanger](@redeem) il faut des pièces, pas des amis. Si vous invitez quelqu'un qui joue vraiment, vous recevez {friend} pièces : [comment marche le code](@invite).
+Q Quelle appli paie sans inviter personne ? :: Toute vraie appli à récompenses. Regardez sa page d'échange : s'il n'y a qu'un nombre de points, vous pouvez y arriver seul.
+Q Pourquoi mon appli veut-elle soudain des invitations ? :: Soit la règle était cachée depuis le début, soit elle est nouvelle. Dans les deux cas, échangez ce que vous pouvez et laissez le reste.
+Q Le parrainage est-il une vente pyramidale ? :: Un bonus pour une recommandation, non. Cela le devient quand les gens paient pour entrer et que leur argent va à ceux d'au-dessus. C'est interdit en France et dans beaucoup de pays.
+Q Puis-je m'inviter moi-même avec un deuxième téléphone ? :: Non. On peut comparer les téléphones, les réseaux et les comptes, et presque toutes les règles l'interdisent.
+Q Dois-je donner mes contacts à l'appli ? :: Non. Un code ou un lien que vous envoyez vous-même suffit. Dites non si elle demande votre carnet d'adresses.
+
+@ surveys sondages-remuneres-pourquoi-exclu 2026-12-31 long
+T Sondages rémunérés : pourquoi on vous exclut, et que faire
+H Exclu au milieu d'un sondage : pourquoi cela arrive, et ce qui aide
+S Un sondage cherche certaines personnes et n'en veut qu'un nombre limité. Si vous ne correspondez pas ou arrivez trop tard, il s'arrête. C'est rarement une ruse.
+D Pourquoi les applis de sondages vous excluent après quelques questions, ce que veut dire « quota atteint », comment en finir plus et reconnaître les vraies.
+? Un sondage vous renvoie après trois questions. Quelle est la raison habituelle ? | Vos réponses étaient fausses | *On cherchait quelqu'un d'autre :: Il n'y a pas de mauvais avis, seulement des commandes pour certains groupes. > 2
+? Que veut dire « quota atteint » ? | *Assez de gens comme vous ont répondu | La mémoire du téléphone est pleine :: Vous correspondiez, mais vous êtes arrivé trop tard. > 3
+? Est-ce utile de dire que vous êtes quelqu'un d'autre ? | Oui, on reçoit plus de sondages | *Non, cela se remarque :: La même question revient, et les réponses ne vont pas ensemble. > 5
+? Quelle question n'a rien à faire dans un sondage ? | Votre âge | Ce que vous gagnez, à peu près | *Le numéro de votre carte bancaire :: Personne n'en a besoin pour un avis. > 6
+# Qui paie pour votre avis
++ Une entreprise veut savoir quelque chose, par exemple laquelle de deux bouteilles les gens prendraient en rayon.
++ Elle commande des réponses : 500 personnes de 25 à 45 ans qui conduisent.
++ Un institut cherche ces personnes et transmet le sondage aux applis.
++ Vous répondez. L'institut regarde si les réponses sont complètes et tiennent debout.
++ L'appli est payée pour chaque bonne série de réponses, et une partie vous revient.
+Personne ne paie donc pour votre temps. On paie pour les réponses complètes de la bonne personne. Cette phrase explique presque tout ce qui agace dans les sondages.
+# Soyez une personne sur cent
+% sieve | 100 personnes, un sondage, 8 places | 
+# Ce que veulent dire les messages
+| Message | Ce que cela veut dire | Ce que vous pouvez faire
+| « Vous ne correspondez pas au profil », « screened out » | On cherche quelqu'un d'autre | Rien. Passez au suivant
+| « Quota atteint », « quota full » | Assez de gens comme vous ont répondu | Commencez plus tôt la prochaine fois
+| « Contrôle qualité » | Trop rapide, ou des réponses qui ne vont pas ensemble | Lisez calmement et répondez sincèrement
+| « N'est plus disponible » | Le sondage est fermé | Passez au suivant
+| Une page blanche | Connexion, VPN ou bloqueur de publicité | Coupez les deux et réessayez une fois
+Quelques applis donnent un peu de points quand on vous exclut, la plupart rien. C'est écrit dans leurs règles. Google le dit franchement à propos de sa propre appli de sondages : pour les questions qui servent seulement à voir si vous correspondez, [il peut n'y avoir aucun paiement](https://support.google.com/opinionrewards/answer/7378183?hl=fr).
+# Comment se remarquent les réponses bâclées
+= Vous allez trop vite :: Le temps de chaque page est mesuré. Celui qui ne lit rien finit en un quart du temps.
+= Vous cochez toujours la même colonne :: Vingt fois « d'accord » de suite, cela ressemble à un pouce et pas à un avis.
+= « Choisissez bleu ici » :: Une question qui sert seulement à voir si vous lisez. Bleu est la seule bonne réponse.
+= Votre âge change :: La même chose est demandée deux fois, loin l'une de l'autre et avec d'autres mots.
+# Ce qui aide vraiment
+X Mon profil est complet, vrai et le même partout
+X Je commence peu après l'arrivée du sondage
+X J'ai dix minutes tranquilles et une connexion stable
+X Le VPN et le bloqueur de publicité sont coupés
+X Je lis chaque question, même les ennuyeuses
+X Trop long pour trop peu ? Je le laisse au début, et pas au milieu
+!! Ne vous faites pas passer pour quelqu'un d'autre. Plus tard, les réponses ne vont plus ensemble, et vous perdez le sondage et parfois le compte.
+# Question normale ou alerte ?
+g Répondriez-vous à ceci ? | Normal | Stop
+y Quel âge avez-vous et dans quelle région vivez-vous ? :: C'est ainsi qu'on voit si vous correspondez.
+y Combien gagne votre foyer, à peu près ? :: Courant, par tranches. « Je préfère ne pas répondre » est une réponse complète.
+n Quel est le numéro de votre carte bancaire ? :: Jamais. Personne n'en a besoin pour un avis.
+n Payez de petits frais pour débloquer de meilleurs sondages :: On est payé pour des réponses, on ne paie pas pour des questions.
+n Saisissez le code que vous venez de recevoir par SMS :: Ce code ouvre un de vos comptes. Il n'est à personne d'autre.
+y Avez-vous une voiture, un chien ou un lave-vaisselle ? :: C'est curieux, mais cela sert seulement à former des groupes.
+# Ce que vous donnez en échange
+Un sondage ne coûte pas d'argent, mais il coûte quelque chose : vous parlez de vous à des inconnus. Les instituts regardent en général des groupes et pas des personnes, mais aucune appli ne peut voir ce que devient chaque réponse. Décidez donc vous-même où est votre limite.
+- **Vous pouvez le dire :** âge, région, habitudes, ce que vous aimez ou non.
+- **À vous de voir :** revenus, santé, politique, religion.
+- **Jamais :** mots de passe, codes PIN, codes reçus, numéros de carte, photos de votre pièce d'identité.
+# Les sondages dans notre appli
+Dans [Clinko](@clinko), les sondages viennent d'entreprises partenaires. Quand l'une d'elles vous exclut, nous ne voyons pas la raison, et nous ne savons pas à l'avance combien vous correspondront un jour donné. Les pièces s'ajoutent quand le partenaire nous signale un sondage terminé. Les réponses inventées sont contraires aux [règles](@rules). Et si vous n'aimez pas les sondages, laissez-les : les jeux marchent sans eux.
+Q Pourquoi suis-je exclu de tous les sondages ? :: Le plus souvent parce qu'on ne cherche pas votre groupe aujourd'hui. Complétez votre profil, revenez à une autre heure et essayez aussi une appli d'un autre institut.
+Q Est-ce que je reçois quelque chose pour un sondage qui m'a exclu ? :: Dans quelques applis un peu de points, dans la plupart rien. C'est dans les règles. Si cela arrive après 15 minutes, écrivez au support de l'institut avec une capture d'écran.
+Q Les applis de sondages sont-elles vraies ou fausses ? :: Il y a les deux. Une vraie est gratuite, annonce son minimum et ne demande jamais de carte. Les [dix vérifications](@legit) valent ici aussi.
+Q Quand arrivent les points ? :: Souvent en quelques minutes, parfois en quelques jours. L'institut peut d'abord regarder les réponses et refuser plus tard celles qui sont bâclées.
+Q Pourquoi est-ce que je reçois si peu de sondages ? :: Cela dépend de votre pays, de votre âge et des commandes du moment. Là où peu d'entreprises demandent, il y en a simplement moins.
+Q Puis-je répondre deux fois au même sondage ? :: Non, même par une autre appli. Cela se remarque, et en général aucun des deux ne compte.
 `;
 
 export const GENERAL_FR = `

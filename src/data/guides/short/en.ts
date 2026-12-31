@@ -663,4 +663,189 @@ Q Is there a level 101? :: Not yet. Level 100 is the end at the moment.
 Q Can I skip to the last level in the game? :: No, there the levels open one after the other. Here on this page you can play it right away.
 Q Is level 100 the hardest one? :: For many it isn't. Boards with a single free arrow, such as level 49, feel harder. Help for them: [hard levels](@a-hard).
 Q How long do you need for all 100? :: We have no measured number yet, because the game is still in testing. The first boards take about a minute, the big ones a good deal longer.
+
+@ promise earn-100-dollars-a-day-app 2026-12-31 long
+T Earn $100 a Day With an App? Check Any Promise in Seconds
+H "Earn $100 a day" with an app: can that be true?
+S Free apps live from ads, and a single video brings them a few cents at most. So every promised sum per day is a number of videos, and you can work it out.
+D Apps that promise $100 a day: what one video ad really pays, how many hours it would take, where bigger sums come from, and a calculator for every promise.
+? An app promises $100 a day for watching videos. What do you check first? | The stars in the store | *How many videos that would be :: Even at American prices it is more than 3,000 a day. > 1
+? What does one watched video bring the app? | About a dollar | *A few cents at most, often far less :: It depends above all on the country. > 3
+? Where can a bigger sum really come from? | *Work that somebody needs | More apps at the same time :: No app adds hours to your day. > 4
+? You got a small first payout at once. What does it prove? | That the app is genuine | *Very little :: It is the cheapest advert there is, and the deposit comes after it. > 6
+# Put the promise to the test
+Choose the sum from the advert and what advertisers pay in your country. The calculator is generous: it acts as if the app gave you everything and kept nothing for itself.
+% promise | Can a day be that long? | The prices are rough averages for full videos in games. Each video counts as 30 seconds, without a break.
+# How the sum works
++ Advertisers pay a price for a thousand videos that are watched to the end.
++ Divide it by a thousand, and you have the price of one video.
++ The app needs a part of that for servers, people and taxes.
++ What is left can become coins or points for the players.
+At American prices, $30 for a thousand videos, one video brings 3 cents. For $100 that makes 3,333 videos of 30 seconds each, almost 28 hours. A day has 24. In Brazil or Mexico, at about $3 for a thousand, it would be 278 hours.
+# What a thousand videos bring, country by country
+| Country | For 1,000 videos | For one video
+| United States | $30 | 3 cents
+| United Kingdom | $22 | 2.2 cents
+| Germany | $14 | 1.4 cents
+| France | $10 | 1 cent
+| Mexico | $3.40 | 0.34 cents
+| Brazil | $3.10 | 0.31 cents
+These are [measured averages](https://www.appadrevenue.com/guides/mobile-ad-ecpm-by-country) for games on Android from April to June 2024, rounded. For India, Indonesia or Egypt that list has only an estimate, about $2.50. The country of the phone counts, so nobody in Mexico is paid American prices. And it is what the app gets, not what reaches you.
+# Where a bigger sum can come from
+| What you do | Who pays | What to expect
+| Watch videos, play small games | Advertisers | The smallest amounts, at any hour
+| Answer surveys | Companies that want opinions | More for each minute, but only when one fits you: [why surveys end early](@surveys)
+| Try out an app or a service | The maker of that app | Once for each offer, often with conditions
+| Sell something, do a job | A customer | Real money for real work, and no app does the work for you
+The further down the list, the more it brings and the more it asks of you. An advert that promises the sum from the last line for the work from the first one isn't telling the truth.
+# Possible or not?
+g Six sentences from adverts | Possible | Impossible
+y "A small reward after some weeks of playing" :: Small sums add up. That is how genuine rewards apps work.
+n "$100 every day, guaranteed" :: Nobody can guarantee it, because nobody knows how many adverts there will be tomorrow.
+n "Watch 10 videos and get $10" :: That would be $1,000 for a thousand videos. No advertiser pays that.
+y "More in the United States than in Mexico for the same videos" :: Advertisers pay by country, so it is true, even if it feels unfair.
+n "Put in $10 today, take out $20 tomorrow" :: Then the money comes from people who pay in after you, until nobody comes any more.
+y "One survey can bring more than an hour of videos" :: Often it does. A company pays more for ten minutes of honest answers.
+# How these adverts work on you
+= A picture of a huge balance :: Made in a minute. A number costs nothing as long as nobody can take it out.
+= A famous face recommends the app :: Voices and faces can be made by a computer today. Look at the real page of that person.
+= "Only 50 places left" :: An app has no places. The hurry is there so that you don't do the sum.
+= "I got my first $5 at once" :: May even be true. It is meant to make you trust them before they ask for a deposit.
+# What you can expect instead
+An honest app names no sum per day, because it can't know it. It depends on your country, on the adverts of that day and on your time. What it can name is the minimum for a reward, how long a request takes and what exists in your country.
+Treat it as a small extra for minutes that would be empty anyway, and decide beforehand how many minutes that will be. In [Clinko](@clinko), our own app, you won't find a promise per day either. What is written down is [how redeeming works](@redeem).
+# Before you believe a number
+X There is a sum per day in the advert? Then I work it out first
+X I know who pays for it
+X Nobody wants money from me beforehand
+X The minimum for a reward is written down
+X I have read the newest reviews and not only the best ones
+X I would still like the app if it brought me nothing today
+The long version for every app: [real or fake?](@legit)
+Q Which app really gives $100 a day? :: None that only shows you videos or small games. Such a sum takes work that somebody pays for: selling, designing, delivering, teaching.
+Q How much does an app get for one video ad? :: From about a quarter of a cent in many countries to about 3 cents in the United States, for a video watched to the end. What reaches the player is a part of that.
+Q Can I reach the sum with several phones? :: No. Even one phone can't show more than 2,880 videos of 30 seconds in 24 hours, and nearly every app blocks people with several accounts.
+Q Is an app with a daily bonus fake then? :: No. A daily bonus of a few points is normal. A fixed amount of money for everybody, every single day, is not.
+Q Are "earn $50 a day" apps different? :: It is the same sum with half the videos. At American prices that is still almost 14 hours of watching.
+Q I have already paid a deposit. What now? :: Pay nothing more, whatever they write. Call your bank first, then report it. The steps are in [real or fake](@legit).
+
+@ no-invites rewards-apps-without-inviting-friends 2026-12-31 long
+T Apps That Pay Without Invites: What Works on Your Own
+H Rewards apps without inviting friends: what works on your own
+S In a genuine rewards app you don't have to invite anybody. Friends may bring you an extra. If they become the condition for getting your own reward, leave.
+D Which apps pay without invites? How to tell a bonus from a condition, five ways that work on your own, and why "bring five friends first" can't work for everybody.
+? An app gives you points for each friend. What is that? | *A bonus, and fine | A fraud :: You lose nothing if you don't do it. > 2
+? "Invite five friends to unlock your balance." What is that? | A small favour | *A condition nobody told you about :: Genuine apps name their conditions on the first day. > 2
+? Everybody must bring five new people. How long can that go on? | For ever | *Only a few rounds :: In round 15 it would need more people than live on earth. > 3
+? When can you find out whether an app wants invites? | After some weeks | *Before you begin :: The page for redeeming shows it, and so do the reviews. > 5
+# Why every app wants your friends
+An app has to be found by people. Adverts for that cost money, and nobody knows whether those who come will stay. A friend who comes because of you often stays longer, and costs the app only a small bonus. That is an ordinary trade. Shops, banks and phone companies do the same.
+So a page called "Invite friends" says nothing bad about an app. What counts is what happens to those who never open it.
+# Extra or condition: that is the whole difference
+| | An extra | A condition
+| What it says | "Get a bonus for each friend" | "Invite 5 friends to unlock your balance"
+| When you learn about it | On the first day | When you want to redeem
+| Without friends you lose | Nothing | Everything you have collected
+| What to do | Use it or leave it | Leave the app
+!! The most common version: the balance is there, the button is green, and only then a window says that one friend is missing. When the friend has come, another one is missing.
+# What if everybody had to invite?
+Let everybody bring a few new people and count the rounds. You will see why such a rule can never work for all.
+% chain | How far does it go? | Worked out with about 8.2 billion people. In real life it stops much earlier, because friends know the same friends.
+With five each, about 80 percent of all people stand in the last round and wait for others who never come. That isn't bad luck, it is built into the rule.
+# Five ways that work on your own
+| Way | What you do | Good to know
+| Games with videos | Play small rounds and collect points | Always there, small amounts: [what a video brings](@promise)
+| Daily bonus and tasks | Open the app and do what today asks | The least effort, and it counts days, not friends
+| Surveys | Give your opinion | More for each minute, but not every one fits: [why](@surveys)
+| Quizzes | Know something and be quick | Only the ones without an entry fee: [how to tell](@quiz-legit)
+| Cashback | Buy what you would buy anyway | Only for things you really need
+Two of them next to each other are enough. With five apps you reach the minimum in none.
+# How to find out before you begin
++ Search the reviews in the store for "invite" and "refer".
++ Read the newest ones first. A rule like this often appears later.
++ After installing, go to the page for redeeming before you play. It should name a number of points and nothing else.
++ Look through the rules for "active friends", "team" and "unlock".
++ Redeem the smallest reward as soon as you can. After that you know it for sure.
+# Extra or trap?
+g Six sentences you may meet | Extra | Trap
+y "A bonus for each friend who plays" :: You get more with friends, but you don't need them.
+n "Your balance is ready. Invite 3 friends to release it" :: It is your balance already. Nobody has to release it.
+y "Share your code if you like" :: Nothing happens if you don't.
+n "With VIP you don't need any friends" :: Now you would be paying to get what you have collected.
+n "Only one friend is missing", for days :: The number is meant to stay close, never to reach zero.
+y "Invited friends must be real players" :: Good. It keeps out people who invite themselves.
+# If you do want to invite somebody
+- Only people who like small games. The others install it for you once and never open it.
+- Say honestly what it is: a small extra, paid for by ads.
+- Not under strangers' videos and not in groups about something else.
+- Never a second account of your own. Apps notice it, and all accounts can be blocked.
+- No children. Most of these apps are for adults only.
+# And in our own app?
+In [Clinko](@clinko) nobody has to invite anybody. The wheel, the games, the quiz, the tasks, the daily bonus and the leaderboard all work alone, and for [redeeming](@redeem) you need coins, not friends. If you do invite somebody who really plays, you get {friend} coins for it: [how the code works](@invite).
+Q Which app pays without inviting anyone? :: Every genuine rewards app does. Look at its page for redeeming: if only a number of points stands there, you can reach it alone.
+Q Why does my app suddenly want invites? :: Either the rule was hidden from the beginning, or it is new. Both are reasons to redeem what you can and leave the rest.
+Q Is "refer and earn" a pyramid scheme? :: A bonus for a recommendation isn't. It becomes one when people pay to get in and their money goes to those above them. That is forbidden in many countries.
+Q Can I invite myself with a second phone? :: No. Phones, networks and accounts can be compared, and nearly all rules forbid it.
+Q Do I have to give the app my contacts? :: No. A code or a link that you send yourself is enough. Say no when an app asks for your address book.
+
+@ surveys survey-apps-why-disqualified 2026-12-31 long
+T Survey Apps: Why You Get Disqualified, and What Helps
+H Thrown out in the middle of a survey: why it happens, and what helps
+S A survey looks for certain people and needs only so many of them. If you don't fit or come too late, it ends. That is annoying, but mostly not a trick.
+D Why survey apps disqualify you after a few questions, what "quota full" and "screened out" mean, how to get through more often, and how to tell real ones from fakes.
+? A survey sends you away after three questions. What is the usual reason? | Your answers were wrong | *Somebody else was wanted :: There are no wrong opinions, only orders for certain groups. > 2
+? What does "quota full" mean? | *Enough people like you have answered | Your phone's memory is full :: You fitted, but you came too late. > 3
+? Would it help to say that you are somebody else? | Yes, then more surveys fit | *No, it gets noticed :: The same question comes twice, and the answers don't match. > 5
+? Which question has no place in a survey? | Your age | What you earn, roughly | *The number of your bank card :: Nobody needs it for an opinion. > 6
+# Who pays for your opinion
++ A company wants to know something, for example which of two bottles people would take from the shelf.
++ It orders answers: 500 people between 25 and 45 who drive a car.
++ A research firm looks for these people and passes the survey on to apps.
++ You answer. The firm looks at whether the answers are complete and make sense.
++ The app is paid for each good set of answers, and a part of it reaches you.
+So nobody pays for your time. They pay for a complete set of answers from the right person. That one sentence explains almost everything that is annoying about surveys.
+# Be one of a hundred
+% sieve | 100 people, one survey, 8 places | 
+# What the messages mean
+| Message | What it means | What you can do
+| "You don't qualify", "screened out" | They are looking for somebody else | Nothing. Take the next one
+| "Quota full" | Enough people like you have answered | Start sooner next time
+| "Quality check failed" | Too fast, or answers that don't fit together | Read calmly and answer honestly
+| "No longer available" | The survey has been closed | Take the next one
+| A white page | Connection, VPN or an ad blocker | Switch both off and try once more
+Some apps give a few points for being sent away, most give nothing. It is written in their rules. Google says it openly about its own survey app: for questions that only find out whether you fit, [there may be no payment](https://support.google.com/opinionrewards/answer/7378183?hl=en).
+# How careless answers are noticed
+= You are too fast :: The time for each page is measured. Whoever reads nothing is done in a quarter of it.
+= You always tick the same column :: Twenty times "I agree" in a row looks like a thumb and not like an opinion.
+= "Please choose blue here" :: A question that is only there to see whether you are reading. Blue is the only right answer.
+= Your age changes :: The same thing is asked twice, far apart and in other words.
+# What really helps
+X My profile is complete and true, and the same everywhere
+X I start soon after the survey has appeared
+X I have ten quiet minutes and a stable connection
+X VPN and ad blocker are switched off
+X I read every question, the boring ones too
+X Too long for too little? Then I leave it at the start and not in the middle
+!! Don't pretend to be somebody else to get in. Later the answers don't fit together, and then you lose the survey and sometimes the account.
+# A normal question or a warning?
+g Would you answer this? | Normal | Stop
+y How old are you, and in which region do you live? :: That is how they find out whether you fit.
+y How much does your household earn, roughly? :: Common, in steps. "Prefer not to say" is a complete answer.
+n What is the number on your bank card? :: Never. Nobody needs it for an opinion.
+n Pay a small fee to unlock better surveys :: You get paid for answers, you don't pay for questions.
+n Type in the code you have just received by SMS :: That code opens one of your accounts. It belongs to nobody else.
+y Do you own a car, a dog or a dishwasher? :: Sounds odd, but it only sorts people into groups.
+# What you give away
+A survey costs no money, but it costs something: you tell strangers about yourself. Research firms usually look at groups and not at single people, but no app can see what happens with every answer. So decide for yourself where your line is.
+- **Fine to say:** age, region, habits, what you like and don't like.
+- **Your own choice:** income, health, politics, religion.
+- **Never:** passwords, PINs, codes, card numbers, photos of your ID card.
+# Surveys in our own app
+In [Clinko](@clinko) the surveys come from partner companies. When one of them sends you away, we can't see the reason, and we don't know beforehand how many will fit you on a given day. The coins are added when the partner reports a finished survey to us. Invented answers are against the [rules](@rules). And if you don't like surveys, leave them out: the games work without them.
+Q Why am I disqualified from every survey? :: Mostly because your group isn't being looked for today. Fill in your profile completely, come at another time of day, and look into a second app from another firm.
+Q Do I get anything for a survey that threw me out? :: In some apps a few points, in most nothing. It is in the rules. If it happens after 15 minutes, write to the support of the survey company with a screenshot.
+Q Are survey apps real or fake? :: Both exist. A genuine one is free, names its minimum and never asks for a card. The [ten checks](@legit) work here too.
+Q When do the points arrive? :: Often within minutes, sometimes after days. The firm may look at the answers first, and it can refuse careless ones later.
+Q Why do I get so few surveys? :: It depends on your country, your age and on what is being ordered. In countries where few companies ask, there is simply less.
+Q Can I answer the same survey twice? :: No, not even through another app. It is noticed, and usually neither of them counts.
 `;

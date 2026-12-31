@@ -33,6 +33,12 @@ const DEMOS = {
   round: dynamic(() => import("./round")),
   tictactoe: dynamic(() => import("./tictactoe")),
   latent: dynamic(() => import("./latent")),
+  shrink: dynamic(() => import("./shrink")),
+  airmail: dynamic(() => import("./airmail")),
+  iprange: dynamic(() => import("./iprange")),
+  promise: dynamic(() => import("./promise")),
+  chain: dynamic(() => import("./chain")),
+  sieve: dynamic(() => import("./sieve")),
 };
 
 export function Demo({ name, use = {}, lang }: { name: keyof typeof DEMOS; use?: Use; lang: Lang }) {

@@ -2,14 +2,15 @@
 // It takes them from the finished website, so start that first (npx next start -p 3055). Needs Google Chrome and Node 22.
 //   node scripts/make-page-images.mjs                 (all)
 //   node scripts/make-page-images.mjs blog es         (only the blog and the Spanish guides)
+//   node scripts/make-page-images.mjs --new           (only pages that have no picture yet)
 import { spawn } from "node:child_process";
-import { mkdirSync, mkdtempSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import sharp from "sharp";
 
 const base = process.env.BASE ?? "http://localhost:3055", port = Number(process.env.PORT_CDP ?? 9377), wait = (ms) => new Promise((r) => setTimeout(r, ms));
-const LANGS = ["en", "hi", "es", "pt", "fr", "de", "ar", "id"], only = process.argv.slice(2), jobs = ["blog", ...LANGS].filter((j) => !only.length || only.includes(j));
+const LANGS = ["en", "hi", "es", "pt", "fr", "de", "ar", "id"], fresh = process.argv.includes("--new"), only = process.argv.slice(2).filter((a) => a !== "--new"), jobs = ["blog", ...LANGS].filter((j) => !only.length || only.includes(j));
 const chrome = spawn(process.env.CHROME ?? "C:/Program Files/Google/Chrome/Application/chrome.exe", ["--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${mkdtempSync(join(tmpdir(), "og-"))}`, "--hide-scrollbars", "--window-size=1200,630", "about:blank"], { stdio: "ignore" });
 let tab;
 for (let i = 0; !tab && i < 60; i++) { await wait(250); tab = await fetch(`http://127.0.0.1:${port}/json`).then((r) => r.json()).then((l) => l.find((t) => t.type === "page")).catch(() => null); }
@@ -46,7 +47,7 @@ for (const job of jobs) {
   const names = await ev(`(async()=>{await document.fonts.ready;const text=(e)=>e.textContent.trim();window.list=[...document.querySelectorAll(${JSON.stringify(blog ? "main article.group, main ul>li.group" : "main section ul>li.group")})].map((e)=>({art:e.querySelector(${JSON.stringify(blog ? "svg[viewBox='0 0 640 360'],img" : ":scope>div:first-child>div")}),title:text(e.querySelector("h2 a,h3 a")),path:e.querySelector("h2 a,h3 a").getAttribute("href")}));return window.list.map((e)=>e.path)})()`);
   for (const [i, p] of names.entries()) {
     const slug = p.split("/").at(-1), file = blog ? slug : p.includes("/guides/") ? await groupOf(p) : null;
-    if (!file) continue;
+    if (!file || (fresh && existsSync(`${dir}/${blog ? file : `${job}-${file}`}.jpg`))) continue;
     await ev(`(${card})(${i},${JSON.stringify(job)})`);
     const shot = await send("Page.captureScreenshot", { format: "png" });
     await sharp(Buffer.from(shot.data, "base64")).jpeg({ quality: 78, mozjpeg: true }).toFile(`${dir}/${blog ? file : `${job}-${file}`}.jpg`);

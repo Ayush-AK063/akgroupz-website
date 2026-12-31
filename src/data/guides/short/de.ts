@@ -662,6 +662,191 @@ Q Gibt es ein Level 101? :: Noch nicht. Im Moment ist bei Level 100 Schluss.
 Q Kann ich im Spiel zum letzten Level springen? :: Nein, dort öffnen sich die Level eins nach dem anderen. Auf dieser Seite kannst du es sofort spielen.
 Q Ist Level 100 das schwerste? :: Für viele nicht. Felder mit nur einem freien Pfeil, etwa Level 49, fühlen sich schwerer an. Hilfe dafür: [schwere Level](@a-hard).
 Q Wie lange braucht man für alle 100? :: Eine gemessene Zahl haben wir noch nicht, weil das Spiel gerade getestet wird. Die ersten Felder dauern etwa eine Minute, die großen deutlich länger.
+
+@ promise 50-euro-am-tag-verdienen-app 2026-12-31 long
+T 50 Euro am Tag verdienen per App? Rechne es selbst nach
+H „50 Euro am Tag“ mit einer App: Kann das stimmen?
+S Kostenlose Apps leben von Werbung, und ein Video bringt ihnen höchstens ein paar Cent. Jedes Versprechen pro Tag ist also eine Zahl von Videos.
+D App verspricht 50 Euro am Tag: was ein Werbevideo wirklich bringt, wie viele Stunden das wären, woher größere Beträge kommen, und ein Rechner für jedes Versprechen.
+? Eine App verspricht 50 Euro am Tag fürs Videoschauen. Was prüfst du zuerst? | Die Sterne im Store | *Wie viele Videos das wären :: Bei deutschen Preisen mehr als 3.800 am Tag. > 1
+? Was bringt ein ganz angesehenes Video der App? | Ungefähr einen Euro | *Höchstens ein paar Cent, oft viel weniger :: Das hängt vor allem vom Land ab. > 3
+? Woher kann ein größerer Betrag wirklich kommen? | *Aus Arbeit, die jemand braucht | Aus mehreren Apps gleichzeitig :: Keine App macht deinen Tag länger. > 4
+? Die erste kleine Auszahlung war sofort da. Was beweist das? | Dass die App echt ist | *Sehr wenig :: Es ist die billigste Werbung, die es gibt, und danach kommt die Einzahlung. > 6
+# Stell das Versprechen auf die Probe
+Wähl den Betrag aus der Werbung und das, was Werbekunden in deinem Land zahlen. Der Rechner ist großzügig: Er tut so, als gäbe dir die App alles und behielte nichts für sich.
+% promise | Kann ein Tag so lang sein? | Die Preise sind grobe Mittelwerte für ganze Videos in Spielen. Jedes Video zählt als 30 Sekunden, ohne Pause.
+# So geht die Rechnung
++ Werbekunden zahlen einen Preis für tausend Videos, die bis zum Ende laufen.
++ Teil ihn durch tausend, dann hast du den Preis für ein Video.
++ Einen Teil davon braucht die App für Server, Leute und Steuern.
++ Was übrig bleibt, kann zu Münzen oder Punkten für die Spieler werden.
+In Deutschland, bei etwa 13 € für tausend Videos, bringt ein Video 1,3 Cent. Für 50 € sind das 3.846 Videos zu je 30 Sekunden, also 32 Stunden. Der Tag hat 24. Und das auch nur, wenn die App nichts für sich behielte.
+# Was tausend Videos bringen, Land für Land
+| Land | Für 1.000 Videos | Für ein Video
+| USA | 30 $ | 3 US-Cent
+| Großbritannien | 22 $ | 2,2 US-Cent
+| Deutschland | 14 $ | 1,4 US-Cent
+| Frankreich | 10 $ | 1 US-Cent
+| Mexiko | 3,40 $ | 0,34 US-Cent
+| Brasilien | 3,10 $ | 0,31 US-Cent
+Das sind [gemessene Mittelwerte](https://www.appadrevenue.com/guides/mobile-ad-ecpm-by-country) aus Android-Spielen von April bis Juni 2024, gerundet und in Dollar. Es zählt das Land, in dem das Handy ist. Niemand bekommt also in Deutschland amerikanische Preise. Und es ist das, was die App bekommt, nicht das, was bei dir ankommt.
+# Woher ein größerer Betrag kommen kann
+| Was du tust | Wer zahlt | Was du erwarten kannst
+| Videos schauen, kleine Spiele spielen | Werbekunden | Die kleinsten Beträge, zu jeder Uhrzeit
+| Umfragen beantworten | Firmen, die Meinungen brauchen | Mehr pro Minute, aber nur, wenn eine zu dir passt: [warum sie abbrechen](@surveys)
+| Eine App oder einen Dienst ausprobieren | Der Hersteller dieser App | Einmal pro Angebot, oft mit Bedingungen
+| Etwas verkaufen, einen Auftrag erledigen | Ein Kunde | Echtes Geld für echte Arbeit, und keine App nimmt sie dir ab
+Je weiter unten in der Liste, desto mehr bringt es und desto mehr verlangt es. Eine Werbung, die den Betrag aus der letzten Zeile für die Mühe aus der ersten verspricht, sagt nicht die Wahrheit.
+# Möglich oder unmöglich?
+g Sechs Sätze aus der Werbung | Möglich | Unmöglich
+y „Eine kleine Prämie nach ein paar Wochen Spielen“ :: Kleines läppert sich zusammen. So arbeiten echte Prämien-Apps.
+n „Jeden Tag 50 €, garantiert“ :: Das kann niemand garantieren, weil niemand weiß, wie viel Werbung es morgen gibt.
+n „Schau 10 Videos und bekomm 10 €“ :: Das wären 1.000 € für tausend Videos. Das zahlt kein Werbekunde.
+y „In den USA mehr als in Deutschland, für dieselben Videos“ :: Werbekunden zahlen nach Land. Es stimmt also, auch wenn es sich unfair anfühlt.
+n „Zahl heute 10 € ein, heb morgen 20 € ab“ :: Dann kommt das Geld von denen, die nach dir einzahlen, bis keiner mehr kommt.
+y „Eine Umfrage kann mehr bringen als eine Stunde Videos“ :: Oft ist das so. Für zehn Minuten ehrliche Antworten zahlt eine Firma mehr.
+# Wie solche Werbung dich kriegt
+= Das Bild von einem riesigen Guthaben :: In einer Minute gemacht. Eine Zahl kostet nichts, solange sie keiner abheben kann.
+= Ein berühmtes Gesicht empfiehlt die App :: Stimmen und Gesichter kann heute ein Computer nachmachen. Sieh auf der echten Seite dieser Person nach.
+= „Nur noch 50 Plätze“ :: Eine App hat keine Plätze. Die Eile soll dich vom Rechnen abhalten.
+= „Meine ersten 5 € waren sofort da“ :: Kann sogar stimmen. Es soll Vertrauen schaffen, bevor die Einzahlung verlangt wird.
+# Was du stattdessen erwarten kannst
+Eine ehrliche App nennt keinen Betrag pro Tag, weil sie ihn nicht kennen kann. Er hängt an deinem Land, an der Werbung dieses Tages und an deiner Zeit. Was sie nennen kann: das Minimum für eine Prämie, wie lange eine Anfrage dauert und was es in deinem Land gibt.
+Nimm es als kleines Extra für Minuten, die sonst leer wären, und leg vorher fest, wie viele das sein sollen. In [Clinko](@clinko), unserer eigenen App, findest du auch kein Versprechen pro Tag. Was dort steht, ist, [wie das Einlösen geht](@redeem).
+# Bevor du einer Zahl glaubst
+X In der Werbung steht ein Betrag pro Tag? Dann rechne ich zuerst nach
+X Ich weiß, wer dafür zahlt
+X Niemand will vorher Geld von mir
+X Das Minimum für eine Prämie steht da
+X Ich habe die neuesten Bewertungen gelesen und nicht nur die besten
+X Die App würde mir auch gefallen, wenn sie mir heute nichts brächte
+Die lange Fassung für jede App: [echt oder Fake?](@legit)
+Q Welche App bringt wirklich 50 Euro am Tag? :: Keine, die dir nur Videos oder kleine Spiele zeigt. So ein Betrag braucht Arbeit, für die jemand zahlt: verkaufen, gestalten, liefern, unterrichten.
+Q Wie viel bekommt eine App für ein Werbevideo? :: Von etwa einem Viertel Cent in vielen Ländern bis zu rund 3 US-Cent in den USA, wenn das Video ganz läuft. Beim Spieler kommt ein Teil davon an.
+Q Geht es mit mehreren Handys? :: Nein. Ein Handy kann in 24 Stunden nicht mehr als 2.880 Videos zu 30 Sekunden zeigen, und fast jede App sperrt Leute mit mehreren Konten.
+Q Ist eine App mit Tagesbonus dann ein Fake? :: Nein. Ein Tagesbonus von ein paar Punkten ist normal. Ein fester Geldbetrag für alle, jeden einzelnen Tag, ist es nicht.
+Q Sind Apps mit „20 Euro am Tag“ anders? :: Es ist dieselbe Rechnung mit weniger Videos. Bei deutschen Preisen wären es immer noch fast 13 Stunden Zuschauen.
+Q Ich habe schon etwas eingezahlt. Was jetzt? :: Zahl nichts mehr, egal was sie schreiben. Ruf zuerst deine Bank an und melde es dann. Die Schritte stehen in [echt oder Fake](@legit).
+
+@ no-invites geld-verdienen-app-ohne-freunde-einladen 2026-12-31 long
+T Geld-verdienen-Apps ohne Freunde einladen: Was allein geht
+H Prämien-Apps ohne Freunde einladen: Was allein geht
+S In einer echten Prämien-App musst du niemanden einladen. Freunde können ein Extra bringen. Werden sie zur Bedingung für deine eigene Prämie, dann lass die App.
+D Welche Apps zahlen aus, ohne dass du Freunde einlädst? Bonus oder Bedingung, fünf Wege für dich allein und warum „bring erst fünf Freunde“ nie für alle klappt.
+? Eine App gibt dir Punkte für jeden Freund. Was ist das? | *Ein Bonus, völlig in Ordnung | Betrug :: Du verlierst nichts, wenn du es lässt. > 2
+? „Lade fünf Freunde ein, um dein Guthaben freizuschalten.“ Was ist das? | Ein kleiner Gefallen | *Eine Bedingung, von der niemand etwas gesagt hat :: Echte Apps nennen ihre Bedingungen am ersten Tag. > 2
+? Jeder muss fünf neue Leute mitbringen. Wie lange geht das gut? | Für immer | *Nur ein paar Runden :: In Runde 15 bräuchte es mehr Leute, als auf der Erde leben. > 3
+? Wann merkst du, ob eine App Einladungen verlangt? | Nach ein paar Wochen | *Bevor du anfängst :: Die Seite zum Einlösen zeigt es, und die Bewertungen auch. > 5
+# Warum jede App deine Freunde will
+Eine App muss gefunden werden. Werbung dafür kostet Geld, und niemand weiß, ob die Leute bleiben. Ein Freund, der deinetwegen kommt, bleibt oft länger und kostet die App nur einen kleinen Bonus. Das ist ein ganz normaler Handel. Läden, Banken und Mobilfunkfirmen machen es genauso.
+Eine Seite „Freunde einladen“ sagt also nichts Schlechtes über eine App. Entscheidend ist, was mit denen passiert, die sie nie öffnen.
+# Extra oder Bedingung: Das ist der ganze Unterschied
+| | Ein Extra | Eine Bedingung
+| Was dort steht | „Ein Bonus für jeden Freund“ | „Lade 5 Freunde ein, um dein Guthaben freizuschalten“
+| Wann du es erfährst | Am ersten Tag | Wenn du einlösen willst
+| Ohne Freunde verlierst du | Nichts | Alles, was du gesammelt hast
+| Was du tun solltest | Nutzen oder lassen | Die App verlassen
+!! Die häufigste Form: Das Guthaben ist da, der Knopf ist grün, und erst dann sagt ein Fenster, dass noch ein Freund fehlt. Ist er gekommen, fehlt der nächste.
+# Und wenn alle einladen müssten?
+Lass jeden ein paar neue Leute mitbringen und zähl die Runden. Dann siehst du, warum so eine Regel nie für alle klappen kann.
+% chain | Wie weit reicht das? | Gerechnet mit rund 8,2 Milliarden Menschen. In echt ist viel früher Schluss, weil Freunde dieselben Freunde kennen.
+Bei fünf pro Kopf stehen rund 80 Prozent aller Leute in der letzten Runde und warten auf andere, die nie kommen. Das ist kein Pech, das steckt in der Regel.
+# Fünf Wege, die allein gehen
+| Weg | Was du tust | Gut zu wissen
+| Spiele mit Videos | Kleine Runden spielen und Punkte sammeln | Immer da, kleine Beträge: [was ein Video bringt](@promise)
+| Tagesbonus und Aufgaben | App öffnen und tun, was heute dran ist | Am wenigsten Mühe, und es zählen Tage, nicht Freunde
+| Umfragen | Deine Meinung sagen | Mehr pro Minute, aber nicht jede passt: [warum](@surveys)
+| Quiz | Etwas wissen und schnell sein | Nur die ohne Eintritt: [woran du sie erkennst](@quiz-legit)
+| Cashback | Kaufen, was du sowieso kaufen würdest | Nur für Dinge, die du wirklich brauchst
+Zwei davon nebeneinander reichen. Mit fünf Apps erreichst du in keiner das Minimum.
+# So findest du es vorher heraus
++ Such in den Bewertungen im Store nach „einladen“ und „Freunde“.
++ Lies die neuesten zuerst. So eine Regel kommt oft später dazu.
++ Geh nach dem Installieren auf die Seite zum Einlösen, bevor du spielst. Dort sollte eine Punktzahl stehen und sonst nichts.
++ Such in den Regeln nach „aktive Freunde“, „Team“ und „freischalten“.
++ Lös die kleinste Prämie ein, sobald es geht. Danach weißt du es sicher.
+# Extra oder Falle?
+g Sechs Sätze, die dir begegnen können | Extra | Falle
+y „Ein Bonus für jeden Freund, der spielt“ :: Mit Freunden bekommst du mehr, aber du brauchst sie nicht.
+n „Dein Guthaben ist bereit. Lade 3 Freunde ein, um es freizugeben“ :: Es ist schon dein Guthaben. Das muss niemand freigeben.
+y „Teil deinen Code, wenn du magst“ :: Wenn nicht, passiert gar nichts.
+n „Mit VIP brauchst du keine Freunde“ :: Dann würdest du bezahlen, um zu bekommen, was du schon gesammelt hast.
+n „Nur noch ein Freund fehlt“, seit Tagen :: Diese Zahl soll nah bleiben und nie null werden.
+y „Eingeladene Freunde müssen echte Spieler sein“ :: Gut so. Das hält Leute draußen, die sich selbst einladen.
+# Wenn du doch jemanden einladen willst
+- Nur Leute, die kleine Spiele mögen. Die anderen installieren sie einmal dir zuliebe und öffnen sie nie wieder.
+- Sag ehrlich, was es ist: ein kleines Extra, bezahlt durch Werbung.
+- Nicht unter fremden Videos und nicht in Gruppen, in denen es um etwas anderes geht.
+- Nie ein zweites Konto von dir selbst. Apps merken das und können alle sperren.
+- Keine Kinder. Die meisten dieser Apps sind nur für Erwachsene.
+# Und in unserer eigenen App?
+In [Clinko](@clinko) muss niemand jemanden einladen. Das Glücksrad, die Spiele, das Quiz, die Aufgaben, der Tagesbonus und die Rangliste gehen allein, und zum [Einlösen](@redeem) brauchst du Münzen, keine Freunde. Lädst du doch jemanden ein, der wirklich spielt, bekommst du {friend} Münzen: [so funktioniert der Code](@invite).
+Q Welche App zahlt aus, ohne dass man jemanden einlädt? :: Jede echte Prämien-App. Sieh auf die Seite zum Einlösen: Steht dort nur eine Punktzahl, schaffst du es allein.
+Q Warum will meine App plötzlich Einladungen? :: Entweder war die Regel von Anfang an versteckt, oder sie ist neu. Beides ist ein Grund, einzulösen, was geht, und den Rest zu lassen.
+Q Ist „Freunde werben“ ein Schneeballsystem? :: Ein Bonus für eine Empfehlung nicht. Es wird eins, wenn Leute für den Einstieg zahlen und ihr Geld an die über ihnen geht. Das ist in Deutschland und vielen anderen Ländern verboten.
+Q Kann ich mich mit einem zweiten Handy selbst einladen? :: Nein. Handys, Netze und Konten lassen sich vergleichen, und fast alle Regeln verbieten es.
+Q Muss ich der App meine Kontakte geben? :: Nein. Ein Code oder ein Link, den du selbst verschickst, reicht. Sag nein, wenn sie dein Adressbuch will.
+
+@ surveys umfrage-apps-warum-rausgeworfen 2026-12-31 long
+T Umfrage-Apps: Warum du rausfliegst und was wirklich hilft
+H Mitten in der Umfrage rausgeworfen: warum das passiert und was hilft
+S Eine Umfrage sucht bestimmte Leute und braucht nur eine begrenzte Zahl. Passt du nicht oder kommst zu spät, endet sie. Das nervt, ist aber selten ein Trick.
+D Warum Umfrage-Apps dich nach ein paar Fragen rauswerfen, was „Quote voll“ und „screened out“ heißt, wie du öfter durchkommst und woran du echte erkennst.
+? Eine Umfrage schickt dich nach drei Fragen weg. Was ist der übliche Grund? | Deine Antworten waren falsch | *Es wurde jemand anderes gesucht :: Falsche Meinungen gibt es nicht, nur Aufträge für bestimmte Gruppen. > 2
+? Was heißt „Quote voll“? | *Genug Leute wie du haben schon geantwortet | Der Speicher deines Handys ist voll :: Du hättest gepasst, warst aber zu spät. > 3
+? Hilft es, dich als jemand anderes auszugeben? | Ja, dann passen mehr Umfragen | *Nein, das fällt auf :: Dieselbe Frage kommt noch einmal, und die Antworten passen nicht zusammen. > 5
+? Welche Frage hat in einer Umfrage nichts verloren? | Dein Alter | Dein ungefähres Einkommen | *Die Nummer deiner Bankkarte :: Für eine Meinung braucht die niemand. > 6
+# Wer für deine Meinung zahlt
++ Eine Firma will etwas wissen, zum Beispiel, welche von zwei Flaschen die Leute aus dem Regal nehmen würden.
++ Sie bestellt Antworten: 500 Leute zwischen 25 und 45, die Auto fahren.
++ Ein Marktforscher sucht diese Leute und gibt die Umfrage an Apps weiter.
++ Du antwortest. Der Marktforscher prüft, ob die Antworten vollständig sind und zusammenpassen.
++ Die App bekommt Geld für jeden guten Satz Antworten, und ein Teil davon kommt bei dir an.
+Niemand bezahlt also deine Zeit. Bezahlt werden vollständige Antworten von der richtigen Person. Dieser eine Satz erklärt fast alles, was an Umfragen nervt.
+# Sei einer von hundert
+% sieve | 100 Leute, eine Umfrage, 8 Plätze | 
+# Was die Meldungen bedeuten
+| Meldung | Was sie heißt | Was du tun kannst
+| „Du passt nicht ins Profil“, „screened out“ | Es wird jemand anderes gesucht | Nichts. Nimm die nächste
+| „Quote voll“, „quota full“ | Genug Leute wie du haben geantwortet | Fang beim nächsten Mal früher an
+| „Qualitätsprüfung nicht bestanden“ | Zu schnell, oder Antworten, die nicht zusammenpassen | In Ruhe lesen und ehrlich antworten
+| „Nicht mehr verfügbar“ | Die Umfrage ist geschlossen | Nimm die nächste
+| Eine weiße Seite | Verbindung, VPN oder Werbeblocker | Beides ausschalten und noch einmal versuchen
+Manche Apps geben ein paar Punkte, wenn du rausfliegst, die meisten nichts. Es steht in ihren Regeln. Google sagt es bei der eigenen Umfrage-App offen: Für Fragen, die nur klären, ob du passt, [gibt es unter Umständen kein Geld](https://support.google.com/opinionrewards/answer/7378183?hl=de).
+# Woran schlampige Antworten auffallen
+= Du bist zu schnell :: Die Zeit für jede Seite wird gemessen. Wer nichts liest, ist nach einem Viertel davon fertig.
+= Du kreuzt immer dieselbe Spalte an :: Zwanzigmal hintereinander „stimme zu“ sieht nach einem Daumen aus und nicht nach einer Meinung.
+= „Bitte wähle hier Blau“ :: Diese Frage prüft nur, ob du liest. Blau ist die einzige richtige Antwort.
+= Dein Alter ändert sich :: Dasselbe wird zweimal gefragt, weit auseinander und mit anderen Worten.
+# Was wirklich hilft
+X Mein Profil ist vollständig, stimmt und ist überall gleich
+X Ich fange bald an, nachdem die Umfrage aufgetaucht ist
+X Ich habe zehn ruhige Minuten und eine stabile Verbindung
+X VPN und Werbeblocker sind aus
+X Ich lese jede Frage, auch die langweiligen
+X Zu lang für zu wenig? Dann lasse ich sie am Anfang und nicht in der Mitte
+!! Gib dich nicht als jemand anderes aus, um reinzukommen. Später passen die Antworten nicht zusammen, und dann ist die Umfrage weg und manchmal auch das Konto.
+# Normale Frage oder Warnzeichen?
+g Würdest du das beantworten? | Normal | Stopp
+y Wie alt bist du, und in welcher Region wohnst du? :: So finden sie heraus, ob du passt.
+y Wie viel verdient dein Haushalt ungefähr? :: Üblich, in Stufen. „Möchte ich nicht sagen“ ist eine vollständige Antwort.
+n Welche Nummer hat deine Bankkarte? :: Nie. Für eine Meinung braucht die niemand.
+n Zahl eine kleine Gebühr für bessere Umfragen :: Du bekommst Geld für Antworten, du zahlst nicht für Fragen.
+n Gib den Code ein, der gerade per SMS gekommen ist :: Dieser Code öffnet eines deiner Konten. Er geht sonst niemanden etwas an.
+y Hast du ein Auto, einen Hund oder eine Spülmaschine? :: Klingt komisch, dient aber nur dazu, Gruppen zu bilden.
+# Was du dafür hergibst
+Eine Umfrage kostet kein Geld, aber etwas kostet sie: Du erzählst Fremden von dir. Marktforscher sehen sich meistens Gruppen an und keine einzelnen Leute, aber keine App kann sehen, was mit jeder Antwort passiert. Leg also selbst fest, wo deine Grenze ist.
+- **Kannst du sagen:** Alter, Region, Gewohnheiten, was du magst und was nicht.
+- **Deine Entscheidung:** Einkommen, Gesundheit, Politik, Religion.
+- **Nie:** Passwörter, PINs, Codes, Kartennummern, Fotos von deinem Ausweis.
+# Umfragen in unserer eigenen App
+In [Clinko](@clinko) kommen die Umfragen von Partnerfirmen. Schickt dich eine davon weg, sehen wir den Grund nicht, und wir wissen vorher auch nicht, wie viele an einem Tag zu dir passen. Die Münzen kommen dazu, wenn der Partner uns eine fertige Umfrage meldet. Erfundene Antworten verstoßen gegen die [Regeln](@rules). Und wenn du Umfragen nicht magst, lass sie weg: Die Spiele gehen auch ohne.
+Q Warum fliege ich aus jeder Umfrage raus? :: Meistens, weil deine Gruppe heute nicht gesucht wird. Füll dein Profil ganz aus, komm zu einer anderen Uhrzeit und sieh dir auch eine App von einer anderen Firma an.
+Q Bekomme ich etwas für eine Umfrage, die mich rausgeworfen hat? :: In manchen Apps ein paar Punkte, in den meisten nichts. Es steht in den Regeln. Passiert es nach 15 Minuten, schreib dem Support der Umfragefirma mit einem Screenshot.
+Q Sind Umfrage-Apps echt oder Fake? :: Es gibt beides. Eine echte ist kostenlos, nennt ihr Minimum und will nie eine Karte. Die [zehn Checks](@legit) gelten auch hier.
+Q Wann kommen die Punkte? :: Oft nach Minuten, manchmal nach Tagen. Der Marktforscher darf die Antworten erst ansehen und schlampige auch später noch ablehnen.
+Q Warum bekomme ich so wenige Umfragen? :: Das hängt an deinem Land, deinem Alter und daran, was gerade bestellt wird. Wo wenige Firmen fragen, gibt es einfach weniger.
+Q Kann ich dieselbe Umfrage zweimal beantworten? :: Nein, auch nicht über eine andere App. Das fällt auf, und meistens zählt dann keine von beiden.
 `;
 
 export const GENERAL_DE = `

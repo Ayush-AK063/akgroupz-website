@@ -662,6 +662,191 @@ Q Existe a fase 101? :: Ainda não. Por enquanto a fase 100 é o fim.
 Q Posso pular para a última fase no jogo? :: Não, lá as fases se abrem uma depois da outra. Nesta página você já pode jogá-la.
 Q A fase 100 é a mais difícil? :: Para muitos, não. Tabuleiros com uma única seta livre, como a fase 49, parecem mais difíceis. Ajuda para eles: [fases difíceis](@a-hard).
 Q Quanto tempo leva para as 100? :: Ainda não temos um número medido, porque o jogo está em testes. Os primeiros tabuleiros levam mais ou menos um minuto, os grandes bem mais.
+
+@ promise app-para-ganhar-100-reais-por-dia 2026-12-31 long
+T App para ganhar R$ 100 por dia: é verdade? Faça a conta
+H "Ganhe R$ 100 por dia" com um app: isso pode ser verdade?
+S Apps grátis vivem de anúncios, e um vídeo rende poucos centavos no máximo. Então toda promessa por dia é um número de vídeos, e você pode calcular.
+D App para ganhar 100 reais por dia existe? Quanto um vídeo paga de verdade, quantas horas levaria, de onde vêm valores maiores e uma calculadora para testar.
+? Um app promete R$ 100 por dia para ver vídeos. O que você olha primeiro? | As estrelas na loja | *Quantos vídeos isso daria :: Com os preços do Brasil, mais de 5.000 por dia. > 1
+? Quanto um vídeo visto até o fim rende para o app? | Uns cinco reais | *No Brasil, menos de 2 centavos :: Depende principalmente do país. > 3
+? De onde pode vir de verdade um valor maior? | *De um trabalho de que alguém precisa | De mais apps ao mesmo tempo :: Nenhum app coloca mais horas no seu dia. > 4
+? O primeiro pagamento pequeno caiu na hora. O que isso prova? | Que o app é sério | *Muito pouco :: É o anúncio mais barato que existe, e o depósito vem depois. > 6
+# Teste a promessa
+Escolha o valor do anúncio e o que os anunciantes pagam no seu país. A calculadora é generosa: ela finge que o app dá tudo para você e não fica com nada.
+% promise | Um dia pode ser tão longo? | Os preços são médias aproximadas de vídeos completos em jogos. Cada vídeo conta como 30 segundos, sem pausa.
+# Como se faz a conta
++ Os anunciantes pagam um preço por mil vídeos vistos até o fim.
++ Divida por mil e você tem o preço de um vídeo.
++ O app precisa de uma parte para servidores, pessoas e impostos.
++ O que sobra pode virar moedas ou pontos para os jogadores.
+No Brasil, com uns R$ 18 por mil vídeos, um vídeo rende 1,8 centavo. Para R$ 100 são 5.556 vídeos de 30 segundos: 46 horas. O dia tem 24. E isso só se o app não ficasse com nada.
+# Quanto rendem mil vídeos, país por país
+| País | Por 1.000 vídeos | Por um vídeo
+| Estados Unidos | US$ 30 | 3 centavos de dólar
+| Reino Unido | US$ 22 | 2,2 centavos de dólar
+| Alemanha | US$ 14 | 1,4 centavo de dólar
+| França | US$ 10 | 1 centavo de dólar
+| México | US$ 3,40 | 0,34 centavo de dólar
+| Brasil | US$ 3,10 | 0,31 centavo de dólar
+São [médias medidas](https://www.appadrevenue.com/guides/mobile-ad-ecpm-by-country) em jogos para Android de abril a junho de 2024, arredondadas. Vale o país em que o celular está, então ninguém no Brasil recebe preço dos Estados Unidos. E isso é o que o app recebe, não o que chega até você.
+# De onde pode vir um valor maior
+| O que você faz | Quem paga | O que esperar
+| Ver vídeos, jogar partidas curtas | Os anunciantes | Os menores valores, a qualquer hora
+| Responder pesquisas | Empresas que querem opiniões | Mais por minuto, mas só quando uma combina com você: [por que elas param no meio](@surveys)
+| Testar um app ou serviço | Quem fez esse app | Uma vez por oferta, muitas vezes com condições
+| Vender algo, fazer um serviço | Um cliente | Dinheiro real por trabalho real, e nenhum app faz isso por você
+Quanto mais para baixo na lista, mais rende e mais exige. Um anúncio que promete o valor da última linha pelo esforço da primeira não está dizendo a verdade.
+# Possível ou impossível?
+g Seis frases de anúncios | Possível | Impossível
+y "Uma pequena recompensa depois de algumas semanas jogando" :: O pouco vai somando. É assim que apps sérios funcionam.
+n "R$ 100 todo dia, garantido" :: Ninguém pode garantir, porque ninguém sabe quantos anúncios haverá amanhã.
+n "Veja 10 vídeos e receba R$ 20" :: Seriam R$ 2.000 por mil vídeos. Nenhum anunciante paga isso.
+y "Pelos mesmos vídeos, mais nos Estados Unidos do que no Brasil" :: Os anunciantes pagam por país. É verdade, mesmo que pareça injusto.
+n "Coloque R$ 20 hoje, tire R$ 40 amanhã" :: Aí o dinheiro vem de quem entra depois de você, até ninguém mais entrar.
+y "Uma pesquisa pode render mais do que uma hora de vídeos" :: Muitas vezes, sim. Uma empresa paga mais por dez minutos de respostas sinceras.
+# Como esses anúncios pegam você
+= A foto de um saldo enorme :: Feita em um minuto. Um número não custa nada enquanto ninguém consegue sacar.
+= Um rosto famoso recomenda o app :: Hoje um computador imita vozes e rostos. Olhe a página verdadeira dessa pessoa.
+= "Só restam 50 vagas" :: Um app não tem vagas. A pressa serve para você não fazer a conta.
+= "Meus primeiros R$ 10 caíram na hora" :: Pode até ser verdade. Serve para você confiar antes de pedirem um depósito.
+# O que você pode esperar no lugar disso
+Um app honesto não fala em valor por dia, porque não tem como saber. Depende do seu país, dos anúncios daquele dia e do seu tempo. O que ele pode dizer é o mínimo para uma recompensa, quanto demora um pedido e o que existe no seu país.
+Veja isso como um pequeno extra para minutos que ficariam vazios de qualquer jeito, e decida antes quantos minutos serão. No [Clinko](@clinko), o nosso app, você também não vai encontrar promessa por dia. O que está escrito é [como funciona o resgate](@redeem).
+# Antes de acreditar em um número
+X O anúncio fala em valor por dia? Então primeiro faço a conta
+X Sei quem paga
+X Ninguém quer dinheiro meu antes
+X O mínimo para uma recompensa está escrito
+X Li as avaliações mais novas, e não só as melhores
+X Eu gostaria do app mesmo que hoje ele não me desse nada
+A versão longa para qualquer app: [verdadeiro ou falso?](@legit)
+Q Qual app dá mesmo R$ 100 por dia? :: Nenhum que só mostre vídeos ou jogos curtos. Um valor assim pede um trabalho que alguém pague: vender, desenhar, entregar, ensinar.
+Q Quanto um app recebe por um vídeo? :: No Brasil, menos de 2 centavos de real, nos Estados Unidos uns 3 centavos de dólar, se o vídeo for visto até o fim. Para o jogador vai uma parte.
+Q E com vários celulares? :: Não. Um celular não consegue mostrar mais de 2.880 vídeos de 30 segundos em 24 horas, e quase todos os apps bloqueiam quem tem várias contas.
+Q Então um app com bônus diário é falso? :: Não. Um bônus diário de alguns pontos é normal. Um valor fixo em dinheiro para todos, todos os dias, não é.
+Q Os apps de "ganhe R$ 50 por dia" são diferentes? :: É a mesma conta com metade dos vídeos. No Brasil ainda seriam umas 23 horas assistindo.
+Q Já paguei um depósito. E agora? :: Não pague mais nada, escrevam o que escreverem. Ligue primeiro para o banco e depois denuncie. Os passos estão em [verdadeiro ou falso](@legit).
+
+@ no-invites app-para-ganhar-dinheiro-sem-convidar-amigos 2026-12-31 long
+T App para ganhar dinheiro sem convidar amigos: o que dá certo
+H Apps de recompensas sem convidar amigos: o que funciona sozinho
+S Em um app sério você não precisa convidar ninguém. Amigos podem render um extra. Se eles viram condição para você receber a sua própria recompensa, saia.
+D Qual app paga sem convidar ninguém? Como separar bônus de condição, cinco jeitos que funcionam sozinho e por que "traga cinco amigos" não dá certo para todos.
+? Um app dá pontos por cada amigo. O que é isso? | *Um bônus, e tudo bem | Uma fraude :: Você não perde nada se não fizer. > 2
+? "Convide cinco amigos para liberar o seu saldo." O que é isso? | Um pequeno favor | *Uma condição que ninguém contou :: Apps sérios dizem as condições no primeiro dia. > 2
+? Cada pessoa tem que trazer cinco. Até quando isso vai? | Para sempre | *Só algumas rodadas :: Na rodada 15 seriam necessárias mais pessoas do que vivem na Terra. > 3
+? Quando dá para saber se um app exige convites? | Depois de algumas semanas | *Antes de começar :: A página de resgate mostra, e as avaliações também. > 5
+# Por que todo app quer os seus amigos
+Um app precisa ser encontrado. Anúncios para isso custam dinheiro, e ninguém sabe se quem chega vai ficar. Um amigo que vem por sua causa costuma ficar mais tempo, e custa ao app só um pequeno bônus. É uma troca normal. Lojas, bancos e operadoras fazem o mesmo.
+Então uma página "Convide amigos" não diz nada de ruim sobre um app. O que conta é o que acontece com quem nunca abre essa página.
+# Extra ou condição: a diferença está toda aí
+| | Um extra | Uma condição
+| O que está escrito | "Um bônus por cada amigo" | "Convide 5 amigos para liberar o saldo"
+| Quando você descobre | No primeiro dia | Na hora de resgatar
+| Sem amigos você perde | Nada | Tudo o que juntou
+| O que fazer | Usar ou deixar | Sair do app
+!! A versão mais comum: o saldo está lá, o botão está verde, e só então uma janela diz que falta um amigo. Quando o amigo chega, falta outro.
+# E se todo mundo tivesse que convidar?
+Faça cada pessoa trazer algumas novas e conte as rodadas. Você vai ver por que uma regra assim nunca funciona para todos.
+% chain | Até onde isso vai? | Calculado com cerca de 8,2 bilhões de pessoas. Na vida real para muito antes, porque amigos conhecem os mesmos amigos.
+Com cinco para cada um, cerca de 80 por cento de todas as pessoas estão na última rodada, esperando por outras que nunca vêm. Não é azar, está dentro da regra.
+# Cinco jeitos que funcionam sozinho
+| Jeito | O que você faz | Bom saber
+| Jogos com vídeos | Jogar partidas curtas e juntar pontos | Sempre disponíveis, valores pequenos: [quanto rende um vídeo](@promise)
+| Bônus diário e tarefas | Abrir o app e fazer o que o dia pede | O menor esforço, e conta dias, não amigos
+| Pesquisas | Dar a sua opinião | Mais por minuto, mas nem toda combina: [por quê](@surveys)
+| Quiz | Saber algo e ser rápido | Só os que não cobram entrada: [como reconhecer](@quiz-legit)
+| Cashback | Comprar o que compraria de qualquer jeito | Só para o que você precisa mesmo
+Dois deles ao mesmo tempo bastam. Com cinco apps você não chega ao mínimo em nenhum.
+# Como descobrir antes de começar
++ Procure "convidar" e "indicação" nas avaliações da loja.
++ Leia primeiro as mais novas. Uma regra assim costuma aparecer depois.
++ Depois de instalar, vá à página de resgate antes de jogar. Ela deve dizer um número de pontos e mais nada.
++ Procure nas regras "amigos ativos", "equipe" e "desbloquear".
++ Resgate a menor recompensa assim que puder. Aí você tem certeza.
+# Extra ou armadilha?
+g Seis frases que você pode encontrar | Extra | Armadilha
+y "Um bônus por cada amigo que jogar" :: Com amigos você ganha mais, mas não precisa deles.
+n "O seu saldo está pronto. Convide 3 amigos para liberar" :: O saldo já é seu. Ninguém precisa liberar.
+y "Compartilhe o seu código se quiser" :: Se não quiser, nada acontece.
+n "Com o VIP você não precisa de amigos" :: Agora você pagaria para receber o que já juntou.
+n "Falta só um amigo", há dias :: Esse número existe para ficar perto, nunca para chegar a zero.
+y "Os convidados precisam ser jogadores de verdade" :: Bom sinal. Assim ficam de fora os que convidam a si mesmos.
+# Se você quiser convidar alguém mesmo assim
+- Só quem gosta de jogos curtos. Os outros instalam uma vez por sua causa e nunca mais abrem.
+- Diga com sinceridade o que é: um pequeno extra, pago por anúncios.
+- Não embaixo de vídeos de desconhecidos nem em grupos sobre outro assunto.
+- Nunca uma segunda conta sua. Os apps percebem e podem bloquear todas.
+- Nada de crianças. Quase todos esses apps são só para adultos.
+# E no nosso app?
+No [Clinko](@clinko) ninguém precisa convidar ninguém. A roleta, os jogos, o quiz, as tarefas, o bônus diário e o ranking funcionam sozinhos, e para [resgatar](@redeem) você precisa de moedas, não de amigos. Se convidar alguém que joga de verdade, você ganha {friend} moedas: [como o código funciona](@invite).
+Q Qual app paga sem convidar ninguém? :: Todo app de recompensas sério. Olhe a página de resgate: se lá só existe um número de pontos, dá para chegar sozinho.
+Q Por que o meu app de repente quer convites? :: Ou a regra estava escondida desde o começo ou é nova. Nos dois casos, resgate o que puder e deixe o resto.
+Q "Indique e ganhe" é pirâmide? :: Um bônus por indicação não é. Vira pirâmide quando as pessoas pagam para entrar e o dinheiro vai para quem está acima. No Brasil e em muitos países isso é proibido.
+Q Posso convidar a mim mesmo com outro celular? :: Não. Celulares, redes e contas podem ser comparados, e quase todas as regras proíbem.
+Q Preciso dar os meus contatos ao app? :: Não. Basta um código ou link que você mesmo envia. Diga não se ele pedir a sua agenda.
+
+@ surveys pesquisas-remuneradas-por-que-desqualificam 2026-12-31 long
+T Pesquisas remuneradas: por que desqualificam você e o que ajuda
+H Expulso no meio da pesquisa: por que acontece e o que ajuda
+S Uma pesquisa procura certas pessoas e só precisa de algumas. Se você não combina ou chega tarde, ela acaba. Irrita, mas quase nunca é um truque.
+D Por que apps de pesquisas desqualificam você depois de poucas perguntas, o que significa "cota cheia", como terminar mais pesquisas e reconhecer as verdadeiras.
+? Uma pesquisa dispensa você depois de três perguntas. Qual é o motivo mais comum? | As respostas estavam erradas | *Procuravam outra pessoa :: Não existe opinião errada, só encomendas para certos grupos. > 2
+? O que significa "cota cheia"? | *Já responderam pessoas suficientes como você | A memória do celular está cheia :: Você combinava, mas chegou tarde. > 3
+? Ajuda dizer que você é outra pessoa? | Sim, aí mais pesquisas combinam | *Não, eles percebem :: A mesma pergunta volta e as respostas não batem. > 5
+? Qual pergunta não tem lugar em uma pesquisa? | A sua idade | Quanto você ganha, mais ou menos | *O número do seu cartão :: Ninguém precisa disso para uma opinião. > 6
+# Quem paga pela sua opinião
++ Uma empresa quer saber alguma coisa, por exemplo qual de duas garrafas as pessoas pegariam na prateleira.
++ Ela encomenda respostas: 500 pessoas de 25 a 45 anos que dirigem.
++ Uma empresa de pesquisa procura essas pessoas e passa a pesquisa para os apps.
++ Você responde. A empresa olha se as respostas estão completas e fazem sentido.
++ O app recebe por cada bom conjunto de respostas, e uma parte chega até você.
+Então ninguém paga pelo seu tempo. Pagam pelas respostas completas da pessoa certa. Essa frase explica quase tudo o que irrita nas pesquisas.
+# Seja uma de cem pessoas
+% sieve | 100 pessoas, uma pesquisa, 8 vagas | 
+# O que as mensagens querem dizer
+| Mensagem | O que significa | O que você pode fazer
+| "Você não se qualifica", "screened out" | Procuram outra pessoa | Nada. Vá para a próxima
+| "Cota cheia", "quota full" | Já responderam pessoas suficientes como você | Comece mais cedo na próxima vez
+| "Controle de qualidade" | Rápido demais, ou respostas que não batem | Leia com calma e responda com sinceridade
+| "Não está mais disponível" | A pesquisa foi encerrada | Vá para a próxima
+| Uma página em branco | Conexão, VPN ou bloqueador de anúncios | Desligue os dois e tente mais uma vez
+Alguns apps dão uns pontos quando dispensam você, a maioria nada. Está nas regras deles. O Google diz isso abertamente sobre o próprio app de pesquisas: por perguntas que só servem para ver se você combina, [pode não haver pagamento](https://support.google.com/opinionrewards/answer/7378183?hl=pt-BR).
+# Como percebem respostas descuidadas
+= Você é rápido demais :: O tempo de cada página é medido. Quem não lê nada termina em um quarto dele.
+= Você marca sempre a mesma coluna :: Vinte vezes seguidas "concordo" parece um polegar, não uma opinião.
+= "Escolha azul aqui" :: Uma pergunta que só existe para ver se você está lendo. Azul é a única resposta certa.
+= A sua idade muda :: A mesma coisa é perguntada duas vezes, bem distante e com outras palavras.
+# O que ajuda de verdade
+X Meu perfil está completo, é verdadeiro e é igual em todo lugar
+X Começo logo depois que a pesquisa aparece
+X Tenho dez minutos tranquilos e uma conexão estável
+X A VPN e o bloqueador de anúncios estão desligados
+X Leio todas as perguntas, as chatas também
+X Longa demais por tão pouco? Largo no começo, e não no meio
+!! Não finja ser outra pessoa para entrar. Depois as respostas não batem, e aí você perde a pesquisa e às vezes a conta.
+# Pergunta normal ou aviso?
+g Você responderia isto? | Normal | Pare
+y Quantos anos você tem e em que região mora? :: É assim que descobrem se você combina.
+y Quanto a sua casa ganha, mais ou menos? :: Comum, por faixas. "Prefiro não dizer" é uma resposta completa.
+n Qual é o número do seu cartão? :: Nunca. Ninguém precisa disso para uma opinião.
+n Pague uma pequena taxa para liberar pesquisas melhores :: A gente recebe pelas respostas, não paga pelas perguntas.
+n Digite o código que você acabou de receber por SMS :: Esse código abre uma das suas contas. Não é de mais ninguém.
+y Você tem carro, cachorro ou lava-louças? :: Parece estranho, mas só serve para formar grupos.
+# O que você dá em troca
+Uma pesquisa não custa dinheiro, mas custa alguma coisa: você conta a desconhecidos sobre si. Empresas de pesquisa costumam olhar grupos e não pessoas isoladas, mas nenhum app consegue ver o que acontece com cada resposta. Então decida você onde fica o seu limite.
+- **Pode dizer:** idade, região, hábitos, do que gosta e do que não gosta.
+- **Você decide:** renda, saúde, política, religião.
+- **Nunca:** senhas, PINs, códigos, números de cartão, fotos do seu documento.
+# Pesquisas no nosso app
+No [Clinko](@clinko) as pesquisas vêm de empresas parceiras. Quando uma delas dispensa você, não vemos o motivo, e também não sabemos antes quantas vão combinar com você em cada dia. As moedas entram quando o parceiro nos informa uma pesquisa concluída. Respostas inventadas são contra as [regras](@rules). E se você não gosta de pesquisas, deixe de lado: os jogos funcionam sem elas.
+Q Por que sou desqualificado de todas as pesquisas? :: Quase sempre porque hoje não procuram o seu grupo. Complete o perfil, volte em outro horário e experimente também um app de outra empresa.
+Q Ganho algo por uma pesquisa que me dispensou? :: Em alguns apps uns pontos, na maioria nada. Está nas regras. Se acontecer depois de 15 minutos, escreva ao suporte da empresa da pesquisa com um print.
+Q Apps de pesquisas são verdadeiros ou falsos? :: Existem os dois. O verdadeiro é grátis, diz o mínimo e nunca pede cartão. As [dez checagens](@legit) também servem aqui.
+Q Quando os pontos chegam? :: Muitas vezes em minutos, às vezes em dias. A empresa pode olhar as respostas antes e recusar depois as descuidadas.
+Q Por que recebo tão poucas pesquisas? :: Depende do seu país, da sua idade e do que está sendo encomendado. Onde poucas empresas perguntam, simplesmente há menos.
+Q Posso responder a mesma pesquisa duas vezes? :: Não, nem por outro app. Eles percebem, e normalmente nenhuma das duas conta.
 `;
 
 export const GENERAL_PT = `
