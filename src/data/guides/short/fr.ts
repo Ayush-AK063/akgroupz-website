@@ -847,10 +847,68 @@ Q Les applis de sondages sont-elles vraies ou fausses ? :: Il y a les deux. Une 
 Q Quand arrivent les points ? :: Souvent en quelques minutes, parfois en quelques jours. L'institut peut d'abord regarder les réponses et refuser plus tard celles qui sont bâclées.
 Q Pourquoi est-ce que je reçois si peu de sondages ? :: Cela dépend de votre pays, de votre âge et des commandes du moment. Là où peu d'entreprises demandent, il y en a simplement moins.
 Q Puis-je répondre deux fois au même sondage ? :: Non, même par une autre appli. Cela se remarque, et en général aucun des deux ne compte.
+
+@ kinds gagner-de-l-argent-en-regardant-des-videos-vrai-ou-faux 2027-01-02 long
+T Gagner de l'argent en regardant des vidéos : vrai ou faux ?
+H Regarder des vidéos, taper sur l'écran ou payer pour gagner : quelles applis sont vraies ?
+S Demandez qui paie. Pour les vidéos, les sondages et les quiz, quelqu'un paie, donc de petites récompenses sont possibles. Pour taper sur l'écran, personne ne paie. Et une appli qui veut d'abord votre argent n'est pas une appli à récompenses.
+D Regarder des vidéos, taper sur des pièces, recopier des captchas ou payer un plan pour gagner : sept types d'applis comparés, qui paie et comment repérer les fausses.
+? Une appli affiche 2 000 000 de pièces. Combien valent-elles ? | Environ deux euros | *Sans le taux, personne ne le sait :: Un nombre sans taux d'échange n'est qu'un dessin. > 3
+? Qui paie quand vous regardez une vidéo dans une appli ? | *L'annonceur | Les autres joueurs :: Une petite somme par vidéo regardée jusqu'au bout. > 1
+? Il faut acheter un plan avant de pouvoir gagner. Qu'est-ce que c'est ? | Un investissement | *Une raison de partir :: L'argent vient alors de gens comme vous, pas des annonceurs. > 5
+? Qu'est-ce qui montre le plus vite si une appli est vraie ? | Son nombre d'étoiles | *Échanger la plus petite récompense :: Ce qui est arrivé une fois vaut mieux que n'importe quel avis. > 7
+# Qui paie ? Une seule question met de l'ordre
+Aucune appli ne peut donner plus qu'elle ne reçoit. La première question n'est donc pas « combien ? », mais « de qui ? ». Si quelqu'un a un intérêt à ce que vous faites, de petites récompenses sont possibles. Si vous ne trouvez personne, le solde est un dessin.
+# Sept types en un coup d'œil
+| Type | Qui paie | Est-ce vrai ? | Prudence quand
+| Regarder des vidéos | Les annonceurs | Oui, petites sommes | on promet un montant par jour
+| Jouer et gagner (petits jeux) | Les annonceurs | Oui, petites sommes | on demande un dépôt
+| Quiz | Les annonceurs | Oui, si c'est gratuit | il faut payer pour entrer
+| Sondages | Des entreprises qui cherchent des avis | Oui, si vous correspondez | on demande le numéro de votre carte
+| Taper et gagner (pièces) | Personne pour les tapes, seulement pour les pubs entre deux | Le plus souvent, de simples points | les nombres sont énormes et aucun taux n'est écrit
+| Recopier et gagner (captchas) | Presque personne | Le plus souvent un piège | l'inscription ou les « erreurs » se paient
+| Payer pour gagner (plans, niveaux VIP) | Vous, et ceux qui viennent après vous | Non | toujours
+Pour en savoir plus sur deux d'entre eux : [pourquoi un sondage vous exclut](@surveys) et [applis de quiz, vraies ou fausses](@quiz-legit).
+# Un million à l'écran : combien ça vaut ?
+Ces applis comptent en millions, parce que cela fait beaucoup d'effet. Bougez les deux curseurs et voyez comme le nombre seul en dit peu.
+% taps | Des pièces ne sont pas de l'argent | Cinq tapes par seconde, une pièce par tape. Presque personne ne tient ce rythme longtemps.
+Avant de commencer, cherchez une phrase dans l'appli : « tant de pièces donnent telle récompense ». Si elle n'y est pas, ou si elle change pendant que vous collectez, vous tapez pour rien.
+# Ce qui est normal dans une appli de vidéos
+- Vous regardez une vidéo jusqu'au bout et recevez quelques pièces ou points.
+- Certains jours il y a moins de vidéos, car ce sont les annonceurs qui décident, pas l'appli.
+- La même appli rapporte plus dans un pays que dans un autre.
+- Il y a un minimum pour échanger, et il est écrit dès le premier jour.
+Ce qu'une vidéo peut rapporter au maximum, et pourquoi une grosse somme par jour est impossible, est calculé ici : [vérifiez n'importe quelle promesse](@promise).
+# Pourquoi « payer pour gagner » ne peut pas marcher
+Un plan coûte 10 et promet 2 par jour. Au bout de cinq jours vous avez récupéré votre argent, ensuite tout est cadeau. Qui fait ce cadeau ? Il n'y a ni annonceur ni client, seulement les prochains qui achètent un plan. Quand il en vient moins, l'appli disparaît, souvent du jour au lendemain.
+!! Les premiers versements arrivent souvent pour de bon. Ils servent à vous faire acheter le plan supérieur et à amener vos amis. Ici, « elle m'a déjà payé » ne prouve rien.
+# Vrai ou faux ?
+g Six phrases lues dans des publicités | Peut être vrai | À fuir
+y « Regardez des vidéos et collectez des points pour des bons » :: Les annonceurs paient pour cela. Les sommes sont petites, mais l'échange est honnête.
+n « Chaque tape, c'est de l'argent réel » :: Personne ne paie pour une tape. Au mieux ce sont des points, et seul le taux dit ce qu'ils valent.
+n « Le niveau 2 coûte 20 et rapporte 5 par jour » :: C'est un plan, quel que soit son nom. Le revenu, c'est votre propre argent.
+y « Les sondages rapportent plus que les vidéos » :: À la minute, c'est souvent le cas. Mais tous ne sont pas pour vous.
+n « Recopiez 100 captchas, inscription 5 » :: Qui a vraiment du travail pour vous ne fait pas payer l'entrée.
+n « Votre solde sera libre une fois la taxe payée » :: Qui vous doit quelque chose ne demande pas d'argent d'abord. Il la déduirait, tout simplement.
+# Deux minutes avant d'installer
++ Écrivez en une phrase qui paie. Si vous n'y arrivez pas, laissez tomber.
++ Cherchez le taux et le minimum : combien de points pour quelle récompense ?
++ Cherchez « retrait », « frais » et « niveau » dans les avis les plus récents.
++ Regardez le développeur : un site, une adresse, d'autres applis ?
++ Collectez seulement jusqu'à la plus petite récompense et échangez-la. Après, vous savez.
+Les dix vérifications, avec un test à cliquer : [fiable ou arnaque ?](@legit)
+# Et notre propre appli ?
+[Clinko](@clinko) est de la famille « jouer et gagner » : neuf jeux rapides, un quiz par jour, des tâches et des sondages de partenaires. Ce sont des annonceurs et des instituts qui paient, il n'y a rien à acheter, et le taux est écrit dans l'appli avant que vous jouiez. Voici comment cela se passe : [échanger](@redeem).
+Q Gagner de l'argent en regardant des vidéos, est-ce vrai ? :: En petit, oui. Une vraie appli montre des publicités ordinaires, donne de petites sommes et annonce son minimum. Une fausse promet un montant fixe par jour ou demande des frais avant l'échange.
+Q Les applis où l'on tape sur l'écran sont-elles vraies ou fausses ? :: La tape est vraie, la valeur rarement. Personne ne paie pour des tapes, donc les pièces ne valent quelque chose que si l'appli annonce un taux et s'y tient. Échangez tôt, ou ne commencez pas.
+Q Payer un plan pour gagner de l'argent, est-ce fiable ? :: Non. S'il faut payer avant de gagner, c'est votre paiement qui est le revenu. Cela peut bien se passer pour les premiers et finit mal pour tous les autres.
+Q Les travaux de saisie de captchas existent-ils ? :: Il y en a quelques-uns, et ils rapportent très peu. Dès que l'inscription, la formation ou les « erreurs » coûtent de l'argent, c'est un piège.
+Q Quel type rapporte le plus à la minute ? :: En général les sondages, si l'un d'eux vous correspond. Les vidéos et les petits jeux rapportent moins, mais ils sont toujours là.
+Q Ces applis sont-elles sûres pour mon téléphone ? :: Les gratuites d'une boutique officielle sont en général inoffensives. N'installez jamais un fichier reçu dans une discussion, et ne donnez jamais à une appli vos SMS, votre écran ou vos codes.
 `;
 
 export const GENERAL_FR = `
-@ play jeux-pour-gagner-de-l-argent
+@ play jeux-pour-gagner-de-l-argent 2027-01-02
 T Jeux pour gagner de l'argent gratuitement : la vérité (2027)
 H Jeux pour gagner de l'argent gratuitement : comment ça marche vraiment
 S Les jeux gratuits à récompenses montrent des publicités et en rendent une part aux joueurs, en pièces ou en points. C'est un petit plus, pas un salaire.
@@ -882,6 +940,13 @@ y Avec un VPN, beaucoup de ces applis ne s'ouvrent pas :: Les annonceurs paient 
 + Regardez d'abord les missions, car jouer compte souvent aussi pour elles.
 + Jouez là où vous décidez, pas le hasard : questions, morpion.
 + Échangez tôt une petite quantité. Vous saurez si l'appli tient parole.
+# Quel jeu est fiable pour gagner de l'argent ? Cinq tests
++ **La boutique.** Il vient de Google Play ou de l'App Store, pas d'un fichier ou d'un groupe.
++ **L'argent.** Il ne demande rien : ni dépôt, ni inscription payante, ni « taxe » pour retirer.
++ **Le taux.** Avant de jouer, il dit combien de pièces donnent quelle récompense.
++ **Le minimum.** Il ne monte pas quand vous approchez. Les avis les plus récents le disent.
++ **Le vrai test.** Échangez la plus petite récompense. Si elle arrive, le jeu tient parole.
+Si un seul échoue, cherchez un autre jeu. Quels types d'applis tiennent presque toujours, et lesquels presque jamais : [vidéos, tapes, plans payants](@kinds).
 # Avant d'installer
 X Je connais le minimum pour échanger
 X Je sais combien de temps cela prend et ce qui existe dans mon pays

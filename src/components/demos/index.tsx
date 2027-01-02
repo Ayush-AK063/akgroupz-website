@@ -39,6 +39,10 @@ const DEMOS = {
   promise: dynamic(() => import("./promise")),
   chain: dynamic(() => import("./chain")),
   sieve: dynamic(() => import("./sieve")),
+  pushdb: dynamic(() => import("./pushdb")),
+  delpage: dynamic(() => import("./delpage")),
+  painter: dynamic(() => import("./painter")),
+  taps: dynamic(() => import("./taps")),
 };
 
 export function Demo({ name, use = {}, lang }: { name: keyof typeof DEMOS; use?: Use; lang: Lang }) {

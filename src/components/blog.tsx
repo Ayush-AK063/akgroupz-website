@@ -156,7 +156,24 @@ const ways = (
 const RANGES: [w: number, code: string][] = [[92, "KZ"], [150, "US"], [70, "FI"], [104, "CH"], [84, "GB"], [118, "IN"], [128, "US"], [150, "CA"], [80, "FR"], [96, "DE"], [142, "BR"], [90, "ID"]];
 const ranges = <>{[0, 1, 2].map((r) => { let x = r * -34 + 34; return RANGES.slice(r * 4, r * 4 + 4).map(([w, c], i) => { const at = x, own = c === "IN"; x += w * 1.32 + 10; return <g key={r + c + i} transform={`translate(${at + r * 20} ${66 + r * 82})`}><rect width={w * 1.32} height="64" rx="17" fill={own ? GOLD : LILAC} opacity={own ? 1 : 0.16 + ((i + r) % 3) * 0.08} /><text x={w * 0.66} y="42" textAnchor="middle" fontSize="27" fontWeight="600" fill={own ? "#100e1a" : "#fff"} opacity={own ? 1 : 0.75}>{c}</text></g>; }); })}</>;
 
+/** Files in a folder on the left, the server's list on the right. One is ready and goes over, the one in front of it stays. */
+const files = (
+  <>
+    {[0, 1, 2, 3].map((i) => { const y = 50 + i * 68, half = i === 2, go = i === 3; return <g key={i}><rect x="58" y={y} width="206" height="52" rx="14" fill={go ? GOLD : half ? "none" : LILAC} opacity={go || half ? 1 : 0.3} stroke={half ? LILAC : "none"} strokeWidth="3" strokeDasharray="8 8" /><rect x="80" y={y + 21} width={[104, 132, 88, 120][i]} height="10" rx="5" fill={go ? "#100e1a" : "#fff"} opacity={go ? 0.75 : half ? 0.35 : 0.8} />{i < 2 && <rect x="392" y={y} width="190" height="52" rx="14" fill={LILAC} opacity=".3" />}{i < 2 && <rect x="414" y={y + 21} width={[104, 132][i]} height="10" rx="5" fill="#fff" opacity=".8" />}</g>; })}
+    <path d="M286 280C340 280 320 212 368 212" fill="none" stroke={GOLD} strokeWidth="5" strokeLinecap="round" /><path d="m352 198 17 14-17 14" fill="none" stroke={GOLD} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="392" y="186" width="190" height="52" rx="14" fill={GOLD} /><rect x="414" y="207" width="120" height="10" rx="5" fill="#100e1a" opacity=".75" />
+    <rect x="58" y="186" width="206" height="52" rx="14" fill="none" /><path d="M286 212h20" stroke={LILAC} strokeWidth="5" strokeLinecap="round" opacity=".5" /><path d="M312 200v24" stroke={LILAC} strokeWidth="5" strokeLinecap="round" opacity=".5" />
+  </>
+);
+/** A person made of dots that is leaving: to the right less and less of it is left. */
+const leaving = Array.from({ length: 21 * 17 }, (_, i) => { const x = i % 21, y = Math.floor(i / 21), dx = x - 10, dy = y - 4, head = dx * dx + dy * dy < 11, body = y > 8 && (dx * dx) / 46 + ((y - 16.5) * (y - 16.5)) / 52 < 1; if (!head && !body) return null; const far = Math.max(0, (x - 7) / 14), gone = ((i * 37) % 100) / 100 < far * 1.25; return <rect key={i} x={126 + x * 17 + (gone ? far * 130 + ((i * 13) % 40) : 0)} y={34 + y * 17 - (gone ? ((i * 19) % 34) - 8 : 0)} width="12" height="12" rx="3.5" fill={gone ? GOLD : LILAC} opacity={gone ? 0.85 - far * 0.55 : 0.95} />; });
+/** A screen over a long picture made of tiles; some of them aren't painted yet. */
+const unpainted = <>{Array.from({ length: 27 }, (_, i) => { const x = i % 9, y = Math.floor(i / 9), lost = [4, 13, 14, 22, 23].includes(i); return <rect key={i} x={38 + x * 64} y={88 + y * 64} width="56" height="56" rx="10" fill={lost ? "none" : `hsl(${222 + x * 13} 62% ${44 + y * 7}%)`} stroke={lost ? GOLD : "none"} strokeWidth="3" strokeDasharray="7 7" />; })}<rect x="222" y="46" width="200" height="268" rx="30" fill="none" stroke="#fff" strokeWidth="6" /></>;
+
 const COVERS: Record<string, Art> = {
+  "supabase-db-push-staging-production-migration-repair": { back: "night", art: files },
+  "google-play-account-deletion-url": { back: "violet", art: leaving },
+  "blank-areas-when-scrolling-fast": { back: "blue", art: unpainted },
   "expo-release-build-r8-argument-cannot-be-cast": { back: "night", art: houses },
   "expo-ota-update-or-new-build": { back: "violet", art: ways },
   "country-from-ip-address-postgres": { back: "blue", art: ranges },

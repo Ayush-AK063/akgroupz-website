@@ -847,10 +847,68 @@ Q Sind Umfrage-Apps echt oder Fake? :: Es gibt beides. Eine echte ist kostenlos,
 Q Wann kommen die Punkte? :: Oft nach Minuten, manchmal nach Tagen. Der Marktforscher darf die Antworten erst ansehen und schlampige auch später noch ablehnen.
 Q Warum bekomme ich so wenige Umfragen? :: Das hängt an deinem Land, deinem Alter und daran, was gerade bestellt wird. Wo wenige Firmen fragen, gibt es einfach weniger.
 Q Kann ich dieselbe Umfrage zweimal beantworten? :: Nein, auch nicht über eine andere App. Das fällt auf, und meistens zählt dann keine von beiden.
+
+@ kinds geld-verdienen-mit-videos-schauen-echt-oder-fake 2027-01-02 long
+T Geld verdienen mit Videos schauen oder Tippen: echt oder Fake?
+H Videos schauen, auf Münzen tippen oder erst bezahlen: Welche Apps sind echt?
+S Frag, wer bezahlt. Für Videos, Umfragen und Quizspiele zahlt jemand, also sind kleine Prämien möglich. Fürs Tippen zahlt niemand. Und eine App, die zuerst dein Geld will, ist keine Prämien-App.
+D Videos schauen, Münzen antippen, Captchas abtippen oder einen Plan kaufen: sieben Arten von Verdienst-Apps im Vergleich, wer bezahlt und woran du Fakes erkennst.
+? Eine Tipp-App zeigt dir 2.000.000 Münzen. Was sind sie wert? | Etwa zwei Euro | *Ohne Kurs weiß das niemand :: Eine Zahl ohne Umrechnung ist nur ein Bild. > 3
+? Wer zahlt, wenn du in einer App ein Video ansiehst? | *Der Werbekunde | Die anderen Spieler :: Einen kleinen Betrag für jedes Video, das bis zum Ende läuft. > 1
+? Du musst einen Plan kaufen, bevor du verdienen kannst. Was ist das? | Eine Geldanlage | *Ein Grund zu gehen :: Dann kommt das Geld von Leuten wie dir und nicht von Werbekunden. > 5
+? Was zeigt am schnellsten, ob eine App echt ist? | Die Zahl ihrer Sterne | *Die kleinste Prämie einlösen :: Was einmal angekommen ist, zählt mehr als jede Bewertung. > 7
+# Wer bezahlt? Eine Frage ordnet alles
+Keine App kann mehr verschenken, als sie einnimmt. Die erste Frage heißt deshalb nicht „Wie viel?“, sondern „Von wem?“. Findest du jemanden, dem dein Tun etwas bringt, sind kleine Prämien möglich. Findest du niemanden, ist das Guthaben eine Zeichnung.
+# Sieben Arten auf einen Blick
+| Art | Wer bezahlt | Ist das echt? | Vorsicht, wenn
+| Videos schauen | Werbekunden | Ja, kleine Beträge | eine Summe pro Tag versprochen wird
+| Spielen (kurze Spiele) | Werbekunden | Ja, kleine Beträge | eine Einzahlung verlangt wird
+| Quiz | Werbekunden | Ja, wenn es kostenlos ist | es ein Startgeld gibt
+| Umfragen | Firmen, die Meinungen suchen | Ja, wenn du passt | jemand deine Kartennummer will
+| Tippen (Münzen antippen) | Fürs Tippen niemand, nur für die Werbung dazwischen | Meist nur Punkte | die Zahlen riesig sind und nirgends ein Kurs steht
+| Abtippen (Captchas, Texte) | Kaum jemand | Meist eine Falle | Anmeldung oder „Fehler“ Geld kosten
+| Erst bezahlen (Pläne, VIP-Stufen) | Du, und alle, die nach dir kommen | Nein | immer
+Mehr zu zweien davon: [warum Umfragen dich hinauswerfen](@surveys) und [Quiz-Apps, echt oder Fake](@quiz-legit).
+# Eine Million auf dem Bildschirm: Was ist sie wert?
+Tipp-Apps zählen gern in Millionen, weil das nach viel aussieht. Schieb an beiden Reglern und sieh, wie wenig die Zahl allein sagt.
+% taps | Münzen sind kein Geld | Fünfmal tippen pro Sekunde, eine Münze für jedes Mal. Das hält kaum jemand lange durch.
+Such vor dem Start einen Satz in der App: „So viele Münzen sind diese Prämie.“ Fehlt er, oder ändert er sich, während du sammelst, tippst du umsonst.
+# Was bei Video-Apps normal ist
+- Du siehst ein Video bis zum Ende und bekommst ein paar Münzen oder Punkte.
+- An manchen Tagen gibt es weniger Videos, denn das entscheiden die Werbekunden und nicht die App.
+- Dieselbe App bringt in einem Land mehr als in einem anderen.
+- Es gibt ein Minimum zum Einlösen, und es steht vom ersten Tag an da.
+Was ein Video höchstens bringen kann und warum 50 € am Tag unmöglich sind, ist hier ausgerechnet: [jedes Versprechen prüfen](@promise).
+# Warum „erst zahlen, dann verdienen“ nicht gehen kann
+Ein Plan kostet 10 und verspricht jeden Tag 2. Nach fünf Tagen hast du dein Geld zurück, danach ist alles geschenkt. Wer schenkt es? Es gibt keinen Werbekunden und keinen Käufer, nur die Nächsten, die einen Plan kaufen. Kommen weniger nach, ist die App weg, meist von einem Tag auf den anderen.
+!! Die ersten Auszahlungen kommen oft wirklich an. Sie sollen dich dazu bringen, den größeren Plan zu kaufen und Freunde zu holen. Dass eine App einmal gezahlt hat, beweist hier nichts.
+# Echt oder Fake?
+g Sechs Sätze aus der Werbung | Kann stimmen | Finger weg
+y „Videos ansehen und Punkte für Gutscheine sammeln“ :: Das bezahlen Werbekunden. Die Beträge sind klein, aber der Handel ist ehrlich.
+n „Jedes Tippen ist echtes Geld“ :: Fürs Tippen zahlt niemand. Es sind höchstens Punkte, und nur der Kurs sagt, was sie wert sind.
+n „Stufe 2 kostet 20 und bringt jeden Tag 5“ :: Das ist ein Plan, egal wie er heißt. Die Einnahme ist dein eigenes Geld.
+y „Umfragen bringen mehr als Videos“ :: Pro Minute ist das oft so. Aber nicht jede Umfrage passt zu dir.
+n „100 Captchas abtippen, Anmeldung 5“ :: Wer wirklich Arbeit hat, verlangt kein Startgeld.
+n „Dein Guthaben ist frei, sobald du die Steuer gezahlt hast“ :: Wer dir etwas schuldet, will nicht zuerst Geld. Er würde es einfach abziehen.
+# Zwei Minuten vor dem Installieren
++ Schreib in einem Satz auf, wer bezahlt. Geht das nicht, lass es.
++ Such den Kurs und das Minimum: wie viele Punkte für welche Prämie?
++ Such in den neuesten Bewertungen nach „Auszahlung“, „Gebühr“ und „Stufe“.
++ Sieh dir den Entwickler an: Gibt es eine Website, eine Adresse, andere Apps?
++ Sammle nur bis zur kleinsten Prämie und lös sie ein. Danach weißt du es.
+Alle zehn Prüfungen mit einem Test zum Durchklicken: [seriös oder Betrug?](@legit)
+# Und unsere eigene App?
+[Clinko](@clinko) gehört zu den Spiele-Apps: neun schnelle Spiele, ein tägliches Quiz, Aufgaben und Umfragen von Partnern. Bezahlt wird das von Werbekunden und Umfragefirmen, zu kaufen gibt es nichts, und der Kurs steht in der App, bevor du spielst. So läuft es ab: [einlösen](@redeem).
+Q Kann man mit Videos schauen wirklich Geld verdienen? :: Im Kleinen, ja. Eine echte App zeigt normale Werbung, gibt kleine Beträge und nennt ihr Minimum. Eine falsche verspricht eine feste Summe pro Tag oder will vor dem Einlösen eine Gebühr.
+Q Sind Tipp-Apps echt oder Fake? :: Das Tippen ist echt, der Wert meistens nicht. Fürs Tippen zahlt niemand, also sind die Münzen nur etwas wert, wenn die App einen Kurs nennt und dabei bleibt. Lös früh ein oder fang gar nicht an.
+Q Sind Apps seriös, bei denen man erst einen Plan kauft? :: Nein. Musst du vor dem Verdienen zahlen, ist deine Zahlung die Einnahme. Für die Ersten kann das gut gehen, für alle anderen endet es schlecht.
+Q Gibt es echte Jobs fürs Abtippen von Captchas? :: Ein paar, und sie bringen sehr wenig. Sobald Anmeldung, Schulung oder „Fehler“ Geld kosten, ist es eine Falle.
+Q Welche Art bringt am meisten pro Minute? :: Meistens Umfragen, wenn eine zu dir passt. Videos und kurze Spiele bringen weniger, sind aber immer da.
+Q Sind solche Apps sicher für mein Handy? :: Kostenlose aus einem offiziellen Store sind meistens harmlos. Installiere nie eine Datei aus einem Chat und gib keiner App deine SMS, deinen Bildschirm oder deine Codes.
 `;
 
 export const GENERAL_DE = `
-@ play mit-spielen-geld-verdienen
+@ play mit-spielen-geld-verdienen 2027-01-02
 T Mit Spielen Geld verdienen: So funktionieren die Apps (2027)
 H Mit Spielen Geld verdienen: was wirklich dahintersteckt
 S Kostenlose Prämienspiele zeigen Werbung und geben einen Teil davon als Münzen oder Punkte an die Spieler weiter. Ein kleines Extra, kein Gehalt.
@@ -882,6 +940,13 @@ y Mit VPN öffnen sich viele dieser Apps nicht :: Werbekunden zahlen für echte 
 + Schau zuerst in die Aufgaben, denn Spielen zählt oft auch dafür.
 + Spiel dort, wo du entscheidest und nicht das Glück: Fragen, Tic Tac Toe.
 + Lös früh etwas Kleines ein. Dann weißt du, ob die App Wort hält.
+# Welches Spiel ist seriös? Fünf Proben
++ **Der Store.** Es kommt aus Google Play oder dem App Store und nicht aus einer Datei oder einer Gruppe.
++ **Das Geld.** Es verlangt nichts: keine Einzahlung, keine Anmeldegebühr, keine „Steuer“ vor der Auszahlung.
++ **Der Kurs.** Schon vor dem Spielen steht da, wie viele Münzen welche Prämie sind.
++ **Das Minimum.** Es steigt nicht, wenn du näher kommst. Die neuesten Bewertungen erzählen davon.
++ **Die echte Probe.** Lös die kleinste Prämie ein. Kommt sie an, hält das Spiel Wort.
+Scheitert es an einer einzigen, such ein anderes. Welche Arten von Apps fast immer halten, was sie sagen, und welche fast nie: [Videos, Tippen, erst bezahlen](@kinds).
 # Bevor du installierst
 X Ich kenne das Minimum zum Einlösen
 X Ich weiß, wie lange es dauert und was es in meinem Land gibt

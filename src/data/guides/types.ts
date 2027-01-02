@@ -39,7 +39,7 @@ export type Block =
   | { guess: { t: string; yes: boolean; why: string }[]; title: string; yes: string; no: string }
   | { code: string; name: string }
   /** Something to try out: components/demos. `use` is passed on to it. */
-  | { demo: "board" | "levels" | "testers" | "planner" | "plinko" | "frames" | "race" | "snow" | "decide" | "answers" | "checker" | "wheel" | "codes" | "mask" | "login" | "adsfile" | "address" | "gate" | "pushway" | "hreflang" | "clock" | "round" | "tictactoe" | "latent" | "shrink" | "airmail" | "iprange" | "promise" | "chain" | "sieve"; title: string; text?: string; use?: Record<string, string | number | number[]> };
+  | { demo: "board" | "levels" | "testers" | "planner" | "plinko" | "frames" | "race" | "snow" | "decide" | "answers" | "checker" | "wheel" | "codes" | "mask" | "login" | "adsfile" | "address" | "gate" | "pushway" | "hreflang" | "clock" | "round" | "tictactoe" | "latent" | "shrink" | "airmail" | "iprange" | "promise" | "chain" | "sieve" | "pushdb" | "delpage" | "painter" | "taps"; title: string; text?: string; use?: Record<string, string | number | number[]> };
 
 export type Faq = { q: string; a: string };
 /** The questions beside the heading, before the reading begins. `right`: the place of the right option. `to`: the heading of the chapter that explains it. */

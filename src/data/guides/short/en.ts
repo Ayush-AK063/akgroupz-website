@@ -848,4 +848,62 @@ Q Are survey apps real or fake? :: Both exist. A genuine one is free, names its 
 Q When do the points arrive? :: Often within minutes, sometimes after days. The firm may look at the answers first, and it can refuse careless ones later.
 Q Why do I get so few surveys? :: It depends on your country, your age and on what is being ordered. In countries where few companies ask, there is simply less.
 Q Can I answer the same survey twice? :: No, not even through another app. It is noticed, and usually neither of them counts.
+
+@ kinds watch-and-earn-tap-to-earn-real-or-fake 2027-01-02 long
+T Watch and Earn, Tap to Earn, Pay to Earn: Real or Fake?
+H Watch and earn, tap to earn, pay to earn: which of them are real?
+S Ask who pays. For videos, surveys and quizzes somebody does, so small rewards are possible. Nobody pays for tapping. And an app that wants your money first is no rewards app.
+D Watch and earn, tap to earn, type and earn, pay to earn: seven kinds of earning apps compared. Who pays, which ones are real, and how to spot a fake in two minutes.
+? A tapping app shows you 2,000,000 coins. What are they worth? | About two dollars | *Nobody can say without the rate :: A number without an exchange rate is only a picture. > 3
+? Who pays when you watch a video in an app? | *The advertiser | The other players :: A small amount for each video that is watched to the end. > 1
+? You have to buy a plan before you can earn. What is that? | An investment | *A reason to leave :: Then the money comes from people like you, and not from advertisers. > 5
+? What shows you fastest whether an app is real? | The number of its stars | *Redeeming the smallest reward :: What has arrived once is worth more than any review. > 7
+# Who pays? One question sorts them all
+No app can give away more than it gets. So the first question isn't "how much?" but "from whom?". If you find somebody who gains something from what you do, small rewards are possible. If you find nobody, the balance is a drawing.
+# Seven kinds at a glance
+| Kind | Who pays | Is it real? | Be careful when
+| Watch and earn (videos) | Advertisers | Yes, for small amounts | a sum per day is promised
+| Play and earn (small games) | Advertisers | Yes, for small amounts | a deposit is asked for
+| Quiz and earn | Advertisers | Yes, if it is free | there is an entry fee
+| Surveys | Companies that want opinions | Yes, if you fit | somebody asks for a card number
+| Tap to earn (tapping coins) | Nobody pays for the taps, only for the ads in between | Mostly just points | the numbers are huge and no rate is written down
+| Type and earn (typing, captchas) | Hardly anybody | Mostly a trap | you pay for registration or for "mistakes"
+| Pay to earn (plans, VIP levels) | You, and those who come after you | No | always
+More about two of them: [why surveys end early](@surveys) and [quiz apps, real or fake](@quiz-legit).
+# A million on the screen: what is it worth?
+Tapping apps like to count in millions, because it feels like a lot. Move both sliders and see how little the number alone says.
+% taps | Coins are not money | Five taps a second with one coin for each. Hardly anybody keeps that up for long.
+Before you start, look for one sentence in the app: "so many coins are this reward". If it isn't there, or if it changes while you collect, you are tapping for nothing.
+# What is normal in a watch and earn app
+- You see a video to the end and get a few coins or points.
+- There are fewer videos on some days, because advertisers decide that and not the app.
+- The same app brings more in one country than in another.
+- There is a minimum for redeeming, and it is written down from the first day.
+What one video can bring at most, and why $100 a day is impossible, is worked out here: [check any promise](@promise).
+# Why "pay to earn" can't work
+A plan costs 10 and promises 2 every day. After five days you have your money back, after that it is a gift. Who gives it? There is no advertiser and no customer, only the next people who buy a plan. When fewer of them come, the app is gone, usually from one day to the next.
+!! The first payments often do arrive. They are meant to make you buy the bigger plan and bring your friends. That an app has paid once proves nothing here.
+# Real or fake?
+g Six sentences from adverts | Can be true | Hands off
+y "Watch videos and collect points for vouchers" :: Advertisers pay for it. The amounts are small, but the trade is honest.
+n "Every tap is real money" :: Nobody pays for a tap. At best it is points, and only their rate says what they are worth.
+n "Level 2 costs 20 and brings 5 every day" :: That is a plan, whatever it is called. Your money is the income.
+y "Surveys bring more than videos" :: Often that is so, for each minute. But you won't fit every survey.
+n "Type 100 captchas, registration 5" :: Whoever has work for you doesn't ask for an entry fee.
+n "Your balance is free once you have paid the tax" :: Nobody who owes you something asks for money first. It would simply be taken off.
+# Two minutes before you install
++ Write down in one sentence who pays. If you can't, leave it.
++ Look for the rate and the minimum: how many points for which reward?
++ Search the newest reviews for "withdraw", "fee" and "level".
++ Look at the developer: is there a website, an address, other apps?
++ Collect only up to the smallest reward and redeem it. After that you know.
+All ten checks with a test to click through: [is this app real or fake?](@legit)
+# Which kind is our own app?
+[Clinko](@clinko) is play and earn: nine quick games, a daily quiz, tasks and surveys from partners. Advertisers and survey companies pay for it, there is nothing to buy, and the rate stands in the app before you play. How that works is written here: [redeeming](@redeem).
+Q Is a watch and earn app real or fake? :: Both exist. A real one shows ordinary adverts, gives small amounts and names its minimum. A fake one promises a fixed sum per day or asks for a fee before you can redeem.
+Q Is tap to earn real or fake? :: The tapping is real, the value mostly isn't. Nobody pays for taps, so the coins are only worth something if the app names a rate and keeps to it. Redeem early or don't begin.
+Q Is pay to earn legit? :: No. If you have to pay before you can earn, your payment is the income. That can go well for the first ones and ends badly for everybody else.
+Q Are typing and captcha jobs real? :: A few exist and bring very little. As soon as registration, training or "mistakes" cost money, it is a trap.
+Q Which kind brings the most for a minute? :: Usually surveys, if one fits you. Videos and small games bring less, but they are always there.
+Q Are these apps safe for my phone? :: Free ones from an official store are usually harmless. Never install a file from a chat, and never give an app your SMS, your screen or your codes.
 `;

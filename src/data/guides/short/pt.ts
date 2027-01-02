@@ -847,10 +847,68 @@ Q Apps de pesquisas são verdadeiros ou falsos? :: Existem os dois. O verdadeiro
 Q Quando os pontos chegam? :: Muitas vezes em minutos, às vezes em dias. A empresa pode olhar as respostas antes e recusar depois as descuidadas.
 Q Por que recebo tão poucas pesquisas? :: Depende do seu país, da sua idade e do que está sendo encomendado. Onde poucas empresas perguntam, simplesmente há menos.
 Q Posso responder a mesma pesquisa duas vezes? :: Não, nem por outro app. Eles percebem, e normalmente nenhuma das duas conta.
+
+@ kinds ganhar-dinheiro-assistindo-videos-verdade-ou-mentira 2027-01-02 long
+T Ganhar dinheiro assistindo vídeos ou tocando na tela: verdade?
+H Assistir vídeos, tocar na tela ou pagar para ganhar: quais apps são de verdade?
+S Pergunte quem paga. Por vídeos, pesquisas e perguntas alguém paga, então pequenas recompensas são possíveis. Por tocar na tela ninguém paga. E um app que quer o seu dinheiro primeiro não é app de recompensas.
+D Assistir vídeos, tocar em moedas, digitar captchas ou pagar um plano para ganhar: sete tipos de apps comparados, quem paga, quais são reais e como notar um falso.
+? Um app de tocar mostra 2.000.000 de moedas. Quanto valem? | Uns dez reais | *Sem a taxa de troca ninguém sabe :: Um número sem taxa de troca é só um desenho. > 3
+? Quem paga quando você assiste a um vídeo no app? | *O anunciante | Os outros jogadores :: Um valor pequeno por vídeo assistido até o fim. > 1
+? Você precisa comprar um plano antes de ganhar. O que é isso? | Um investimento | *Um motivo para sair :: Então o dinheiro vem de gente como você, não dos anunciantes. > 5
+? O que mostra mais rápido se um app é real? | O número de estrelas | *Resgatar a menor recompensa :: O que já chegou uma vez vale mais do que qualquer avaliação. > 7
+# Quem paga? Uma pergunta organiza tudo
+Nenhum app consegue dar mais do que recebe. Por isso a primeira pergunta não é "quanto?", e sim "de quem?". Se você encontra alguém que ganha algo com o que você faz, pequenas recompensas são possíveis. Se não encontra ninguém, o saldo é um desenho.
+# Sete tipos de relance
+| Tipo | Quem paga | É de verdade? | Cuidado quando
+| Assistir vídeos e ganhar | Anunciantes | Sim, valores pequenos | prometem uma quantia por dia
+| Jogar e ganhar (jogos curtos) | Anunciantes | Sim, valores pequenos | pedem depósito
+| Perguntas e respostas | Anunciantes | Sim, se for grátis | existe taxa de entrada
+| Pesquisas | Empresas que querem opiniões | Sim, se você se encaixa | alguém pede o número do cartão
+| Tocar e ganhar (moedas) | Ninguém paga pelos toques, só pelos anúncios no meio | Quase sempre só pontos | os números são enormes e não há taxa de troca escrita
+| Digitar e ganhar (captchas) | Quase ninguém | Quase sempre armadilha | você paga cadastro ou "erros"
+| Pagar para ganhar (planos, níveis VIP) | Você, e quem vem depois de você | Não | sempre
+Mais sobre dois deles: [por que as pesquisas desqualificam](@surveys) e [apps de perguntas, reais ou falsos](@quiz-legit).
+# Um milhão na tela: quanto vale?
+Apps de tocar contam em milhões porque parece muito. Mexa nos dois controles e veja como o número sozinho diz pouco.
+% taps | Moedas não são dinheiro | Cinco toques por segundo, uma moeda por toque. Quase ninguém aguenta esse ritmo por muito tempo.
+Antes de começar, procure uma frase no app: "tantas moedas são esta recompensa". Se ela não existe, ou se muda enquanto você junta, você está tocando à toa.
+# O que é normal em um app de assistir vídeos
+- Você vê um vídeo até o fim e recebe algumas moedas ou pontos.
+- Há dias com menos vídeos, porque quem decide isso são os anunciantes, não o app.
+- O mesmo app dá mais em um país do que em outro.
+- Existe um mínimo para resgatar, e ele está escrito desde o primeiro dia.
+Quanto um vídeo pode render no máximo, e por que uma quantia alta por dia é impossível, está calculado aqui: [teste qualquer promessa](@promise).
+# Por que "pagar para ganhar" não pode funcionar
+Um plano custa 50 e promete 10 por dia. Em cinco dias o dinheiro voltou, e depois tudo é presente. Quem dá esse presente? Não há anunciante nem cliente, só as próximas pessoas que compram um plano. Quando chegam menos, o app some, quase sempre de um dia para o outro.
+!! Os primeiros pagamentos muitas vezes caem mesmo. Servem para você comprar o plano maior e chamar os amigos. Aqui, "já me pagou uma vez" não prova nada.
+# Verdade ou mentira?
+g Seis frases de anúncios | Pode ser verdade | Fique longe
+y "Assista vídeos e junte pontos para vales" :: Quem paga são os anunciantes. Os valores são pequenos, mas a troca é honesta.
+n "Cada toque é dinheiro de verdade" :: Ninguém paga por um toque. No máximo são pontos, e só a taxa de troca diz quanto valem.
+n "O nível 2 custa 100 e rende 20 por dia" :: É um plano, seja qual for o nome. A renda é o seu próprio dinheiro.
+y "Pesquisas rendem mais do que vídeos" :: Por minuto costuma ser assim. Mas nem toda pesquisa serve para você.
+n "Digite 100 captchas, cadastro 25" :: Quem tem trabalho para você não cobra entrada.
+n "O saldo é liberado quando você pagar o imposto" :: Quem deve algo a você não pede dinheiro antes. Simplesmente descontaria.
+# Dois minutos antes de instalar
++ Escreva em uma frase quem paga. Se não conseguir, deixe para lá.
++ Procure a taxa de troca e o mínimo: quantos pontos para qual recompensa?
++ Procure nas avaliações mais novas por "saque", "taxa" e "nível".
++ Olhe o desenvolvedor: tem site, endereço, outros apps?
++ Junte só até a menor recompensa e resgate. Depois disso você sabe.
+As dez verificações, com um teste para clicar: [este app é confiável?](@legit)
+# De que tipo é o nosso app?
+O [Clinko](@clinko) é de jogar e ganhar: nove jogos rápidos, perguntas diárias, tarefas e pesquisas de parceiros. Quem paga são anunciantes e empresas de pesquisa, não há nada para comprar, e a taxa de troca está no app antes de você jogar. Funciona assim: [resgatar](@redeem).
+Q Ganhar dinheiro assistindo vídeos é verdade? :: Em escala pequena, sim. Um app real mostra anúncios comuns, dá valores pequenos e informa o mínimo. Um falso promete uma quantia fixa por dia ou pede taxa antes do resgate.
+Q App de tocar na tela para ganhar dinheiro é real ou falso? :: O toque é real, o valor quase nunca. Ninguém paga por toques, então as moedas só valem algo se o app informa uma taxa de troca e a cumpre. Resgate cedo ou nem comece.
+Q Pagar um plano para ganhar dinheiro é confiável? :: Não. Se você precisa pagar antes de ganhar, o seu pagamento é a renda. Para os primeiros pode dar certo, para os outros acaba mal.
+Q Trabalhos de digitar captchas são reais? :: Existem alguns e rendem muito pouco. Assim que cadastro, curso ou "erros" custam dinheiro, é armadilha.
+Q Que tipo rende mais por minuto? :: Em geral as pesquisas, se alguma serve para você. Vídeos e jogos curtos rendem menos, mas estão sempre lá.
+Q Esses apps são seguros para o celular? :: Os gratuitos de uma loja oficial costumam ser inofensivos. Nunca instale um arquivo vindo de um chat e nunca dê a um app seus SMS, sua tela ou seus códigos.
 `;
 
 export const GENERAL_PT = `
-@ play jogo-que-ganha-dinheiro
+@ play jogo-que-ganha-dinheiro 2027-01-02
 T Jogo que ganha dinheiro sem pagar nada: a verdade em 2027
 H Jogo que ganha dinheiro sem pagar nada: como funciona de verdade
 S Jogos grátis com recompensas mostram anúncios e devolvem uma parte aos jogadores em moedas ou pontos. É um pequeno extra, não um salário.
@@ -882,6 +940,13 @@ y Com VPN muitos desses apps não abrem :: Anunciantes pagam por pessoas reais e
 + Olhe primeiro as tarefas, porque jogar costuma contar para elas também.
 + Jogue onde você decide, e não a sorte: perguntas, jogo da velha.
 + Resgate cedo um valor pequeno. Assim você sabe se o app cumpre.
+# Qual jogo é confiável para ganhar dinheiro? Cinco testes
++ **A loja.** Vem da Google Play ou da App Store, não de um arquivo ou de um grupo.
++ **O dinheiro.** Não pede nada: nem depósito, nem cadastro pago, nem "imposto" para sacar.
++ **A troca.** Antes de você jogar, diz quantas moedas são qual recompensa.
++ **O mínimo.** Não sobe quando você chega perto. As avaliações mais novas contam isso.
++ **O teste de verdade.** Resgate a menor recompensa. Se ela chegar, o jogo cumpre.
+Se um só falhar, procure outro jogo. Que tipos de app cumprem quase sempre e quais quase nunca: [assistir vídeos, tocar e ganhar, pagar para ganhar](@kinds).
 # Antes de instalar
 X Sei qual é o mínimo para resgatar
 X Sei quanto demora e o que existe no meu país

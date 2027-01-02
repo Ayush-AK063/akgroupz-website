@@ -847,10 +847,68 @@ Q Aplikasi survei itu asli atau palsu? :: Dua-duanya ada. Yang asli gratis, meny
 Q Kapan poinnya masuk? :: Sering dalam hitungan menit, kadang beberapa hari. Perusahaannya bisa memeriksa jawaban dulu dan menolak yang asal-asalan belakangan.
 Q Kenapa survei yang saya terima sedikit sekali? :: Tergantung negara, usia, dan apa yang sedang dipesan. Di tempat yang sedikit perusahaannya bertanya, surveinya memang lebih sedikit.
 Q Bolehkah mengisi survei yang sama dua kali? :: Tidak, lewat aplikasi lain pun tidak. Itu ketahuan, dan biasanya keduanya tidak dihitung.
+
+@ kinds nonton-video-dapat-uang-asli-atau-penipuan 2027-01-02 long
+T Nonton Video Dapat Uang, Tap Dapat Koin: Asli atau Penipuan?
+H Nonton video, tap layar, atau bayar dulu: aplikasi penghasil uang mana yang asli?
+S Tanyakan siapa yang membayar. Untuk video, survei, dan kuis ada yang membayar, jadi hadiah kecil mungkin. Untuk tap tidak ada yang membayar. Dan aplikasi yang minta uang Anda dulu bukan aplikasi hadiah.
+D Nonton video, tap koin, ketik captcha, atau beli paket untuk dapat uang: tujuh jenis aplikasi dibandingkan, siapa yang membayar, mana yang asli, dan ciri yang palsu.
+? Aplikasi tap menampilkan 2.000.000 koin. Berapa nilainya? | Sekitar Rp30.000 | *Tanpa kurs tidak ada yang tahu :: Angka tanpa kurs hanyalah gambar. > 3
+? Siapa yang membayar saat Anda menonton video di aplikasi? | *Pengiklan | Pemain lain :: Jumlah kecil untuk tiap video yang ditonton sampai selesai. > 1
+? Anda harus membeli paket sebelum bisa menghasilkan. Apa itu? | Investasi | *Alasan untuk pergi :: Berarti uangnya datang dari orang seperti Anda, bukan dari pengiklan. > 5
+? Apa yang paling cepat menunjukkan aplikasi itu asli? | Jumlah bintangnya | *Menukar hadiah terkecil :: Yang sudah pernah sampai lebih berarti daripada ulasan mana pun. > 7
+# Siapa yang membayar? Satu pertanyaan untuk semuanya
+Tidak ada aplikasi yang bisa memberi lebih banyak daripada yang diterimanya. Jadi pertanyaan pertama bukan "berapa?", melainkan "dari siapa?". Kalau ada pihak yang diuntungkan oleh apa yang Anda lakukan, hadiah kecil mungkin. Kalau tidak ada, saldo itu hanya gambar.
+# Tujuh jenis sekilas
+| Jenis | Siapa yang membayar | Asli? | Hati-hati kalau
+| Nonton video | Pengiklan | Ya, jumlah kecil | dijanjikan jumlah tetap per hari
+| Main game pendek | Pengiklan | Ya, jumlah kecil | diminta deposit
+| Kuis | Pengiklan | Ya, kalau gratis | ada biaya masuk
+| Survei | Perusahaan yang mencari pendapat | Ya, kalau Anda cocok | ada yang meminta nomor kartu
+| Tap koin | Tidak ada yang membayar tap, hanya iklan di antaranya | Kebanyakan cuma poin | angkanya sangat besar dan kursnya tidak tertulis
+| Ketik captcha | Hampir tidak ada | Kebanyakan jebakan | pendaftaran atau "kesalahan" harus dibayar
+| Bayar dulu (paket, level VIP) | Anda, dan orang yang datang setelah Anda | Tidak | selalu
+Lebih lanjut tentang dua di antaranya: [kenapa didiskualifikasi dari survei](@surveys) dan [aplikasi kuis, asli atau palsu](@quiz-legit).
+# Sejuta di layar: berapa nilainya?
+Aplikasi tap suka menghitung dalam jutaan karena terasa banyak. Geser kedua pengatur dan lihat betapa sedikit arti angka itu sendiri.
+% taps | Koin bukan uang | Lima tap per detik, satu koin per tap. Hampir tidak ada yang kuat lama dengan kecepatan itu.
+Sebelum mulai, cari satu kalimat di aplikasinya: "sekian koin untuk hadiah ini". Kalau tidak ada, atau berubah selagi Anda mengumpulkan, Anda tap tanpa hasil.
+# Yang wajar di aplikasi nonton video
+- Anda menonton video sampai selesai dan mendapat beberapa koin atau poin.
+- Ada hari ketika videonya lebih sedikit, karena itu keputusan pengiklan, bukan aplikasinya.
+- Aplikasi yang sama memberi lebih banyak di satu negara daripada di negara lain.
+- Ada batas minimum penukaran, dan itu tertulis sejak hari pertama.
+Berapa paling banyak hasil satu video, dan kenapa jumlah besar per hari mustahil, dihitung di sini: [periksa janji apa pun](@promise).
+# Kenapa "bayar dulu baru dapat" tidak mungkin jalan
+Sebuah paket berharga 100.000 dan menjanjikan 20.000 tiap hari. Lima hari kemudian uang Anda kembali, setelah itu semuanya hadiah. Siapa yang memberi? Tidak ada pengiklan dan tidak ada pelanggan, hanya orang berikutnya yang membeli paket. Begitu yang datang berkurang, aplikasinya hilang, sering kali dalam semalam.
+!! Pembayaran pertama sering benar-benar masuk. Tujuannya supaya Anda membeli paket yang lebih besar dan mengajak teman. Di sini, "pernah dibayar sekali" tidak membuktikan apa pun.
+# Asli atau palsu?
+g Enam kalimat dari iklan | Bisa benar | Jauhi
+y "Tonton video dan kumpulkan poin untuk voucher" :: Pengiklan yang membayarnya. Jumlahnya kecil, tetapi pertukarannya jujur.
+n "Setiap tap adalah uang asli" :: Tidak ada yang membayar sebuah tap. Paling-paling itu poin, dan hanya kursnya yang menentukan nilainya.
+n "Level 2 harganya 200.000, dapat 50.000 tiap hari" :: Itu paket, apa pun namanya. Pemasukannya adalah uang Anda sendiri.
+y "Survei memberi lebih banyak daripada video" :: Per menit sering begitu. Tetapi tidak semua survei cocok untuk Anda.
+n "Ketik 100 captcha, pendaftaran 50.000" :: Yang benar-benar punya pekerjaan tidak memungut biaya masuk.
+n "Saldo bisa dicairkan setelah Anda membayar pajak" :: Yang berutang kepada Anda tidak meminta uang dulu. Ia cukup memotongnya.
+# Dua menit sebelum memasang
++ Tulis dalam satu kalimat siapa yang membayar. Kalau tidak bisa, tinggalkan.
++ Cari kurs dan batas minimumnya: berapa poin untuk hadiah apa?
++ Cari kata "penarikan", "biaya", dan "level" di ulasan terbaru.
++ Lihat pengembangnya: ada situs web, alamat, aplikasi lain?
++ Kumpulkan hanya sampai hadiah terkecil lalu tukarkan. Setelah itu Anda tahu.
+Kesepuluh pemeriksaan dengan tes yang bisa diklik: [asli atau penipuan?](@legit)
+# Aplikasi kami termasuk jenis apa?
+[Clinko](@clinko) termasuk jenis main game: sembilan game cepat, kuis harian, tugas, dan survei dari mitra. Yang membayar adalah pengiklan dan perusahaan survei, tidak ada yang perlu dibeli, dan kursnya tertulis di aplikasi sebelum Anda bermain. Begini caranya: [menukar](@redeem).
+Q Nonton video dapat uang, asli atau penipuan? :: Dalam jumlah kecil, asli. Aplikasi yang jujur menampilkan iklan biasa, memberi jumlah kecil, dan menyebut batas minimumnya. Yang palsu menjanjikan jumlah tetap per hari atau meminta biaya sebelum penukaran.
+Q Aplikasi tap dapat uang itu asli atau palsu? :: Tap-nya asli, nilainya biasanya tidak. Tidak ada yang membayar tap, jadi koinnya hanya berarti kalau aplikasinya menyebut kurs dan menepatinya. Tukarkan lebih awal, atau jangan mulai.
+Q Apakah aman membeli paket untuk menghasilkan uang? :: Tidak. Kalau harus membayar sebelum menghasilkan, pembayaran Anda itulah pemasukannya. Yang pertama mungkin beruntung, sisanya rugi.
+Q Apakah pekerjaan ketik captcha itu nyata? :: Ada beberapa, dan hasilnya sangat sedikit. Begitu pendaftaran, pelatihan, atau "kesalahan" harus dibayar, itu jebakan.
+Q Jenis apa yang paling banyak hasilnya per menit? :: Biasanya survei, kalau ada yang cocok. Video dan game pendek lebih sedikit hasilnya, tetapi selalu ada.
+Q Apakah aplikasi seperti ini aman untuk ponsel saya? :: Yang gratis dari toko resmi biasanya tidak berbahaya. Jangan pernah memasang file dari chat, dan jangan berikan SMS, layar, atau kode Anda kepada aplikasi mana pun.
 `;
 
 export const GENERAL_ID = `
-@ play game-penghasil-uang
+@ play game-penghasil-uang 2027-01-02
 T Game Penghasil Uang Gratis 2027: Cara Kerja Sebenarnya
 H Game penghasil uang gratis: begini cara kerjanya yang sebenarnya
 S Game gratis berhadiah menampilkan iklan dan membagikan sebagian hasilnya kepada pemain sebagai koin atau poin. Tambahan kecil, bukan gaji.
@@ -882,6 +940,13 @@ y Dengan VPN, banyak aplikasi ini tidak terbuka :: Pengiklan membayar untuk oran
 + Lihat tugas dulu, karena bermain sering juga dihitung di sana.
 + Main di tempat Anda yang menentukan, bukan nasib: kuis, Tic Tac Toe.
 + Tukar sedikit lebih awal. Dengan begitu Anda tahu apakah aplikasinya menepati janji.
+# Game mana yang aman dan terbukti membayar? Lima ujian
++ **Tokonya.** Berasal dari Google Play atau App Store, bukan dari file atau grup.
++ **Uangnya.** Tidak meminta apa pun: tanpa deposit, tanpa pendaftaran berbayar, tanpa "pajak" sebelum penarikan.
++ **Kursnya.** Sebelum Anda bermain sudah tertulis berapa koin untuk hadiah apa.
++ **Batas minimumnya.** Tidak naik saat Anda hampir sampai. Ulasan terbaru menceritakannya.
++ **Ujian sebenarnya.** Tukarkan hadiah terkecil. Kalau sampai, game itu menepati janji.
+Kalau satu saja gagal, cari game lain. Jenis aplikasi mana yang hampir selalu menepati janji dan mana yang hampir tidak pernah: [nonton video, tap, bayar dulu](@kinds).
 # Sebelum memasang
 X Saya tahu minimal penukarannya
 X Saya tahu berapa lama prosesnya dan apa yang ada di negara saya

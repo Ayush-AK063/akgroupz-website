@@ -6,7 +6,7 @@ export const SUBJECTS = [
   { id: "games", groups: ["spin-win", "scratch", "quiz", "tictactoe", "latent", "luck", "future"] },
   { id: "rewards", groups: ["start", "leaderboard", "bonus", "tasks", "diamonds", "invite", "redeem", "rules"] },
   { id: "arrows", groups: ["a-start", "a-stars", "a-shop", "a-lands", "a-levels", "a-hard", "arrows"] },
-  { id: "apps", groups: ["play", "no-investment", "legit", "promise", "surveys", "no-invites", "quiz-legit", "withdraw", "codes", "spin"] },
+  { id: "apps", groups: ["play", "no-investment", "legit", "kinds", "promise", "surveys", "no-invites", "quiz-legit", "withdraw", "codes", "spin"] },
 ] as const;
 
 type Shelf = {

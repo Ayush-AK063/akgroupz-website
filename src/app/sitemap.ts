@@ -9,7 +9,7 @@ import { absolute } from "@/lib/seo";
 /** Change this day when the home page or a product page gets new content; search engines stop believing dates that move by themselves. */
 const PAGES = "2026-12-27";
 /** The same for the pages that list the guides. */
-const LISTS = "2026-12-31";
+const LISTS = "2027-01-02";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const page = (path: string, lastModified = PAGES) => ({ url: absolute(path), lastModified });

@@ -8,6 +8,7 @@ export const DAY_2026_12_31: Post[] = [
     name: "Works in debug, broken in release",
     topic: "Making apps",
     ...day,
+    updated: "2027-01-02",
     title: "Expo Works in Debug, Fails in Release: R8 and a Missing Rule",
     heading: "Works in debug, broken in release: how R8 took one small piece out of our Expo app",
     description: "\"The 1st argument cannot be cast to type …\" and a NullPointerException, only in the release build? Why R8 breaks Expo's options, and the one rule that fixes it.",
@@ -84,7 +85,7 @@ export const DAY_2026_12_31: Post[] = [
       { p: "On SDK 54 to 57 this still uses the old default file, so R8 shrinks and renames, but doesn't optimize. To get all three, `proguard-android.txt` has to become `proguard-android-optimize.txt` in `android/app/build.gradle`. A small config plugin of our own does that at every build. Then the rule is no longer optional." },
       { p: "We took a slightly wider one. Options can also carry limits, such as \"a number from 0 to 1\", and these are read in the same way:" },
       { code: "-keep @interface expo.modules.kotlin.records.** { *; }\n-keep class * implements expo.modules.kotlin.records.ValidationBinder { *; }", name: "android/app/proguard-rules.pro" },
-      { note: "What is proven and what isn't: in Expo's repair somebody built an app with this one rule and the gallery opened again. Our own next build is not made yet. We will only believe it for our app when we have seen it in the finished file and on a phone." },
+      { note: "What is proven and what isn't (2 January 2027): in Expo's repair somebody built an app with this one rule and the gallery opened again. Our own next build is in the store since 1 January. In its finished file `Field` has kept its name, and the place that reads it is there again. In the build before, it was gone. What is left is the last step, opening the gallery in it on a phone." },
       { h: "Look into the finished file", hook: "Two small files tell you more than a green build." },
       { p: "R8 writes down what it has done. You find both files next to your build, or inside the `.aab` that goes to the store. An `.aab` is a zip file, so any unpacker opens it." },
       {
